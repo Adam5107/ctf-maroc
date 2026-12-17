@@ -7,9 +7,10 @@
 #   city, country, venue
 #   start, end    AAAA-MM-JJ
 #   confirmed     true si les dates viennent d'une annonce officielle, false si estimées
+#   checked       AAAA-MM-JJ : dernière vérification des infos à la source (optionnel)
 #   reg_deadline  AAAA-MM-JJ ou null ; reg_url
 #   years         années d'études acceptées (1 à 5)
-#   eligibility   open | students_morocco | academic_email | uni_registered | qualified
+#   eligibility   open | students_morocco | students_any | academic_email | uni_registered | qualified
 #   level         beginner | intermediate | advanced
 #   team          ex. "1-4" ; fees ; travel_covered (yes|no|unknown) ; visa (none|required|unknown) pour un Marocain
 #   quals_start, quals_end   dates des qualifications online, si la finale est sur place
@@ -28,6 +29,7 @@
   start: 2027-05-09
   end: 2027-05-09
   confirmed: true
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: https://discord.gg/swFVcu2Shx
   years: [1, 2, 3, 4, 5]
@@ -51,6 +53,7 @@
   start: 2027-02-15
   end: 2027-04-07
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -74,6 +77,7 @@
   start: 2027-04-03
   end: 2027-04-04
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -97,6 +101,7 @@
   start: 2027-04-15
   end: 2027-04-16
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -120,6 +125,7 @@
   start: 2027-04-17
   end: 2027-04-18
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -145,6 +151,7 @@
   start: 2027-10-30
   end: 2027-10-31
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -168,6 +175,7 @@
   start: 2027-12-03
   end: 2027-12-07
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -195,6 +203,7 @@
   start: 2026-12-19
   end: 2026-12-20
   confirmed: true
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -220,6 +229,7 @@
   start: 2027-05-31
   end: 2027-06-02
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: https://blackhatmea.com/competition/capture-the-flag
   years: [1, 2, 3, 4, 5]
@@ -338,6 +348,7 @@
   start: 2027-10-20
   end: 2027-10-23
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -363,6 +374,7 @@
   start: 2027-07-08
   end: 2027-07-09
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: 2027-04-21
   reg_url: https://hacktheon.org/
   years: [1, 2, 3, 4, 5]
@@ -386,6 +398,7 @@
   start: 2027-02-06
   end: 2027-02-06
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -411,6 +424,7 @@
   start: 2027-11-18
   end: 2027-11-19
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
   years: [1, 2, 3, 4, 5]
@@ -436,6 +450,7 @@
   start: 2027-11-17
   end: 2027-11-17
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -461,6 +476,7 @@
   start: 2027-07-22
   end: 2027-07-23
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -484,6 +500,7 @@
   start: 2027-02-27
   end: 2027-02-28
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -507,6 +524,7 @@
   start: 2027-03-08
   end: 2027-03-18
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -530,6 +548,7 @@
   start: 2027-09-26
   end: 2027-09-26
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -555,6 +574,7 @@
   start: 2027-03-26
   end: 2027-03-27
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -580,6 +600,7 @@
   start: 2027-06-26
   end: 2027-06-27
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]

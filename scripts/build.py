@@ -36,7 +36,7 @@ def curated() -> list[dict]:
     out = []
     for e in yaml.safe_load((DATA / "events.yaml").read_text(encoding="utf-8")) or []:
         e = dict(e)
-        for k in ("start", "end", "reg_deadline", "quals_start", "quals_end"):
+        for k in ("start", "end", "reg_deadline", "quals_start", "quals_end", "checked"):
             e[k] = as_date(e.get(k))
         e["origin"] = "liste"
         out.append(e)

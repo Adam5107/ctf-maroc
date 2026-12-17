@@ -130,6 +130,7 @@ function render() {
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
       ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}
+      ${e.checked ? `<p class="checked">Infos vérifiées le ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : ''}
       ${calLinks(e)}</div></article>`;
   }
   $('list').innerHTML = html || '<p class="muted">Aucun CTF pour ces filtres.</p>';

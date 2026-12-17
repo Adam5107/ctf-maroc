@@ -46,6 +46,11 @@ def check(events: list[dict]) -> list[str]:
         except ValueError as exc:
             errors.append(f"{tag}: date invalide ({exc})")
             continue
+        try:
+            if as_date(e.get("checked")) and as_date(e.get("checked")) > date.today():
+                errors.append(f"{tag}: 'checked' est dans le futur")
+        except ValueError:
+            errors.append(f"{tag}: 'checked' n'est pas une date")
         if s and f and f < s:
             errors.append(f"{tag}: la fin est avant le début")
         if qs and s and qs > s:

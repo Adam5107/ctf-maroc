@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:52:21+00:00",
+ "built_at": "2026-12-17T22:52:44+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -141,6 +141,7 @@
    "start": "2026-12-19",
    "end": "2026-12-20",
    "confirmed": true,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -327,6 +328,7 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -360,6 +362,7 @@
    "start": "2027-02-15",
    "end": "2027-04-07",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -411,6 +414,7 @@
    "notes": "Février d'après les éditions passées.",
    "quals_start": null,
    "quals_end": null,
+   "checked": null,
    "origin": "liste"
   },
   {
@@ -426,6 +430,7 @@
    "start": "2027-02-27",
    "end": "2027-02-28",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -459,6 +464,7 @@
    "start": "2027-03-08",
    "end": "2027-03-18",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -494,6 +500,7 @@
    "start": "2027-03-26",
    "end": "2027-03-27",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -525,6 +532,7 @@
    "start": "2027-04-03",
    "end": "2027-04-04",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -558,6 +566,7 @@
    "start": "2027-04-15",
    "end": "2027-04-16",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -591,6 +600,7 @@
    "start": "2027-04-17",
    "end": "2027-04-18",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -624,6 +634,7 @@
    "start": "2027-05-09",
    "end": "2027-05-09",
    "confirmed": true,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": "https://discord.gg/swFVcu2Shx",
    "years": [
@@ -659,6 +670,7 @@
    "start": "2027-05-31",
    "end": "2027-06-02",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": "https://blackhatmea.com/competition/capture-the-flag",
    "years": [
@@ -692,6 +704,7 @@
    "start": "2027-06-26",
    "end": "2027-06-27",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -725,6 +738,7 @@
    "start": "2027-07-08",
    "end": "2027-07-09",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": "2027-04-21",
    "reg_url": "https://hacktheon.org/",
    "years": [
@@ -774,6 +788,7 @@
    "notes": "Gratuit, possible en solo. Juillet d'après les éditions passées.",
    "quals_start": null,
    "quals_end": null,
+   "checked": null,
    "origin": "liste"
   },
   {
@@ -791,6 +806,7 @@
    "start": "2027-07-22",
    "end": "2027-07-23",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -822,6 +838,7 @@
    "start": "2027-09-26",
    "end": "2027-09-26",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -857,6 +874,7 @@
    "start": "2027-10-20",
    "end": "2027-10-23",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -890,6 +908,7 @@
    "start": "2027-10-30",
    "end": "2027-10-31",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -939,6 +958,7 @@
    "notes": "Pour étudiants universitaires de la région MENA. Novembre d'après 2026.",
    "quals_start": null,
    "quals_end": null,
+   "checked": null,
    "origin": "liste"
   },
   {
@@ -956,6 +976,7 @@
    "start": "2027-11-17",
    "end": "2027-11-17",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -989,6 +1010,7 @@
    "start": "2027-11-18",
    "end": "2027-11-19",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": "https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/",
    "years": [
@@ -1020,6 +1042,7 @@
    "start": "2027-12-03",
    "end": "2027-12-07",
    "confirmed": false,
+   "checked": "2026-12-17",
    "reg_deadline": null,
    "reg_url": null,
    "years": [
@@ -1071,6 +1094,7 @@
    "notes": "L'université doit être inscrite par un prof ou le club.",
    "quals_start": null,
    "quals_end": null,
+   "checked": null,
    "origin": "liste"
   }
  ]
