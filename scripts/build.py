@@ -92,10 +92,10 @@ def ics_escape(s: str) -> str:
     return (s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
-def ics(events: list[dict]) -> str:
+def ics(events: list[dict], name: str = "CTF Maroc — étudiants") -> str:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ctf-calendar-maroc//FR",
-             "CALSCALE:GREGORIAN", "X-WR-CALNAME:CTF Maroc — étudiants"]
+             "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{name}"]
 
     def add(uid, summary, start, end, desc, where):
         d1 = date.fromisoformat(start)
@@ -138,8 +138,10 @@ def main() -> None:
     SITE.mkdir(exist_ok=True)
     (SITE / "events.json").write_text(json.dumps({"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (SITE / "calendar.ics").write_text(ics(events), encoding="utf-8")
-    onsite = sum(e["format"] != "online" for e in events)
-    print(f"{len(events)} events ({onsite} sur place ou hybrides) -> site/events.json, site/calendar.ics")
+    # Flux réduit aux CTF avec une épreuve sur place (finales des hybrides comprises).
+    place = [e for e in events if e["format"] != "online"]
+    (SITE / "calendar-sur-place.ics").write_text(ics(place, "CTF Maroc — sur place"), encoding="utf-8")
+    print(f"{len(events)} events ({len(place)} sur place ou hybrides) -> site/events.json, site/calendar.ics, site/calendar-sur-place.ics")
 
 
 if __name__ == "__main__":

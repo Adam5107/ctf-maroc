@@ -165,10 +165,12 @@ function renderAlerts() {
 
 // Lien absolu du flux .ics, à coller dans Google Agenda.
 (() => {
-  const url = new URL('calendar.ics', location.href).href;
-  $('feed').value = url;
+  const pick = () => document.querySelector('input[name=feed]:checked')?.value || 'calendar.ics';
+  const set = () => { $('feed').value = new URL(pick(), location.href).href; $('copy').textContent = 'Copier'; };
+  set();
+  for (const r of document.querySelectorAll('input[name=feed]')) r.addEventListener('change', set);
   $('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(url); $('copy').textContent = 'Copié'; }
+    try { await navigator.clipboard.writeText($('feed').value); $('copy').textContent = 'Copié'; }
     catch { $('feed').select(); $('copy').textContent = 'Sélectionné'; }
   });
 })();

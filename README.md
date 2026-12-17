@@ -10,7 +10,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 - Un lien « + Google Agenda » par CTF pour ajouter les quals, la finale ou la date limite une par une.
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
-- Un flux `calendar.ics` à ajouter dans Google Calendar, avec les quals, les finales et les dates limites d'inscription.
+- Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place).
 
 ## D'où viennent les données
 
@@ -58,4 +58,4 @@ La GitHub Action `.github/workflows/update.yml` lance les tests, puis chaque jou
 
 ## Contribuer
 
-Ajoute ou corrige un CTF dans `data/events.yaml` (les champs sont décrits en haut du fichier), ou ouvre une issue « Ajouter un CTF ».
+Ajoute ou corrige un CTF dans `data/events.yaml` (les champs sont décrits en haut du fichier), ou ouvre une issue « Ajouter un CTF ». Le détail est dans [CONTRIBUTING.md](CONTRIBUTING.md).
