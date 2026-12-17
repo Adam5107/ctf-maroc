@@ -22,6 +22,18 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 
 `scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json` et `site/calendar.ics`.
 
+## Résumé de la semaine (Telegram)
+
+`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les CTF sur place des 2 prochains mois et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
+
+Pour le recevoir chaque lundi sur Telegram :
+
+1. Crée un bot avec @BotFather et garde son token.
+2. Ajoute le bot à ton groupe ou ta chaîne, et récupère l'id du chat.
+3. Dans le dépôt : Settings > Secrets and variables > Actions, ajoute `TELEGRAM_BOT_TOKEN` et `TELEGRAM_CHAT_ID`.
+
+Sans ces secrets, l'Action n'envoie rien.
+
 ## Lancer en local
 
 ```bash

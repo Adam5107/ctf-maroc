@@ -107,8 +107,8 @@ function render() {
     if (m !== month) { html += `<h2 class="month">${esc(m[0].toUpperCase() + m.slice(1))}</h2>`; month = m; }
     const span = f > s ? `au ${f.getDate()} ${MONTHS[f.getMonth()].slice(0, 4)}.` : '';
     const url = /^https:\/\//.test(e.url || '') ? e.url : null;
-    html += `<article class="ev"><div class="day">${s.getDate()}<small>${esc(span)}</small></div><div>
-      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
+    html += `<article class="ev" id="${esc(e.id)}"><div class="day">${s.getDate()}<small>${esc(span)}</small></div><div>
+      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <a class="anchor" href="#${esc(e.id)}" title="Lien vers ce CTF" aria-label="Lien vers ce CTF">#</a></h3>
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
@@ -176,7 +176,12 @@ function renderAlerts() {
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
-  renderNext(); renderCities(); renderAlerts(); render();
+  renderNext(); renderCities(); renderAlerts();
+  // Un lien #id vers un CTF terminé ou en ligne doit quand même l'afficher.
+  const hash = decodeURIComponent(location.hash.slice(1)), target = all.find(e => e.id === hash);
+  if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
+  render();
+  if (target) document.getElementById(hash)?.scrollIntoView();
   for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); });
   $('f-q').addEventListener('input', render);
   addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Début: e.start, Fin: e.end, Lieu: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Statut: e._st.label, Lien: e.url || ''}))));

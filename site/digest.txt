@@ -1,0 +1,15 @@
+CTF de la semaine — 17 déc. 2026
+
+Sur place, dans les 2 mois :
+- 18 déc. · Root the Night: OffSec Dubai Chapter CTF 2026 · Sur place · Dubai, Émirats arabes unis
+- 19 déc. · Securinets CTF Finals 2026 · Finale · Tunis, Tunisie
+- 6 févr. · CyberTalents Arab & Africa Regional CTF · Sur place · Le Caire, Égypte (date estimée)
+
+Online, dans les 2 semaines :
+- 17 déc. · BSides Algiers 2026
+- 19 déc. · BackdoorCTF 2026
+- 19 déc. · Cyber Ninja CTF 2026 - BLACKOUT
+- 20 déc. · Sherlock'd CTF 2026 Qualifiers
+- 26 déc. · idktheCTF 2026
+
+Tout le calendrier : https://adam5107.github.io/ctf-maroc/

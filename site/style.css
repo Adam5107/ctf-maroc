@@ -71,3 +71,6 @@ h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0 0 14px;font-weight
 .feed{display:flex;gap:8px}
 .feed input{flex:1;min-width:0;font:14px Inter,sans-serif;min-height:40px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .feed button{min-height:40px;padding:0 14px;border-radius:9px;border:0;background:var(--red);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+.anchor{color:var(--muted);text-decoration:none;font-weight:400;font-size:.8em;opacity:.6}
+.anchor:hover,.anchor:focus{opacity:1}
+.ev:target{outline:2px solid var(--red);outline-offset:4px;border-radius:10px}

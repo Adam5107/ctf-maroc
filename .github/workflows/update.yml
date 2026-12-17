@@ -43,6 +43,15 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python scripts/fetch_ctftime.py
       - run: python scripts/build.py
+      - run: python scripts/digest.py
+      # Le lundi seulement : envoie le résumé sur Telegram si les secrets existent (sinon ne fait rien).
+      - name: Résumé Telegram du lundi
+        if: ${{ github.event_name == 'schedule' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "$(date -u +%u)" = 1 ]; then python scripts/digest.py --send; else echo "Pas lundi."; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

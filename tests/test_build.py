@@ -68,3 +68,24 @@ def test_ctftime_restrictions(tmp_path, monkeypatch):
     out = {e["name"]: e["eligibility"] for e in build.from_ctftime(skip_ids=set())}
     for r, want in rows:
         assert out.get(r) == want
+
+
+def test_digest_sections():
+    import digest
+    from datetime import date
+    ev = [
+        {"name": "Finale X", "format": "hybrid", "city": "Tunis", "country": "Tunisie", "confirmed": True,
+         "quals_start": "2027-01-05", "start": "2027-02-10", "end": "2027-02-11", "reg_deadline": "2027-01-02"},
+        {"name": "Loin", "format": "onsite", "city": "Rabat", "country": "Maroc", "confirmed": False,
+         "start": "2027-06-01", "end": "2027-06-01"},
+        {"name": "En ligne", "format": "online", "confirmed": True, "start": "2027-01-03", "end": "2027-01-04"},
+        {"name": "Camp", "format": "onsite", "city": "Rabat", "country": "Maroc", "confirmed": True,
+         "start": "2026-12-30", "end": "2027-01-02"},
+    ]
+    text = digest.digest(ev, date(2027, 1, 1))
+    assert "Finale X : avant le 2 janv." in text
+    assert "5 janv. · Finale X · Quals online" in text and "10 févr. · Finale X · Finale" in text
+    assert "Loin" not in text
+    assert "3 janv. · En ligne" in text
+    assert "En cours jusqu'au 2 janv. · Camp" in text
+    assert "Rien de prévu" in digest.digest([], date(2027, 1, 1))
