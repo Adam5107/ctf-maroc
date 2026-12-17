@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:56:05+00:00",
+ "built_at": "2026-12-17T22:57:13+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1095,6 +1095,40 @@
    "notes": "Chaque année en décembre (2024 : 13-15 déc.). Inscription avec l'email universitaire ; si l'université n'est pas listée, un prof signe le formulaire gratuit de HTB, quelques semaines avant.",
    "quals_start": null,
    "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "cptc-13",
+   "name": "CPTC (Collegiate Penetration Testing Competition)",
+   "organizer": "RIT (Rochester Institute of Technology)",
+   "url": "https://cp.tc/overview",
+   "source": "https://psut.edu.jo/en/news/psut-cptc-2025-2026",
+   "format": "hybrid",
+   "city": "Rochester",
+   "country": "États-Unis",
+   "venue": "RIT, ESL Global Cybersecurity Institute",
+   "quals_start": "2027-10-23",
+   "quals_end": "2027-10-24",
+   "start": "2028-01-13",
+   "end": "2028-01-15",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "advanced",
+   "team": "3-6 + un coach",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Pas un CTF classique : un vrai test d'intrusion avec rapport et présentation devant un jury. L'université inscrit une équipe de 3 à 6 étudiants avec au moins un coach. Qualif en ligne dès septembre, puis régionale Moyen-Orient, Afrique et Europe (25 oct. 2025, organisée par RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT en janvier. Dates estimées. États-Unis : visa requis.",
    "origin": "liste"
   }
  ]

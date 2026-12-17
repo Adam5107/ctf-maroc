@@ -6,7 +6,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 ## Ce que fait le site
 
 - Le prochain CTF sur place, avec le compte à rebours.
-- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc, étranger ou région (Afrique et Moyen-Orient, Europe, Asie), ville, année d'études, niveau, sans visa.
+- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc, étranger ou région (Afrique et Moyen-Orient, Europe, Asie, Amériques), ville, année d'études, niveau, sans visa.
 - Par CTF : des liens « + Google Agenda » (quals, finale, date limite) et un message prêt à partager sur WhatsApp.
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
