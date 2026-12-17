@@ -16,6 +16,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 - Les filtres restent dans l'adresse de la page : copie-la pour envoyer « CTF sur place au Maroc » à ton club.
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
+- Un rappel visa en haut de la page quand un CTF sur place dans un pays à visa (France, Suisse…) commence dans 75 jours ou moins.
 - Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place). Les événements ont des rappels (Apple Agenda, Thunderbird ; Google Agenda ignore les rappels d'un agenda abonné).
 
 ## D'où viennent les données

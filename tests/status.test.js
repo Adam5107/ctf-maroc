@@ -129,3 +129,17 @@ test('les filtres passent par l\'adresse et reviennent', () => {
   assert.equal(r.hist.url, '/ctf-maroc/');
   assert.equal(hist.url, null);
 });
+
+test('rappel visa : sur place, visa requis, dans 75 jours au plus', () => {
+  const visaSoon = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return visaSoon;')();
+  const got = visaSoon([
+    {id: 'a', visa: 'required', format: 'onsite', start: day(40)},
+    {id: 'b', visa: 'required', format: 'onsite', start: day(100)},
+    {id: 'c', visa: 'none', format: 'onsite', start: day(10)},
+    {id: 'd', visa: 'required', format: 'online', start: day(10)},
+    {id: 'e', visa: 'required', format: 'hybrid', start: day(5), quals_start: day(-20)},
+    {id: 'f', visa: 'required', format: 'onsite', start: day(-3)},
+    {id: 'g', visa: 'required', format: 'hybrid', start: day(5), final_tbd: true},
+  ]).map(e => e.id);
+  assert.deepEqual(got, ['e', 'a']);
+});
