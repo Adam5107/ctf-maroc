@@ -115,9 +115,11 @@ def ics(events: list[dict], name: str = "CTF Maroc — étudiants") -> str:
     for e in events:
         where = "Online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
         tag = "" if e.get("confirmed") else " (date estimée)"
-        label = "Finale" if e.get("quals_start") else ""
+        label = "Finale" if e.get("quals_start") else "Quals online" if e.get("final_tbd") else ""
+        if e.get("final_tbd"):
+            where = f"Online (finale à {e.get('city')}, date pas annoncée)"
         add(e["id"], f"{label + ' : ' if label else ''}{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where,
-            (7,) if e["format"] == "online" else (14, 3))
+            (7,) if e["format"] == "online" else (7, 1) if e.get("final_tbd") else (14, 3))
         if e.get("quals_start"):
             add(e["id"] + "-quals", f"Quals online : {e['name']}{tag}", e["quals_start"], e.get("quals_end") or e["quals_start"], e.get("url") or "", "Online", (7, 1))
         if e.get("reg_deadline"):

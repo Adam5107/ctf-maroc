@@ -11,7 +11,7 @@ Ouvre une issue « Ajouter un CTF » sur GitHub et remplis le formulaire. Quelqu
 1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier.
 2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
-4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`.
+4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`. Si la date de la finale n'est pas encore annoncée, mets les quals dans `start` / `end` et ajoute `final_tbd: true`.
 5. Si le CTF est aussi sur CTFtime, ajoute `ctftime_id` : on évite ainsi les doublons.
 6. Quand tu vérifies les infos à la source, mets la date du jour dans `checked`. Le site l'affiche avec le lien vers la source.
 7. Vérifie avant d'envoyer :

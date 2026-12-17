@@ -51,6 +51,10 @@ def check(events: list[dict]) -> list[str]:
                 errors.append(f"{tag}: 'checked' est dans le futur")
         except ValueError:
             errors.append(f"{tag}: 'checked' n'est pas une date")
+        if e.get("final_tbd") not in (None, True, False):
+            errors.append(f"{tag}: 'final_tbd' doit être true ou false")
+        if e.get("final_tbd") and e.get("quals_start"):
+            errors.append(f"{tag}: 'final_tbd' veut dire que start/end sont déjà les quals, pas de quals_start")
         if s and f and f < s:
             errors.append(f"{tag}: la fin est avant le début")
         if qs and s and qs > s:

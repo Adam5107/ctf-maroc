@@ -48,7 +48,8 @@ def digest(events: list[dict], today: date) -> str:
     for e in events:
         if e["format"] == "online":
             continue
-        steps = [("Quals online", d(e.get("quals_start"))), ("Finale" if e.get("quals_start") else "Sur place", d(e["start"]))]
+        main = "Quals online (date de la finale pas annoncée)" if e.get("final_tbd") else ("Finale" if e.get("quals_start") else "Sur place")
+        steps = [("Quals online", d(e.get("quals_start"))), (main, d(e["start"]))]
         for what, x in steps:
             if x and today <= x <= today + timedelta(days=60):
                 onsite.append((x, f"- {jour(x)} · {e['name']} · {what} · {lieu(e)}{est(e)}"))

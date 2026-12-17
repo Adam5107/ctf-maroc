@@ -8,6 +8,7 @@
 #   start, end    AAAA-MM-JJ
 #   confirmed     true si les dates viennent d'une annonce officielle, false si estimées
 #   checked       AAAA-MM-JJ : dernière vérification des infos à la source (optionnel)
+#   final_tbd     true si start/end sont les quals online et que la date de la finale sur place n'est pas annoncée (optionnel)
 #   reg_deadline  AAAA-MM-JJ ou null ; reg_url
 #   years         années d'études acceptées (1 à 5)
 #   eligibility   open | students_morocco | students_any | academic_email | uni_registered | qualified
@@ -74,8 +75,9 @@
   city: Tanger
   country: Maroc
   venue: CMC Tanger
-  start: 2027-04-03
-  end: 2027-04-04
+  start: 2027-04-02
+  end: 2027-04-03
+  final_tbd: true
   confirmed: false
   checked: 2026-12-17
   reg_deadline: null
@@ -87,7 +89,7 @@
   fees: inconnu
   travel_covered: unknown
   visa: none
-  notes: "Les dates sont celles des quals online de 24 h (3-4 avril en 2026), ouvertes à tous. Les 10 meilleures équipes de la division étudiants marocains vont en finale ; date et lieu de la finale pas encore publiés. Organisé avec le CMC TTA de Tanger."
+  notes: "Quals online de 24 h ouvertes à tous (3-4 avril en 2026, de 23 h à 23 h heure du Maroc). Les 10 meilleures équipes de la division étudiants marocains vont en finale sur place à Tanger. Organisé avec le CMC TTA de Tanger. Dates 2027 estimées."
 
 - id: enset-challenge-2027
   name: ENSET Challenge CTF

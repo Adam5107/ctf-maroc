@@ -126,3 +126,16 @@ def test_ics_reminders():
     assert out.count("BEGIN:VALARM") == 6  # finale 14 j et 3 j, quals 7 j et 1 j, date limite 7 j et 1 j
     assert out.count("BEGIN:VEVENT") == out.count("END:VEVENT") == 3
     assert "TRIGGER:-P14D" in out and "TRIGGER:-P1D" in out
+
+
+def test_final_tbd():
+    from datetime import date
+    import digest
+    base = {"id": "q", "name": "Q", "url": "https://q.ma", "format": "hybrid", "city": "Tanger", "country": "Maroc",
+            "start": date(2027, 4, 2), "end": date(2027, 4, 3), "confirmed": False, "years": [1], "eligibility": "open"}
+    assert validate.check([{**base, "final_tbd": True}]) == []
+    assert validate.check([{**base, "final_tbd": True, "quals_start": date(2027, 3, 1)}])
+    out = digest.digest([{**base, "final_tbd": True, "start": "2027-04-02", "end": "2027-04-03"}], date(2027, 3, 20))
+    assert "Quals online (date de la finale pas annoncée)" in out
+    ics = build.ics([{**base, "final_tbd": True, "start": "2027-04-02", "end": "2027-04-03"}])
+    assert "SUMMARY:Quals online : Q" in ics and "TRIGGER:-P14D" not in ics

@@ -105,7 +105,8 @@ function calLinks(e) {
   if (e._st.key === 'done') return '';
   const l = [];
   if (e.quals_start && parse(e.quals_end || e.quals_start) >= today) l.push(['Quals', gcal(`Quals online : ${e.name}`, e.quals_start, e.quals_end, e)]);
-  l.push([e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
+  l.push(e.final_tbd ? ['Quals', gcal(`Quals online : ${e.name}`, e.start, e.end, e)]
+    : [e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
   if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Date limite', gcal(`Inscription : ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
   return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')} · <a href="${esc(share(e))}" target="_blank" rel="noopener">Partager sur WhatsApp</a></p>`;
 }
@@ -138,6 +139,7 @@ function render() {
       <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <a class="anchor" href="#${esc(e.id)}" title="Lien vers ce CTF" aria-label="Lien vers ce CTF">#</a>
         <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}" title="Ajouter à mes CTF">${favs.has(e.id) ? '★ Suivi' : '☆ Suivre'}</button></h3>
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
+      ${e.final_tbd ? `<p class="meta">Date ci-dessus : quals online. Finale sur place à ${esc(e.city)} : date pas encore annoncée.</p>` : ''}
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
       ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}
@@ -150,7 +152,7 @@ function render() {
 }
 
 function renderNext() {
-  const up = all.filter(e => e.format !== 'online' && e._st.key !== 'done');
+  const up = all.filter(e => e.format !== 'online' && !e.final_tbd && e._st.key !== 'done');
   const e = up[0];
   if (!e) { $('next').innerHTML = '<p>Aucun CTF sur place annoncé.</p>'; return; }
   const n = Math.max(0, days(today, parse(e.start)));
