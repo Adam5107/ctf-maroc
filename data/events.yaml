@@ -190,6 +190,8 @@
   city: Tunis
   country: Tunisie
   venue: INSAT
+  quals_start: 2026-10-17
+  quals_end: 2026-10-18
   start: 2026-12-19
   end: 2026-12-20
   confirmed: true
@@ -202,7 +204,7 @@
   fees: inconnu
   travel_covered: unknown
   visa: none
-  notes: "Finale réservée aux équipes qualifiées. Pas de visa pour un Marocain en Tunisie."
+  notes: "Quals online de 36 h (quals.securinets.tn). Top 10 international + top 10 MENA vont en finale, après un entretien technique. Vol et hôtel payés pour le top 2 international, aide possible pour les autres. Pas de visa pour un Marocain en Tunisie."
 
 - id: blackhat-mea-2027
   name: Black Hat MEA CTF — finale

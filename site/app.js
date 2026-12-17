@@ -13,6 +13,8 @@ const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const parse = s => { if (!s) return null; const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const days = (a, b) => Math.round((b - a) / DAY);
 const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`; };
+// Minuscules sans accents, pour la recherche.
+const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';
 
 // Statut d'un CTF, calculé à l'ouverture de la page :
@@ -42,8 +44,10 @@ let all = [], cityPick = '';
 
 function filtered() {
   const t = $('f-type').value, w = $('f-where').value, c = $('f-city').value || cityPick,
-        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, past = $('f-past').checked;
+        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, past = $('f-past').checked,
+        q = norm($('f-q').value.trim());
   return all.filter(e => {
+    if (q && !norm([e.name, e.organizer, e.city, e.country, e.venue, e.notes].join(' ')).includes(q)) return false;
     if (t === 'place' && e.format === 'online') return false;
     if (t === 'online' && e.format !== 'online') return false;
     if (w === 'ma' && !isMa(e)) return false;
@@ -68,6 +72,26 @@ function tags(e) {
   return t.join('');
 }
 
+// Lien « Ajouter à Google Agenda » pour une période (journées entières, fin exclusive).
+function gcal(title, start, end, e) {
+  const d = s => s.replace(/-/g, '');
+  const f = parse(end || start); f.setDate(f.getDate() + 1);
+  const endX = `${f.getFullYear()}${String(f.getMonth() + 1).padStart(2, '0')}${String(f.getDate()).padStart(2, '0')}`;
+  const p = new URLSearchParams({action: 'TEMPLATE', text: title, dates: `${d(start)}/${endX}`,
+    location: e.format === 'online' ? 'Online' : [e.city, e.country].filter(Boolean).join(', '),
+    details: [e.url, e.confirmed ? '' : 'Date estimée, à vérifier.'].filter(Boolean).join('\n')});
+  return `https://calendar.google.com/calendar/render?${p}`;
+}
+
+function calLinks(e) {
+  if (e._st.key === 'done') return '';
+  const l = [];
+  if (e.quals_start && parse(e.quals_end || e.quals_start) >= today) l.push(['Quals', gcal(`Quals online : ${e.name}`, e.quals_start, e.quals_end, e)]);
+  l.push([e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
+  if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Date limite', gcal(`Inscription : ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
+  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')}</p>`;
+}
+
 function where(e) {
   if (e.format === 'online') return 'Online';
   return [e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(Boolean).map(esc).join(' · ');
@@ -88,7 +112,8 @@ function render() {
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
-      ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}</div></article>`;
+      ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}
+      ${calLinks(e)}</div></article>`;
   }
   $('list').innerHTML = html || '<p class="muted">Aucun CTF pour ces filtres.</p>';
 }
@@ -143,6 +168,7 @@ fetch('events.json').then(r => r.json()).then(d => {
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
   renderNext(); renderCities(); renderAlerts(); render();
   for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); });
+  $('f-q').addEventListener('input', render);
   addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Début: e.start, Fin: e.end, Lieu: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Statut: e._st.label, Lien: e.url || ''}))));
 }).catch(() => { $('next').innerHTML = '<p>Impossible de charger les CTF.</p>'; });
 }

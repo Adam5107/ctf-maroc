@@ -29,3 +29,13 @@ test('quals online puis finale sur place', () => {
   assert.equal(status({start: day(20), end: day(21), quals_start: day(-10), quals_end: day(-9)}).label, 'Finale dans 20 j');
   assert.equal(status({start: day(0), end: day(1), quals_start: day(-10), quals_end: day(-9)}).label, 'Finale en cours');
 });
+
+test('lien Google Agenda : fin exclusive et titre', () => {
+  const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('function where'));
+  const gcal = new Function(s + ';return gcal;')();
+  const u = new URL(gcal('Finale : X', '2027-05-09', '2027-05-10', {format: 'onsite', city: 'Dakhla', country: 'Maroc', url: 'https://a.b', confirmed: true}));
+  assert.equal(u.hostname, 'calendar.google.com');
+  assert.equal(u.searchParams.get('dates'), '20270509/20270511');
+  assert.equal(u.searchParams.get('text'), 'Finale : X');
+  assert.equal(u.searchParams.get('location'), 'Dakhla, Maroc');
+});

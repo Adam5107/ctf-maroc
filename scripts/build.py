@@ -36,6 +36,15 @@ def curated() -> list[dict]:
     return out
 
 
+# Restrictions CTFtime -> éligibilité du site. None = on ignore l'événement.
+RESTRICTIONS = {
+    "open": "open",
+    "academic": "students_any",
+    "prequalified": "qualified",
+    "high-school": None,
+}
+
+
 def from_ctftime(skip_ids: set[int]) -> list[dict]:
     path = DATA / "ctftime.json"
     if not path.exists():
@@ -43,6 +52,9 @@ def from_ctftime(skip_ids: set[int]) -> list[dict]:
     out = []
     for c in json.loads(path.read_text(encoding="utf-8")).get("events", []):
         if c.get("id") in skip_ids:
+            continue
+        elig = RESTRICTIONS.get((c.get("restrictions") or "Open").strip().lower(), "open")
+        if elig is None:  # réservé aux lycéens : hors cible
             continue
         onsite = bool(c.get("onsite"))
         loc = (c.get("location") or "").strip()
@@ -61,7 +73,7 @@ def from_ctftime(skip_ids: set[int]) -> list[dict]:
             "start": as_date(c.get("start")), "end": as_date(c.get("finish")),
             "confirmed": True, "reg_deadline": None, "reg_url": c.get("url"),
             "years": [1, 2, 3, 4, 5],
-            "eligibility": "open" if (c.get("restrictions") or "Open") == "Open" else "academic_email",
+            "eligibility": elig,
             "level": None, "team": None, "fees": None, "travel_covered": "unknown",
             "visa": ("none" if country.lower() in NO_VISA else "unknown") if onsite else "none",
             "notes": c.get("format") or "", "origin": "ctftime",

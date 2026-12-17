@@ -55,3 +55,16 @@ def test_ics_has_quals_and_final():
     assert text.count("BEGIN:VEVENT") == 3
     assert "SUMMARY:Finale : X" in text and "Quals online : X" in text
     assert "DTEND;VALUE=DATE:20270512" in text
+
+
+def test_ctftime_restrictions(tmp_path, monkeypatch):
+    base = {"start": "2027-01-10T08:00:00+00:00", "finish": "2027-01-11T08:00:00+00:00",
+            "onsite": False, "location": "", "format": "Jeopardy"}
+    rows = [("Open", "open"), ("Academic", "students_any"), ("Prequalified", "qualified"), ("High-school", None)]
+    data = {"events": [{**base, "id": i, "title": r, "restrictions": r, "ctftime_url": f"https://ctftime.org/event/{i}/"}
+                       for i, (r, _) in enumerate(rows, 1)]}
+    (tmp_path / "ctftime.json").write_text(json.dumps(data))
+    monkeypatch.setattr(build, "DATA", tmp_path)
+    out = {e["name"]: e["eligibility"] for e in build.from_ctftime(skip_ids=set())}
+    for r, want in rows:
+        assert out.get(r) == want

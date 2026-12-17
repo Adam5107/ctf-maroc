@@ -6,7 +6,8 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 ## Ce que fait le site
 
 - Le prochain CTF sur place, avec le compte à rebours.
-- Une liste par mois, avec filtres : sur place ou online, Maroc ou étranger, ville, année d'études, niveau, sans visa.
+- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc ou étranger, ville, année d'études, niveau, sans visa.
+- Un lien « + Google Agenda » par CTF pour ajouter les quals, la finale ou la date limite une par une.
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
 - Un flux `calendar.ics` à ajouter dans Google Calendar, avec les quals, les finales et les dates limites d'inscription.
@@ -16,7 +17,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 | Source | Comment |
 |---|---|
 | `data/events.yaml` | Liste tenue à la main : CTF marocains qui reviennent chaque année et CTF étudiants à l'étranger. Les dates non annoncées sont marquées `confirmed: false`. |
-| API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. |
+| API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». |
 | Issues et pull requests | Les clubs ajoutent leurs events avec le formulaire « Ajouter un CTF ». |
 
 `scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json` et `site/calendar.ics`.
