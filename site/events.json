@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:45:12+00:00",
+ "built_at": "2026-12-17T22:46:18+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -477,6 +477,39 @@
    "notes": "Mois estimés d'après 2026 (mars-avril). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. L'école s'inscrit, renseigne-toi auprès de ton club ou d'un prof.",
    "quals_start": null,
    "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "hackday-2027",
+   "name": "HackDay (ESIEE Paris)",
+   "organizer": "Étudiants d'ESIEE Paris",
+   "url": "https://ctftime.org/ctf/1060",
+   "source": "https://ctftime.org/event/3039",
+   "format": "hybrid",
+   "city": "Paris",
+   "country": "France",
+   "venue": "ESIEE Paris",
+   "quals_start": "2027-01-22",
+   "quals_end": "2027-01-24",
+   "start": "2027-03-26",
+   "end": "2027-03-27",
+   "confirmed": false,
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "intermediate",
+   "team": "équipe",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Réservé aux équipes d'étudiants. Dates estimées d'après 2026 : quals online du 23 au 25 janvier, 25 équipes en finale sur place à ESIEE Paris les 27-28 mars. Jeopardy : crypto, forensic, hardware, web, stégano, reverse. France : visa Schengen pour un Marocain.",
    "origin": "liste"
   },
   {
