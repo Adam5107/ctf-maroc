@@ -13,8 +13,9 @@ permissions:
   pages: write
   id-token: write
 
+# Une PR a son propre groupe : elle n'annule jamais une mise à jour du site.
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
   cancel-in-progress: true
 
 jobs:
