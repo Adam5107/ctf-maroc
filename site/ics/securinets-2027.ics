@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:securinets-2027@ctf-calendar-maroc
+DTSTAMP:20261217T235215Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271220
+SUMMARY:Finale : Securinets CTF 2027 (quals et finale) (date estimée)
+LOCATION:Tunis\, Tunisie
+DESCRIPTION:Dates estimées d'après 2026 : quals online de 36 h à la mi-o
+ ctobre\, finale sur place à l'INSAT mi-décembre. En 2026\, le top 10 int
+ ernational et le top 10 MENA allaient en finale après un entretien techni
+ que\, avec vol et hôtel payés pour le top 2 international. Pas de visa p
+ our un Marocain en Tunisie.\nhttps://ctftime.org/event/3364
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
+ dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
+ dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:securinets-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261217T235215Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:Quals online : Securinets CTF 2027 (quals et finale) (date estimée
+ )
+LOCATION:Online
+DESCRIPTION:https://ctftime.org/event/3364
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
+ mée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
+ mée) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

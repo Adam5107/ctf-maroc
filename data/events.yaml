@@ -217,6 +217,32 @@
   visa: none
   notes: "Quals online de 36 h (quals.securinets.tn). Top 10 international + top 10 MENA vont en finale, après un entretien technique. Vol et hôtel payés pour le top 2 international, aide possible pour les autres. Pas de visa pour un Marocain en Tunisie."
 
+- id: securinets-2027
+  name: Securinets CTF 2027 (quals et finale)
+  organizer: Securinets, INSAT
+  url: https://ctftime.org/event/3364
+  source: https://ctftime.org/event/3364
+  format: hybrid
+  city: Tunis
+  country: Tunisie
+  venue: INSAT
+  quals_start: 2027-10-16
+  quals_end: 2027-10-17
+  start: 2027-12-18
+  end: 2027-12-19
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: advanced
+  team: null
+  fees: inconnu
+  travel_covered: partial
+  visa: none
+  notes: "Dates estimées d'après 2026 : quals online de 36 h à la mi-octobre, finale sur place à l'INSAT mi-décembre. En 2026, le top 10 international et le top 10 MENA allaient en finale après un entretien technique, avec vol et hôtel payés pour le top 2 international. Pas de visa pour un Marocain en Tunisie."
+
 - id: blackhat-mea-2027
   name: Black Hat MEA CTF — finale
   organizer: Black Hat MEA / SAFCSP

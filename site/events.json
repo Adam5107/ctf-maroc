@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:51:54+00:00",
+ "built_at": "2026-12-17T23:52:15+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1368,6 +1368,40 @@
    "notes": "Chaque année en décembre (2024 : 13-15 déc.). Inscription avec l'email universitaire ; si l'université n'est pas listée, un prof signe le formulaire gratuit de HTB, quelques semaines avant.",
    "quals_start": null,
    "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "securinets-2027",
+   "name": "Securinets CTF 2027 (quals et finale)",
+   "organizer": "Securinets, INSAT",
+   "url": "https://ctftime.org/event/3364",
+   "source": "https://ctftime.org/event/3364",
+   "format": "hybrid",
+   "city": "Tunis",
+   "country": "Tunisie",
+   "venue": "INSAT",
+   "quals_start": "2027-10-16",
+   "quals_end": "2027-10-17",
+   "start": "2027-12-18",
+   "end": "2027-12-19",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "advanced",
+   "team": null,
+   "fees": "inconnu",
+   "travel_covered": "partial",
+   "visa": "none",
+   "notes": "Dates estimées d'après 2026 : quals online de 36 h à la mi-octobre, finale sur place à l'INSAT mi-décembre. En 2026, le top 10 international et le top 10 MENA allaient en finale après un entretien technique, avec vol et hôtel payés pour le top 2 international. Pas de visa pour un Marocain en Tunisie.",
    "origin": "liste"
   },
   {
