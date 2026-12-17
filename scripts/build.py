@@ -164,6 +164,10 @@ def main() -> None:
     (SITE / "calendar-sur-place.ics").write_text(ics(place, "CTF Maroc — sur place"), encoding="utf-8")
     n = write_single_ics(events, date.today())
     (SITE / "feed.xml").write_text(rss(events, date.today()), encoding="utf-8")
+    (SITE / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        f"<url><loc>{SITE_URL}</loc><lastmod>{date.today().isoformat()}</lastmod><changefreq>daily</changefreq></url></urlset>\n",
+        encoding="utf-8")
     print(f"{len(events)} events ({len(place)} sur place ou hybrides) -> site/events.json, site/calendar.ics, site/calendar-sur-place.ics, {n} fichiers site/ics/")
 
 
