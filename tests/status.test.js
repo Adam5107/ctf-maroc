@@ -48,3 +48,16 @@ test('chaque id utilisé par app.js existe dans index.html', () => {
   const missing = [...ids].filter(id => !html.includes(`id="${id}"`));
   assert.deepEqual(missing, []);
 });
+
+test('message WhatsApp avec quals et finale', () => {
+  const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('function where'));
+  global.location = {href: 'https://x.github.io/ctf-maroc/'};
+  const share = new Function(s + ';return share;')();
+  const t2 = new Date(), iso2 = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const q = iso2(new Date(t2.getFullYear() + 1, 0, 10)), f = iso2(new Date(t2.getFullYear() + 1, 2, 5));
+  const u = new URL(share({id: 'x-1', name: 'X', format: 'hybrid', city: 'Paris', quals_start: q, start: f}));
+  const text = u.searchParams.get('text');
+  assert.equal(u.hostname, 'wa.me');
+  assert.match(text, /^X : quals online le 10 janvier \d{4}, finale le 5 mars \d{4}, à Paris\./);
+  assert.match(text, /https:\/\/x\.github\.io\/ctf-maroc\/#x-1$/);
+});

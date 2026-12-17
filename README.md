@@ -7,7 +7,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 
 - Le prochain CTF sur place, avec le compte à rebours.
 - Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc ou étranger, ville, année d'études, niveau, sans visa.
-- Un lien « + Google Agenda » par CTF pour ajouter les quals, la finale ou la date limite une par une.
+- Par CTF : des liens « + Google Agenda » (quals, finale, date limite) et un message prêt à partager sur WhatsApp.
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
 - Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place).

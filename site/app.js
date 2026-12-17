@@ -89,7 +89,16 @@ function calLinks(e) {
   if (e.quals_start && parse(e.quals_end || e.quals_start) >= today) l.push(['Quals', gcal(`Quals online : ${e.name}`, e.quals_start, e.quals_end, e)]);
   l.push([e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
   if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Date limite', gcal(`Inscription : ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
-  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')}</p>`;
+  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')} · <a href="${esc(share(e))}" target="_blank" rel="noopener">Partager sur WhatsApp</a></p>`;
+}
+
+// Message prêt à envoyer dans le groupe du club.
+function share(e) {
+  const page = new URL('#' + e.id, location.href).href;
+  const when = e.quals_start && parse(e.quals_end || e.quals_start) >= today
+    ? `quals online le ${fmt(e.quals_start)}, finale le ${fmt(e.start)}` : `le ${fmt(e.start)}`;
+  const place = e.format === 'online' ? 'online' : `à ${e.city}`;
+  return 'https://wa.me/?text=' + encodeURIComponent(`${e.name} : ${when}, ${place}.\n${page}`);
 }
 
 function where(e) {
