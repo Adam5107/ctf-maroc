@@ -70,3 +70,25 @@ test('chaque pays étranger des données a une région', () => {
   const missing = [...countries].filter(c => !['Maroc', 'Online', 'À confirmer'].includes(c) && !region({country: c}));
   assert.deepEqual(missing, []);
 });
+
+test('filtres : région Amériques et « Mes CTF »', () => {
+  const store = {'ctf-maroc-favoris': JSON.stringify(['b'])};
+  const ui = {'f-type': {value: 'all'}, 'f-where': {value: 'americas'}, 'f-city': {value: ''}, 'f-year': {value: ''},
+              'f-level': {value: ''}, 'f-novisa': {checked: false}, 'f-past': {checked: false}, 'f-fav': {checked: false}, 'f-q': {value: ''}};
+  const body = src.slice(src.indexOf('const MONTHS'), src.indexOf('function tags'));
+  const make = new Function('$', 'localStorage', body + ';return (ev) => { all = ev; return filtered().map(e => e.id); };');
+  const run = make(id => ui[id], {getItem: k => store[k] ?? null, setItem: () => {}});
+  const ev = [{id: 'a', country: 'États-Unis', format: 'hybrid', _st: {key: 'later'}},
+              {id: 'b', country: 'France', format: 'onsite', _st: {key: 'later'}}];
+  assert.deepEqual(run(ev), ['a']);
+  ui['f-where'].value = 'all'; ui['f-fav'].checked = true;
+  assert.deepEqual(run(ev), ['b']);
+});
+
+test('chaque région du filtre « Où » existe dans app.js', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'site', 'index.html'), 'utf8');
+  const sel = html.slice(html.indexOf('id="f-where"'), html.indexOf('</select>', html.indexOf('id="f-where"')));
+  const values = [...sel.matchAll(/value="([^"]+)"/g)].map(m => m[1]).filter(v => !['all', 'ma', 'abroad'].includes(v));
+  const REGION = new Function(src.slice(src.indexOf('const REGION'), src.indexOf('const region')) + ';return REGION;')();
+  for (const v of values) assert.ok(v in REGION, v);
+});

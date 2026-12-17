@@ -50,17 +50,26 @@ function status(e) {
 
 let all = [], cityPick = '';
 
+// « Mes CTF » : les CTF suivis, gardés dans ce navigateur seulement.
+const FAV_KEY = 'ctf-maroc-favoris';
+const favs = new Set((() => { try { return JSON.parse(localStorage.getItem(FAV_KEY)) || []; } catch { return []; } })());
+function toggleFav(id) {
+  favs.has(id) ? favs.delete(id) : favs.add(id);
+  try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch {}
+}
+
 function filtered() {
   const t = $('f-type').value, w = $('f-where').value, c = $('f-city').value || cityPick,
-        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, past = $('f-past').checked,
+        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, past = $('f-past').checked, fav = $('f-fav').checked,
         q = norm($('f-q').value.trim());
   return all.filter(e => {
+    if (fav && !favs.has(e.id)) return false;
     if (q && !norm([e.name, e.organizer, e.city, e.country, e.venue, e.notes].join(' ')).includes(q)) return false;
     if (t === 'place' && e.format === 'online') return false;
     if (t === 'online' && e.format !== 'online') return false;
     if (w === 'ma' && !isMa(e)) return false;
     if (w === 'abroad' && (isMa(e) || e.format === 'online')) return false;
-    if (['mena', 'europe', 'asia'].includes(w) && (e.format === 'online' || region(e) !== w)) return false;
+    if (w in REGION && (e.format === 'online' || region(e) !== w)) return false;
     if (c && e.city !== c) return false;
     if (y && !(e.years || []).includes(Number(y))) return false;
     if (l && e.level && e.level !== l) return false;
@@ -126,7 +135,8 @@ function render() {
     const span = f > s ? `au ${f.getDate()} ${MONTHS[f.getMonth()].slice(0, 4)}.` : '';
     const url = /^https:\/\//.test(e.url || '') ? e.url : null;
     html += `<article class="ev" id="${esc(e.id)}"><div class="day">${s.getDate()}<small>${esc(span)}</small></div><div>
-      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <a class="anchor" href="#${esc(e.id)}" title="Lien vers ce CTF" aria-label="Lien vers ce CTF">#</a></h3>
+      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <a class="anchor" href="#${esc(e.id)}" title="Lien vers ce CTF" aria-label="Lien vers ce CTF">#</a>
+        <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}" title="Ajouter à mes CTF">${favs.has(e.id) ? '★ Suivi' : '☆ Suivre'}</button></h3>
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
@@ -134,7 +144,9 @@ function render() {
       ${e.checked ? `<p class="checked">Infos vérifiées le ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : ''}
       ${calLinks(e)}</div></article>`;
   }
-  $('list').innerHTML = html || '<p class="muted">Aucun CTF pour ces filtres.</p>';
+  $('list').innerHTML = html || ($('f-fav').checked && !favs.size
+    ? '<p class="muted">Tu ne suis aucun CTF. Clique sur « ☆ Suivre » sur un CTF pour le garder ici.</p>'
+    : '<p class="muted">Aucun CTF pour ces filtres.</p>');
 }
 
 function renderNext() {
@@ -203,8 +215,15 @@ fetch('events.json').then(r => r.json()).then(d => {
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
   render();
   if (target) document.getElementById(hash)?.scrollIntoView();
-  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); });
+  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); });
   $('f-q').addEventListener('input', render);
+  $('list').addEventListener('click', ev => {
+    const b = ev.target.closest('[data-fav]'); if (!b) return;
+    toggleFav(b.dataset.fav);
+    if ($('f-fav').checked) return render();
+    const on = favs.has(b.dataset.fav);
+    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★ Suivi' : '☆ Suivre';
+  });
   addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Début: e.start, Fin: e.end, Lieu: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Statut: e._st.label, Lien: e.url || ''}))));
 }).catch(() => { $('next').innerHTML = '<p>Impossible de charger les CTF.</p>'; });
 }
