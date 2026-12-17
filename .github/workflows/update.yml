@@ -46,6 +46,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: |
           if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(date -u +%u)" = 1 ]; then python scripts/check_links.py; else echo "Pas lundi."; fi
+      - name: Fiches à revoir (terminées, dates estimées proches, anciennes)
+        run: python scripts/stale.py
   build:
     needs: test
     runs-on: ubuntu-latest

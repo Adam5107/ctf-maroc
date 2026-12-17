@@ -193,3 +193,16 @@ def test_rss_feed():
     assert [i.getElementsByTagName("guid")[0].firstChild.data for i in items] == ["b", "a"]
     desc = items[0].getElementsByTagName("description")[0].firstChild.data
     assert "sur place · Rabat, Maroc" in desc and "le 1 févr. 2027" in desc
+
+
+def test_stale_review():
+    from datetime import date
+    import stale
+    evs = [
+        {"id": "fini", "start": "2026-12-01", "end": "2026-12-02", "confirmed": True, "checked": "2026-12-01"},
+        {"id": "bientot", "start": "2027-01-10", "confirmed": False, "checked": "2026-12-17"},
+        {"id": "vieux", "start": "2027-09-01", "confirmed": True, "checked": "2026-06-01"},
+        {"id": "ok", "start": "2027-09-01", "confirmed": False, "checked": "2026-12-17"},
+    ]
+    rows = stale.review(evs, date(2026, 12, 17))
+    assert [(a, b) for a, b, _ in rows] == [("terminé", "fini"), ("date estimée", "bientot"), ("ancienne", "vieux")]

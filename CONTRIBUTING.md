@@ -10,6 +10,8 @@ Ouvre une issue « Ajouter un CTF » sur GitHub et remplis le formulaire. Quelqu
 
 Avant tout, regarde `data/exclus.md` : les CTF déjà vérifiés et laissés de côté y sont, avec la raison.
 
+Pour savoir quoi mettre à jour : `python3 scripts/stale.py` liste les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent dans moins de 45 jours et les fiches pas vérifiées depuis 4 mois. La CI l'écrit aussi chaque jour dans le résumé du run.
+
 1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier.
 2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
