@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:codegate-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270724
+SUMMARY:Finale : CODEGATE CTF (date estimée)
+LOCATION:Séoul\, Corée du Sud
+DESCRIPTION:Dates estimées d'après 2026 (préliminaires online le 28 mars
+ \, finale à la COEX de Séoul les 23-24 juillet). Division générale : 2
+ 0 équipes en finale\, 4 joueurs sur place avec pièce d'identité. Divisi
+ on Junior en solo pour les personnes nées en 2008 ou après. Visa pour la
+  Corée à vérifier.\nhttps://ctftime.org/event/3131
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codegate-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Quals online : CODEGATE CTF (date estimée)
+LOCATION:Online
+DESCRIPTION:https://ctftime.org/event/3131
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

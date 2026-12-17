@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hackday-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270328
+SUMMARY:Finale : HackDay (ESIEE Paris) (date estimée)
+LOCATION:Paris\, France
+DESCRIPTION:Réservé aux équipes d'étudiants. Dates estimées d'après 2
+ 026 : quals online du 23 au 25 janvier\, 25 équipes en finale sur place 
+ à ESIEE Paris les 27-28 mars. Jeopardy : crypto\, forensic\, hardware\, w
+ eb\, stégano\, reverse. France : visa Schengen pour un Marocain.\nhttps:/
+ /ctftime.org/ctf/1060
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : HackDay (ESIEE Paris) (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : HackDay (ESIEE Paris) (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackday-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Quals online : HackDay (ESIEE Paris) (date estimée)
+LOCATION:Online
+DESCRIPTION:https://ctftime.org/ctf/1060
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : HackDay (ESIEE Paris) (date estimée) dans 7 jou
+ rs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : HackDay (ESIEE Paris) (date estimée) dans 1 jou
+ r
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:csaw-mena-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:CSAW MENA (finale) (date estimée)
+LOCATION:Abu Dhabi\, Émirats arabes unis
+DESCRIPTION:Pour étudiants universitaires de la région MENA\, finale sur 
+ place à NYU Abu Dhabi. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estim
+ ée.\nhttps://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:CSAW MENA (finale) (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CSAW MENA (finale) (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c2c-ctf-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270814
+SUMMARY:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée)
+LOCATION:À confirmer\, À confirmer
+DESCRIPTION:Quals online en solo pour les étudiants de 18 ans ou plus\, in
+ scrits avec l'email de l'université. Les finalistes sont mélangés en é
+ quipes internationales de 5. Logement et repas offerts en finale\, voyage 
+ à ta charge. 2026 : inscription jusqu'au 13 février\, quals 14-15 févri
+ er\, finale à Bali 10-14 août. Le pays hôte change chaque année \; dat
+ es 2027 estimées.\nhttps://c2c-ctf2026.ui.ac.id/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
+ ) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
+ ) dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c-ctf-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date estim
+ ée)
+LOCATION:Online
+DESCRIPTION:https://c2c-ctf2026.ui.ac.id/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
+ timée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
+ timée) dans 1 jour
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c-ctf-2027-deadline@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-CoE)
+LOCATION:À confirmer\, À confirmer
+DESCRIPTION:
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
+ CoE) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
+ CoE) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

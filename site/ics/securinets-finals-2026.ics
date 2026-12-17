@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:securinets-finals-2026@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Finale : Securinets CTF Finals 2026
+LOCATION:Tunis\, Tunisie
+DESCRIPTION:Quals online de 36 h (quals.securinets.tn). Top 10 internationa
+ l + top 10 MENA vont en finale\, après un entretien technique. Vol et hô
+ tel payés pour le top 2 international\, aide possible pour les autres. Pa
+ s de visa pour un Marocain en Tunisie.\nhttps://ctftime.org/event/3520
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:securinets-finals-2026-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261019
+SUMMARY:Quals online : Securinets CTF Finals 2026
+LOCATION:Online
+DESCRIPTION:https://ctftime.org/event/3520
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

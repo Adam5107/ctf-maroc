@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:citeflag-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:Quals online : CITEFLAG (date estimée)
+LOCATION:Online (finale à Tanger\, date pas annoncée)
+DESCRIPTION:Quals online de 24 h ouvertes à tous (3-4 avril en 2026\, de 2
+ 3 h à 23 h heure du Maroc). Les 10 meilleures équipes de la division ét
+ udiants marocains vont en finale sur place à Tanger. Organisé avec le CM
+ C TTA de Tanger. Dates 2027 estimées.\nhttps://ctftime.org/event/3175
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : CITEFLAG (date estimée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : CITEFLAG (date estimée) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

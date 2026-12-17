@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:htb-cyber-apocalypse-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270729
+SUMMARY:HTB Cyber Apocalypse (date estimée)
+LOCATION:Online
+DESCRIPTION:Gratuit\, 5 jours\, possible en solo. 2026 : 24-29 juillet\, in
+ scriptions ouvertes le 12 juin. Date 2027 estimée.\nhttps://www.hackthebo
+ x.com/events/cyber-apocalypse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:HTB Cyber Apocalypse (date estimée) dans 7 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

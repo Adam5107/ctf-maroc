@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:primectf-africa-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:PrimeCTF-Africa (CyLab Security Academy) (date estimée)
+LOCATION:Online
+DESCRIPTION:Pour les étudiants d'Afrique\, avec une catégorie College Jun
+ ior pour la 1re et la 2e année\, et un prix pour l'Afrique du Nord. 2026 
+ : 10 juin\, online avec des points de rencontre par pays. Date 2027 estim
+ ée.\nhttps://cylab-africa.github.io/events/primectf-2026.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:PrimeCTF-Africa (CyLab Security Academy) (date estimée) dans 7
+  jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

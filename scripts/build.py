@@ -3,6 +3,7 @@
 Usage : python scripts/build.py
 """
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -92,12 +93,14 @@ def ics_escape(s: str) -> str:
     return (s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
-def ics(events: list[dict], name: str = "CTF Maroc — étudiants") -> str:
+def ics(events: list[dict], name: str | None = "CTF Maroc — étudiants") -> str:
+    """Flux .ics. Avec name=None : fichier à importer une fois (un seul CTF), sans nom d'agenda."""
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ctf-calendar-maroc//FR",
-             "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{name}",
-             # Demande aux agendas abonnés de relire le flux deux fois par jour.
-             "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ctf-calendar-maroc//FR", "CALSCALE:GREGORIAN"]
+    if name:
+        lines.append(f"X-WR-CALNAME:{name}")
+        # Demande aux agendas abonnés de relire le flux deux fois par jour.
+        lines.extend(["REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"])
 
     def add(uid, summary, start, end, desc, where, alarms=()):
         d1 = date.fromisoformat(start)
@@ -151,7 +154,25 @@ def main() -> None:
     # Flux réduit aux CTF avec une épreuve sur place (finales des hybrides comprises).
     place = [e for e in events if e["format"] != "online"]
     (SITE / "calendar-sur-place.ics").write_text(ics(place, "CTF Maroc — sur place"), encoding="utf-8")
-    print(f"{len(events)} events ({len(place)} sur place ou hybrides) -> site/events.json, site/calendar.ics, site/calendar-sur-place.ics")
+    n = write_single_ics(events, date.today())
+    print(f"{len(events)} events ({len(place)} sur place ou hybrides) -> site/events.json, site/calendar.ics, site/calendar-sur-place.ics, {n} fichiers site/ics/")
+
+
+def write_single_ics(events: list[dict], today: date) -> int:
+    """Un .ics par CTF pas encore terminé, pour Apple Agenda et Outlook (bouton sur chaque fiche)."""
+    out = SITE / "ics"
+    out.mkdir(exist_ok=True)
+    for old in out.glob("*.ics"):
+        old.unlink()
+    n = 0
+    for e in events:
+        if not e.get("start") or date.fromisoformat(e.get("end") or e["start"]) < today:
+            continue
+        if not re.fullmatch(r"[a-z0-9-]+", e["id"]):
+            continue
+        (out / f"{e['id']}.ics").write_text(ics([e], None), encoding="utf-8")
+        n += 1
+    return n
 
 
 if __name__ == "__main__":

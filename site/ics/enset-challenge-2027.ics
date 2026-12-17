@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:enset-challenge-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:ENSET Challenge CTF (date estimée)
+LOCATION:Mohammedia\, Maroc
+DESCRIPTION:Quals online\, puis les 10 meilleures équipes jouent la finale
+  de nuit sur place à l'ENSET (21 h - 9 h). En 2026 : finale du 16 au 17 a
+ vril. Équipes de 3.\nhttps://gdg.community.dev/events/details/google-gdg-
+ on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-moh
+ ammedia-mohammedia-morocco-presents-enset-challenge-2026-ctf/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:ENSET Challenge CTF (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ENSET Challenge CTF (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

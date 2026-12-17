@@ -144,3 +144,19 @@ def test_final_tbd():
 def test_bool_enum_hint():
     errs = validate.check([{"id": "x", "name": "X", "travel_covered": False}])
     assert any("guillemets" in e for e in errs)
+
+
+def test_single_ics(tmp_path, monkeypatch):
+    from datetime import date
+    monkeypatch.setattr(build, "SITE", tmp_path)
+    ev = [
+        {"id": "futur-ctf", "name": "Futur", "format": "onsite", "city": "Rabat", "country": "Maroc",
+         "start": "2030-01-10", "end": "2030-01-11", "confirmed": True, "notes": "", "url": "https://a.b"},
+        {"id": "vieux-ctf", "name": "Vieux", "format": "online", "city": "Online", "country": "Online",
+         "start": "2020-01-10", "end": "2020-01-11", "confirmed": True},
+    ]
+    assert build.write_single_ics(ev, date(2026, 12, 17)) == 1
+    txt = (tmp_path / "ics" / "futur-ctf.ics").read_text(encoding="utf-8")
+    assert "X-WR-CALNAME" not in txt and "REFRESH-INTERVAL" not in txt
+    assert "SUMMARY:Futur" in txt and "BEGIN:VALARM" in txt
+    assert not (tmp_path / "ics" / "vieux-ctf.ics").exists()

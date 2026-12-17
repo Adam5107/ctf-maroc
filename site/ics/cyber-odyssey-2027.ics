@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cyber-odyssey-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271208
+SUMMARY:Cyber Odyssey (date estimée)
+LOCATION:Khouribga\, Maroc
+DESCRIPTION:2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant 
+ de 8 h pour clubs et écoles (25 équipes de 18 établissements)\, CTF pri
+ ncipal de 24 h avec une division étudiants (10 équipes présélectionné
+ es en octobre) et une division open.\nhttps://fr.hespress.com/452460-cyber
+ -odyssey-2025-un-rendez-vous-strategique-pour-le-maroc-numerique.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Cyber Odyssey (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Cyber Odyssey (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

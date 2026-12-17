@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:defcamp-dctf-2027@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:Finale : DefCamp CTF (D-CTF) (date estimée)
+LOCATION:Bucarest\, Roumanie
+DESCRIPTION:Quals online Jeopardy en septembre\, ouvertes à tous. Les meil
+ leures équipes jouent la finale Attack & Defence sur place pendant DefCam
+ p\, en novembre (19-20 nov. en 2026). Roumanie : visa Schengen pour un Mar
+ ocain.\nhttps://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-th
+ e-hacking-village/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : DefCamp CTF (D-CTF) (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : DefCamp CTF (D-CTF) (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:defcamp-dctf-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Quals online : DefCamp CTF (D-CTF) (date estimée)
+LOCATION:Online
+DESCRIPTION:https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at
+ -the-hacking-village/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : DefCamp CTF (D-CTF) (date estimée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : DefCamp CTF (D-CTF) (date estimée) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

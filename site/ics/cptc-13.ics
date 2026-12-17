@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cptc-13@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280116
+SUMMARY:Finale : CPTC (Collegiate Penetration Testing Competition) (date es
+ timée)
+LOCATION:Rochester\, États-Unis
+DESCRIPTION:Pas un CTF classique : un vrai test d'intrusion avec rapport et
+  présentation devant un jury. L'université inscrit une équipe de 3 à 6
+  étudiants avec au moins un coach. Qualif en ligne dès septembre\, puis 
+ régionale Moyen-Orient\, Afrique et Europe (25 oct. 2025\, organisée par
+  RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT
+  en janvier. Dates estimées. États-Unis : visa requis.\nhttps://cp.tc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
+ e estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
+ e estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cptc-13-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:Quals online : CPTC (Collegiate Penetration Testing Competition) (d
+ ate estimée)
+LOCATION:Online
+DESCRIPTION:https://cp.tc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
+ ) (date estimée) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
+ ) (date estimée) dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

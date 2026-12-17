@@ -108,7 +108,7 @@ function calLinks(e) {
   l.push(e.final_tbd ? ['Quals', gcal(`Quals online : ${e.name}`, e.start, e.end, e)]
     : [e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
   if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Date limite', gcal(`Inscription : ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
-  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')} · <a href="${esc(share(e))}" target="_blank" rel="noopener">Partager sur WhatsApp</a></p>`;
+  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')} · <a href="ics/${encodeURIComponent(e.id)}.ics" download>Apple ou Outlook (.ics)</a> · <a href="${esc(share(e))}" target="_blank" rel="noopener">Partager sur WhatsApp</a></p>`;
 }
 
 // Message prêt à envoyer dans le groupe du club.

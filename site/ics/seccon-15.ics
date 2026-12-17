@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:seccon-15@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:SECCON CTF 15 (finale internationale) (date estimée)
+LOCATION:Tokyo\, Japon
+DESCRIPTION:Les quals online de 24 h ne sont pas encore annoncées (13-14 d
+ éc. en 2025). Les 8 meilleures équipes internationales vont en finale à
+  Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annon
+ cée le 20 février 2027 à Tokyo\, et la finale a lieu en même temps : d
+ ates estimées. Visa pour le Japon à vérifier.\nhttps://ctftime.org/even
+ t/3106
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:SECCON CTF 15 (finale internationale) (date estimée) dans 14 j
+ ours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SECCON CTF 15 (finale internationale) (date estimée) dans 3 jo
+ urs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

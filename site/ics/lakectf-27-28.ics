@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lakectf-27-28@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20280428
+DTEND;VALUE=DATE:20280429
+SUMMARY:Finale : LakeCTF (finale à l'EPFL) (date estimée)
+LOCATION:Lausanne\, Suisse
+DESCRIPTION:Quals online de 24 h ouvertes à tous\, mais seul le top 10 des
+  équipes académiques (étudiants) est invité à la finale sur place à 
+ l'EPFL\, logement payé \; le voyage n'est pas mentionné. Édition 2026-2
+ 7 : quals du 27 au 28 nov. 2026 (déjà passées)\, finale vers début mai
+  2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivant
+ e. Suisse : visa Schengen requis.\nhttps://lakectf.epfl.ch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : LakeCTF (finale à l'EPFL) (date estimée) dans 14 jou
+ rs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : LakeCTF (finale à l'EPFL) (date estimée) dans 3 jour
+ s
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lakectf-27-28-quals@ctf-calendar-maroc
+DTSTAMP:20261217T232844Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271128
+SUMMARY:Quals online : LakeCTF (finale à l'EPFL) (date estimée)
+LOCATION:Online
+DESCRIPTION:https://lakectf.epfl.ch/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : LakeCTF (finale à l'EPFL) (date estimée) dans 
+ 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : LakeCTF (finale à l'EPFL) (date estimée) dans 
+ 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR
