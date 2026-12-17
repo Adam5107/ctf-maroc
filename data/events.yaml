@@ -13,7 +13,7 @@
 #   years         années d'études acceptées (1 à 5)
 #   eligibility   open | students_morocco | students_any | academic_email | uni_registered | qualified
 #   level         beginner | intermediate | advanced
-#   team          ex. "1-4" ; fees ; travel_covered (yes|no|unknown) ; visa (none|required|unknown) pour un Marocain
+#   team          ex. "1-4" ; fees ; travel_covered (yes|partial|no|unknown, partial = logement payé ou voyage payé pour une partie des équipes) ; visa (none|required|unknown) pour un Marocain
 #   quals_start, quals_end   dates des qualifications online, si la finale est sur place
 #   notes
 
@@ -213,7 +213,7 @@
   level: advanced
   team: "équipe"
   fees: inconnu
-  travel_covered: unknown
+  travel_covered: partial
   visa: none
   notes: "Quals online de 36 h (quals.securinets.tn). Top 10 international + top 10 MENA vont en finale, après un entretien technique. Vol et hôtel payés pour le top 2 international, aide possible pour les autres. Pas de visa pour un Marocain en Tunisie."
 
@@ -690,7 +690,7 @@
   level: intermediate
   team: "solo en quals, équipe de 5 en finale"
   fees: gratuit
-  travel_covered: "no"
+  travel_covered: partial
   visa: unknown
   notes: "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées."
 
@@ -716,7 +716,7 @@
   level: advanced
   team: "équipe d'étudiants (classement académique)"
   fees: gratuit
-  travel_covered: unknown
+  travel_covered: partial
   visa: required
   notes: "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis."
 

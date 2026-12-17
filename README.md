@@ -10,7 +10,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 ## Ce que fait le site
 
 - Le prochain CTF sur place, avec le compte à rebours.
-- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc, étranger ou région (Afrique et Moyen-Orient, Europe, Asie, Amériques), ville, année d'études, niveau, sans visa.
+- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place ou online, Maroc, étranger ou région (Afrique et Moyen-Orient, Europe, Asie, Amériques), ville, année d'études, niveau, sans visa, aide au voyage (logement ou voyage payé pour les finalistes).
 - Par CTF : des liens « + Google Agenda » (quals, finale, date limite), un fichier .ics pour Apple Agenda ou Outlook, et un message prêt à partager sur WhatsApp.
 - « ☆ Suivre » sur un CTF pour le garder dans « Mes CTF » (enregistré dans ton navigateur, sans compte).
 - Les filtres restent dans l'adresse de la page : copie-la pour envoyer « CTF sur place au Maroc » à ton club.

@@ -212,6 +212,8 @@ def rss(events: list[dict], today: date) -> str:
             bits.append(f"inscription avant le {jour_fr(e['reg_deadline'])}")
         if e.get("visa") == "required":
             bits.append("visa à demander")
+        if e["format"] != "online" and e.get("travel_covered") in ("yes", "partial"):
+            bits.append("voyage payé" if e["travel_covered"] == "yes" else "aide au voyage")
         pub = datetime.combine(date.fromisoformat(str(e.get("checked") or today)[:10]), datetime.min.time(), timezone.utc)
         items.append(
             "<item>"

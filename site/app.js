@@ -67,7 +67,7 @@ function toggleFav(id) {
 
 function filtered() {
   const t = $('f-type').value, w = $('f-where').value, c = $('f-city').value || cityPick,
-        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, past = $('f-past').checked, fav = $('f-fav').checked,
+        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, tr = $('f-travel').checked, past = $('f-past').checked, fav = $('f-fav').checked,
         q = norm($('f-q').value.trim());
   return all.filter(e => {
     if (fav && !favs.has(e.id)) return false;
@@ -81,10 +81,14 @@ function filtered() {
     if (y && !(e.years || []).includes(Number(y))) return false;
     if (l && e.level && e.level !== l) return false;
     if (nv && e.visa !== 'none') return false;
+    if (tr && !['yes', 'partial'].includes(e.travel_covered)) return false;
     if (!past && e._st.key === 'done') return false;
     return true;
   });
 }
+
+// Voyage pour une épreuve à l'étranger (« partial » : logement payé, ou voyage payé pour une partie des équipes).
+const TRAVEL = {yes: 'Voyage payé', partial: 'Aide au voyage', no: 'Voyage à ta charge'};
 
 function tags(e) {
   const st = e._st, cls = {live:'on', deadline:'hot', soon:'on', done:'done'}[st.key] || '';
@@ -93,6 +97,7 @@ function tags(e) {
   if (e.level) t.push(`<span class="tag">${esc(LEVEL[e.level] || e.level)}</span>`);
   if (e.eligibility) t.push(`<span class="tag">${esc(ELIG[e.eligibility] || e.eligibility)}</span>`);
   if (e.format !== 'online' && !isMa(e)) t.push(`<span class="tag">${e.visa === 'none' ? 'Sans visa' : e.visa === 'required' ? 'Visa requis' : 'Visa à vérifier'}</span>`);
+  if (e.format !== 'online' && !isMa(e) && TRAVEL[e.travel_covered]) t.push(`<span class="tag">${TRAVEL[e.travel_covered]}</span>`);
   if (e.team) t.push(`<span class="tag">Équipe ${esc(e.team)}</span>`);
   return t.join('');
 }
@@ -217,7 +222,7 @@ function renderAlerts() {
 })();
 
 // Les filtres sont gardés dans l'adresse (?type=onsite&ou=maroc...), pour partager une recherche avec ton club.
-const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', passes: 'f-past'};
+const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', voyage: 'f-travel', passes: 'f-past'};
 const FILTER_DEFAULTS = {};
 function readUrlFilters() {
   const p = new URLSearchParams(location.search);
@@ -251,7 +256,7 @@ fetch('events.json').then(r => r.json()).then(d => {
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
   render();
   if (target) document.getElementById(hash)?.scrollIntoView();
-  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
+  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('list').addEventListener('click', ev => {
     const b = ev.target.closest('[data-fav]'); if (!b) return;

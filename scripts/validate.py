@@ -14,7 +14,7 @@ ENUMS = {
     "format": {"onsite", "hybrid", "online"},
     "eligibility": {"open", "students_morocco", "students_any", "academic_email", "uni_registered", "qualified"},
     "level": {"beginner", "intermediate", "advanced", None},
-    "travel_covered": {"yes", "no", "unknown", None},
+    "travel_covered": {"yes", "partial", "no", "unknown", None},
     "visa": {"none", "required", "unknown", None},
 }
 
