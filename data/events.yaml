@@ -565,3 +565,28 @@
   travel_covered: unknown
   visa: required
   notes: "Réservé aux équipes d'étudiants. Dates estimées d'après 2026 : quals online du 23 au 25 janvier, 25 équipes en finale sur place à ESIEE Paris les 27-28 mars. Jeopardy : crypto, forensic, hardware, web, stégano, reverse. France : visa Schengen pour un Marocain."
+
+- id: greyctf-2027
+  name: Grey Cat The Flag (NUS Greyhats)
+  organizer: NUS Greyhats, Singapour
+  url: https://ctf.nusgreyhats.org/
+  source: https://ctftime.org/event/3173
+  format: hybrid
+  city: Singapour
+  country: Singapour
+  venue: NUS
+  quals_start: 2027-05-29
+  quals_end: 2027-05-30
+  start: 2027-06-26
+  end: 2027-06-27
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: advanced
+  team: "équipe"
+  fees: gratuit
+  travel_covered: unknown
+  visa: unknown
+  notes: "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Visa pour Singapour à vérifier."

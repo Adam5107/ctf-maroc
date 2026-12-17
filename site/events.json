@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:49:18+00:00",
+ "built_at": "2026-12-17T22:50:06+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -675,6 +675,39 @@
    "travel_covered": "unknown",
    "visa": "required",
    "notes": "Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-2 juin 2027, dates de la finale à confirmer.",
+   "origin": "liste"
+  },
+  {
+   "id": "greyctf-2027",
+   "name": "Grey Cat The Flag (NUS Greyhats)",
+   "organizer": "NUS Greyhats, Singapour",
+   "url": "https://ctf.nusgreyhats.org/",
+   "source": "https://ctftime.org/event/3173",
+   "format": "hybrid",
+   "city": "Singapour",
+   "country": "Singapour",
+   "venue": "NUS",
+   "quals_start": "2027-05-29",
+   "quals_end": "2027-05-30",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "confirmed": false,
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "advanced",
+   "team": "équipe",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "unknown",
+   "notes": "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Visa pour Singapour à vérifier.",
    "origin": "liste"
   },
   {
