@@ -165,3 +165,12 @@ test('eventsLd : CTF à venir en schema.org Event, sans les terminés ni les lie
   assert.equal(ld['@graph'][1].location['@type'], 'VirtualLocation');
   assert.equal(ld['@graph'][1].endDate, '2027-01-01');
 });
+
+test('hors ligne : les fichiers du service worker et les icônes du manifeste existent', () => {
+  const site = path.join(__dirname, '..', 'site');
+  const sw = fs.readFileSync(path.join(site, 'sw.js'), 'utf8');
+  const core = JSON.parse(sw.match(/const CORE = (\[[^\]]+\])/)[1].replace(/'/g, '"'));
+  for (const f of core.filter(f => f !== './')) assert.ok(fs.existsSync(path.join(site, f)), f);
+  const man = JSON.parse(fs.readFileSync(path.join(site, 'manifest.webmanifest'), 'utf8'));
+  for (const i of man.icons) assert.ok(fs.existsSync(path.join(site, i.src)), i.src);
+});

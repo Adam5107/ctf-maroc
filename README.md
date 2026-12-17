@@ -19,6 +19,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 - Un rappel visa en haut de la page quand un CTF sur place dans un pays à visa (France, Suisse…) commence dans 15 à 75 jours.
 - Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place). Les événements ont des rappels (Apple Agenda, Thunderbird ; Google Agenda ignore les rappels d'un agenda abonné).
 - Un flux RSS (`feed.xml`) des CTF à venir, sur place d'abord : un lecteur RSS signale chaque nouveau CTF ajouté.
+- S'installe sur l'écran d'accueil du téléphone et s'ouvre sans réseau, avec la dernière version vue.
 - Des données schema.org (Event) dans la page, pour que Google puisse afficher les CTF à venir dans ses résultats.
 
 ## D'où viennent les données

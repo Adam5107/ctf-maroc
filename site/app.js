@@ -283,4 +283,7 @@ fetch('events.json').then(r => r.json()).then(d => {
   });
   addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Début: e.start, Fin: e.end, Lieu: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Statut: e._st.label, Lien: e.url || ''}))));
 }).catch(() => { $('next').innerHTML = '<p>Impossible de charger les CTF.</p>'; });
+
+// Hors ligne : garde la dernière version vue (pas dans un aperçu intégré dans une autre page).
+if ('serviceWorker' in navigator && location.protocol === 'https:' && self === top) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
