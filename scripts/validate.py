@@ -83,6 +83,11 @@ def to_check(events: list[dict], today, days: int = 60) -> list[str]:
         soon = [x for x in steps if x and today <= x <= today + timedelta(days=days)]
         if soon:
             out.append(f"{e.get('id')} : date estimée, prochaine étape le {min(soon)}")
+    for e in events:
+        c = as_date(e.get("checked"))
+        end = as_date(e.get("end")) or as_date(e.get("start"))
+        if c and end and end >= today and (today - c).days > 90:
+            out.append(f"{e.get('id')} : infos vérifiées il y a plus de 90 jours ({c})")
     return out
 
 

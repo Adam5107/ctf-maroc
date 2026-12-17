@@ -100,3 +100,11 @@ def test_to_check_lists_estimated_dates_soon():
     out = validate.to_check(ev, date(2027, 1, 1))
     assert [w.split(" ")[0] for w in out] == ["a", "d"]
     assert "2027-01-10" in out[1]
+
+
+def test_to_check_flags_old_checks():
+    from datetime import date
+    ev = [{"id": "vieux", "confirmed": True, "start": date(2027, 9, 1), "checked": date(2026, 12, 1)},
+          {"id": "frais", "confirmed": True, "start": date(2027, 9, 1), "checked": date(2027, 3, 1)}]
+    out = validate.to_check(ev, date(2027, 4, 1))
+    assert len(out) == 1 and out[0].startswith("vieux")

@@ -13,7 +13,8 @@ Ouvre une issue « Ajouter un CTF » sur GitHub et remplis le formulaire. Quelqu
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
 4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`.
 5. Si le CTF est aussi sur CTFtime, ajoute `ctftime_id` : on évite ainsi les doublons.
-6. Vérifie avant d'envoyer :
+6. Quand tu vérifies les infos à la source, mets la date du jour dans `checked`. Le site l'affiche avec le lien vers la source.
+7. Vérifie avant d'envoyer :
 
 ```
 python scripts/validate.py
