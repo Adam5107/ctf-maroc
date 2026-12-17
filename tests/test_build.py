@@ -170,7 +170,7 @@ def test_digest_visa_and_place():
         {"name": "Lausanne CTF", "format": "onsite", "city": "Lausanne", "country": "Suisse", "confirmed": False,
          "visa": "required", "start": "2027-02-05", "end": "2027-02-06"},
         {"name": "Tunis CTF", "format": "onsite", "city": "Tunis", "country": "Tunisie", "confirmed": True,
-         "visa": "none", "start": "2027-01-20", "end": "2027-01-20"},
+         "visa": "none", "start": "2027-01-20", "end": "2027-01-20", "travel_covered": "partial"},
         {"name": "Flou", "format": "hybrid", "city": "À confirmer", "country": "À confirmer", "confirmed": False,
          "visa": "unknown", "quals_start": "2027-01-10", "start": "2027-08-10", "end": "2027-08-12"},
     ]
@@ -178,6 +178,7 @@ def test_digest_visa_and_place():
     assert "Visa à demander maintenant :\n- Lausanne CTF · Lausanne, Suisse · 5 févr. (date estimée)" in text
     assert "Tunis CTF ·" not in text.split("Visa à demander")[1].split("Sur place")[0]
     assert "À confirmer, À confirmer" not in text and "Quals online · À confirmer (date estimée)" in text
+    assert "- 20 janv. · Tunis CTF · Sur place · Tunis, Tunisie · aide au voyage" in text
 
 
 def test_rss_feed():
