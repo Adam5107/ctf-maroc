@@ -5,6 +5,7 @@ Sur place, dans les 2 mois :
 - 19 déc. · Securinets CTF Finals 2026 · Finale · Tunis, Tunisie
 - 22 janv. · HackDay (ESIEE Paris) · Quals online · Paris, France (date estimée)
 - 6 févr. · CyberTalents Arab & Africa Regional CTF · Sur place · Le Caire, Égypte (date estimée)
+- 15 févr. · Academia Cyber Competition (DGSSI) · Sur place · À confirmer, Maroc (date estimée)
 
 Online, dans les 2 semaines :
 - 17 déc. · BSides Algiers 2026

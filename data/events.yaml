@@ -40,27 +40,27 @@
   notes: "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC."
 
 - id: dgssi-national-2027
-  name: CTF national académique DGSSI
+  name: Academia Cyber Competition (DGSSI)
   organizer: DGSSI avec SecDojo
-  url: https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/
-  source: https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/
+  url: https://www.uit.ac.ma/?p=77586
+  source: https://www.uit.ac.ma/?p=77586
   format: hybrid
   city: À confirmer
   country: Maroc
   venue: Finale nationale
-  start: 2027-03-15
-  end: 2027-04-15
+  start: 2027-02-15
+  end: 2027-04-07
   confirmed: false
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
-  eligibility: uni_registered
+  eligibility: students_morocco
   level: beginner
   team: "équipe d'établissement"
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Mois estimés d'après 2026 (mars-avril). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. L'école s'inscrit, renseigne-toi auprès de ton club ou d'un prof."
+  notes: "Compétition nationale pour les étudiants des universités et grandes écoles, publiques et privées. Dates estimées d'après 2026 (16 février au 8 avril, sur la plateforme SecDojo). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. Renseigne-toi auprès de ton club ou d'un prof pour l'inscription."
 
 - id: citeflag-2027
   name: CITEFLAG

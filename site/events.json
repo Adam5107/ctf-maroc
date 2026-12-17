@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:46:18+00:00",
+ "built_at": "2026-12-17T22:49:03+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -348,6 +348,39 @@
    "origin": "liste"
   },
   {
+   "id": "dgssi-national-2027",
+   "name": "Academia Cyber Competition (DGSSI)",
+   "organizer": "DGSSI avec SecDojo",
+   "url": "https://www.uit.ac.ma/?p=77586",
+   "source": "https://www.uit.ac.ma/?p=77586",
+   "format": "hybrid",
+   "city": "À confirmer",
+   "country": "Maroc",
+   "venue": "Finale nationale",
+   "start": "2027-02-15",
+   "end": "2027-04-07",
+   "confirmed": false,
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_morocco",
+   "level": "beginner",
+   "team": "équipe d'établissement",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "none",
+   "notes": "Compétition nationale pour les étudiants des universités et grandes écoles, publiques et privées. Dates estimées d'après 2026 (16 février au 8 avril, sur la plateforme SecDojo). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. Renseigne-toi auprès de ton club ou d'un prof pour l'inscription.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
    "id": "arab-uni-2027",
    "name": "Arab Universities Cybersecurity CTF",
    "organizer": "CyberTalents",
@@ -442,39 +475,6 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "Gratuit et fait pour débuter, pensé pour les étudiants d'Afrique. Dates estimées d'après 2026 (9-19 mars, online). Bon premier CTF en 1re année.",
-   "quals_start": null,
-   "quals_end": null,
-   "origin": "liste"
-  },
-  {
-   "id": "dgssi-national-2027",
-   "name": "CTF national académique DGSSI",
-   "organizer": "DGSSI avec SecDojo",
-   "url": "https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/",
-   "source": "https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/",
-   "format": "hybrid",
-   "city": "À confirmer",
-   "country": "Maroc",
-   "venue": "Finale nationale",
-   "start": "2027-03-15",
-   "end": "2027-04-15",
-   "confirmed": false,
-   "reg_deadline": null,
-   "reg_url": null,
-   "years": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "eligibility": "uni_registered",
-   "level": "beginner",
-   "team": "équipe d'établissement",
-   "fees": "gratuit",
-   "travel_covered": "unknown",
-   "visa": "none",
-   "notes": "Mois estimés d'après 2026 (mars-avril). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. L'école s'inscrit, renseigne-toi auprès de ton club ou d'un prof.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
