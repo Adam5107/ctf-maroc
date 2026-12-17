@@ -16,4 +16,12 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | Journée régionale de la cybersécurité (Tours) | Réservé à la région Centre-Val de Loire. | 2026-12-17 |
 | Hackathon cybersécurité de la CEDEAO (Accra) | Équipes nationales des 12 pays d'Afrique de l'Ouest, choisies par présélection. | 2026-12-17 |
 | Hacklantique (IMT Atlantique, Rennes) | Réservé aux écoles de Bretagne et des régions voisines (règlement 2026). | 2026-12-17 |
-| Hackfest (SUP'COM, Tunis) | Pas d'édition annoncée depuis 2024. À ajouter si une date sort. | 2026-12-17 |
+
+## À surveiller
+
+Pas dans le calendrier pour l'instant, mais ça peut changer. Regarde de nouveau avant la prochaine édition.
+
+| CTF | Ce qu'il faut vérifier | Vérifié le |
+|---|---|---|
+| Hackfest (SUP'COM, Tunis) | Pas d'édition annoncée depuis 2024 (quals online, puis 12 h sur place). À ajouter si une date sort. | 2026-12-17 |
+| CYTaC, Cyber Young Talents Africa Contest (Abidjan) | En 2026, tous les finalistes étaient en Côte d'Ivoire. Les organisateurs veulent l'ouvrir à toute l'Afrique francophone en 2027. | 2026-12-17 |
