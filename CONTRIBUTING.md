@@ -19,10 +19,10 @@ Avant tout, regarde `data/exclus.md` : les CTF déjà vérifiés et laissés de 
 7. Vérifie avant d'envoyer :
 
 ```
-python scripts/validate.py
-python scripts/build.py
-python -m pytest -q tests
+bash scripts/check_all.sh
 ```
+
+Le script lance `validate.py`, `build.py`, `digest.py`, les tests Python et les tests JavaScript (Node 18 ou plus), et s'arrête à la première erreur.
 
 `validate.py` refuse les erreurs (dates à l'envers, champ manquant, lien sans https) et liste les dates estimées à confirmer dans les 60 jours.
 
