@@ -719,3 +719,29 @@
   travel_covered: unknown
   visa: required
   notes: "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis."
+
+- id: aitu-ctf-2027
+  name: AITU CTF (finale à Astana)
+  organizer: Astana IT University
+  url: https://ctftime.org/event/3204/
+  source: https://ctftime.org/event/3204/
+  format: hybrid
+  city: Astana
+  country: Kazakhstan
+  venue: Astana IT University
+  quals_start: 2027-03-22
+  quals_end: 2027-03-22
+  start: 2027-04-23
+  end: 2027-04-24
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "jusqu'à 5"
+  fees: gratuit
+  travel_covered: unknown
+  visa: unknown
+  notes: "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 5 international vont en finale sur place : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril, 2 000 $ de prix. Voyage et logement pas mentionnés. Visa pour le Kazakhstan à vérifier. Dates 2027 estimées."
