@@ -14,3 +14,4 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | BSides Algiers | La partie sur place est réservée aux équipes algériennes. | 2026-12-17 |
 | ICC, Team Africa | Équipe régionale sans voie de sélection connue pour le Maroc. | 2026-12-17 |
 | Journée régionale de la cybersécurité (Tours) | Réservé à la région Centre-Val de Loire. | 2026-12-17 |
+| Hackathon cybersécurité de la CEDEAO (Accra) | Équipes nationales des 12 pays d'Afrique de l'Ouest, choisies par présélection. | 2026-12-17 |
