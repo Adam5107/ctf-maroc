@@ -1,7 +1,7 @@
 """Liste les fiches de data/events.yaml à revoir à la main :
 - CTF terminés : ajouter l'édition suivante (dates estimées) ;
 - dates estimées à moins de 45 jours : chercher l'annonce officielle ;
-- fiches pas vérifiées depuis 120 jours.
+- fiches pas vérifiées depuis 90 jours.
 Usage : python3 scripts/stale.py   (ne bloque jamais la CI : code de sortie 0)"""
 import os
 import sys
@@ -26,7 +26,7 @@ def review(events: list[dict], today: date) -> list[tuple[str, str, str]]:
             continue
         if start and not e.get("confirmed") and start <= today + timedelta(days=45):
             rows.append(("date estimée", e["id"], f"commence le {start} : cherche l'annonce officielle"))
-        if checked and checked < today - timedelta(days=120):
+        if checked and checked < today - timedelta(days=90):
             rows.append(("ancienne", e["id"], f"vérifiée le {checked}"))
     return rows
 
