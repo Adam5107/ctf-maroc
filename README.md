@@ -1,5 +1,9 @@
 # CTF Maroc
 
+[![Mise à jour et déploiement](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml/badge.svg)](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml)
+
+![CTF Maroc : les CTF où tu peux aller, au Maroc et ailleurs](site/og.png)
+
 Calendrier des CTF ouverts aux étudiants marocains, de la 1re à la 5e année.
 Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF online sont dans un filtre à part.
 
