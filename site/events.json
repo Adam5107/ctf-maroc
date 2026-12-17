@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:42:13+00:00",
+ "built_at": "2026-12-17T22:42:41+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -409,6 +409,39 @@
    "travel_covered": "unknown",
    "visa": "unknown",
    "notes": "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). Visa pour le Japon à vérifier.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "picoctf-africa-2027",
+   "name": "picoCTF-Africa",
+   "organizer": "CMU-Africa (Kigali) et picoCTF",
+   "url": "https://www.africa.engineering.cmu.edu/events/2026/03/9-19-picoctf-africa.html",
+   "source": "https://www.africa.engineering.cmu.edu/events/2026/03/9-19-picoctf-africa.html",
+   "format": "online",
+   "city": "Online",
+   "country": "Online",
+   "venue": "",
+   "start": "2027-03-08",
+   "end": "2027-03-18",
+   "confirmed": false,
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "beginner",
+   "team": "équipe",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "none",
+   "notes": "Gratuit et fait pour débuter, pensé pour les étudiants d'Afrique. Dates estimées d'après 2026 (9-19 mars, online). Bon premier CTF en 1re année.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

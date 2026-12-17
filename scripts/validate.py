@@ -66,11 +66,28 @@ def check(events: list[dict]) -> list[str]:
     return errors
 
 
+def to_check(events: list[dict], today, days: int = 60) -> list[str]:
+    """CTF à date estimée dont une étape (quals, date limite, finale) arrive dans `days` jours :
+    à confirmer auprès de l'organisateur. Simple avertissement, ne bloque pas."""
+    from datetime import timedelta
+    out = []
+    for e in events:
+        if e.get("confirmed"):
+            continue
+        steps = [as_date(e.get(k)) for k in ("quals_start", "reg_deadline", "start")]
+        soon = [x for x in steps if x and today <= x <= today + timedelta(days=days)]
+        if soon:
+            out.append(f"{e.get('id')} : date estimée, prochaine étape le {min(soon)}")
+    return out
+
+
 def main() -> int:
     events = yaml.safe_load((ROOT / "data" / "events.yaml").read_text(encoding="utf-8")) or []
     errors = check(events)
     for err in errors:
         print("ERREUR", err)
+    for w in to_check(events, date.today()):
+        print("À VÉRIFIER", w)
     print(f"{len(events)} events vérifiés, {len(errors)} erreur(s)")
     return 1 if errors else 0
 

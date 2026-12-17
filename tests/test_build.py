@@ -89,3 +89,14 @@ def test_digest_sections():
     assert "3 janv. · En ligne" in text
     assert "En cours jusqu'au 2 janv. · Camp" in text
     assert "Rien de prévu" in digest.digest([], date(2027, 1, 1))
+
+
+def test_to_check_lists_estimated_dates_soon():
+    from datetime import date
+    ev = [{"id": "a", "confirmed": False, "start": date(2027, 1, 20)},
+          {"id": "b", "confirmed": True, "start": date(2027, 1, 20)},
+          {"id": "c", "confirmed": False, "start": date(2027, 9, 1)},
+          {"id": "d", "confirmed": False, "start": date(2027, 9, 1), "quals_start": date(2027, 1, 10)}]
+    out = validate.to_check(ev, date(2027, 1, 1))
+    assert [w.split(" ")[0] for w in out] == ["a", "d"]
+    assert "2027-01-10" in out[1]
