@@ -245,10 +245,26 @@ function writeUrlFilters() {
   try { history.replaceState(null, '', (qs ? '?' + qs : location.pathname) + location.hash); } catch { /* aperçu sans history */ }
 }
 
+// Données structurées schema.org (Event) pour que les moteurs de recherche affichent les CTF à venir.
+const MODE = {onsite: 'Offline', hybrid: 'Mixed', online: 'Online'};
+function eventsLd(list) {
+  const graph = list.filter(e => e._st.key !== 'done' && !(e.format !== 'online' && /confirmer/i.test(e.city || ''))).slice(0, 60).map(e => ({
+    '@type': 'Event', name: e.name, startDate: e.start, endDate: e.end || e.start, url: e.url || undefined,
+    eventStatus: 'https://schema.org/EventScheduled',
+    eventAttendanceMode: `https://schema.org/${MODE[e.format] || 'Offline'}EventAttendanceMode`,
+    location: e.format === 'online' ? {'@type': 'VirtualLocation', url: e.url || undefined}
+      : {'@type': 'Place', name: e.venue || e.city, address: {'@type': 'PostalAddress', addressLocality: e.city, addressCountry: e.country}},
+    organizer: e.organizer ? {'@type': 'Organization', name: e.organizer} : undefined,
+    description: e.notes ? String(e.notes).slice(0, 300) : undefined,
+  }));
+  return {'@context': 'https://schema.org', '@graph': graph};
+}
+
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
   renderNext(); renderCities(); renderAlerts();
+  try { const ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.textContent = JSON.stringify(eventsLd(all)); document.head.append(ld); } catch { /* sans effet sur la page */ }
   readUrlFilters();
   for (const x of $('cities').children) x.setAttribute('aria-pressed', String(!!$('f-city').value && x.dataset.city === $('f-city').value));
   // Un lien #id vers un CTF terminé ou en ligne doit quand même l'afficher.

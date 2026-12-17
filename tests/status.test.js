@@ -148,3 +148,20 @@ test('rappel visa : sur place, visa requis, dans 75 jours au plus', () => {
   ]).map(e => e.id);
   assert.deepEqual(got, ['e', 'a']);
 });
+
+test('eventsLd : CTF à venir en schema.org Event, sans les terminés ni les lieux à confirmer', () => {
+  const body = src.slice(src.indexOf('const MODE'), src.indexOf("fetch('events.json')"));
+  const eventsLd = new Function(body + ';return eventsLd;')();
+  const ld = eventsLd([
+    {id: 'a', name: 'A', format: 'hybrid', city: 'Tanger', country: 'Maroc', start: '2027-04-02', end: '2027-04-03', _st: {key: 'later'}},
+    {id: 'b', name: 'B', format: 'online', city: 'Online', country: 'Online', start: '2027-01-01', url: 'https://x.test', _st: {key: 'later'}},
+    {id: 'c', name: 'C', format: 'onsite', city: 'À confirmer', country: 'À confirmer', start: '2027-01-01', _st: {key: 'later'}},
+    {id: 'd', name: 'D', format: 'onsite', city: 'Rabat', country: 'Maroc', start: '2025-01-01', _st: {key: 'done'}},
+  ]);
+  assert.equal(ld['@context'], 'https://schema.org');
+  assert.deepEqual(ld['@graph'].map(e => e.name), ['A', 'B']);
+  assert.equal(ld['@graph'][0].eventAttendanceMode, 'https://schema.org/MixedEventAttendanceMode');
+  assert.equal(ld['@graph'][0].location.address.addressLocality, 'Tanger');
+  assert.equal(ld['@graph'][1].location['@type'], 'VirtualLocation');
+  assert.equal(ld['@graph'][1].endDate, '2027-01-01');
+});
