@@ -503,8 +503,8 @@
   city: Tokyo
   country: Japon
   venue: SECCON Denno-Kaigi
-  start: 2027-02-27
-  end: 2027-02-28
+  start: 2027-02-20
+  end: 2027-02-21
   confirmed: false
   checked: 2026-12-17
   reg_deadline: null
@@ -516,7 +516,7 @@
   fees: gratuit
   travel_covered: unknown
   visa: unknown
-  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). Visa pour le Japon à vérifier."
+  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée le 20 février 2027 à Tokyo, et la finale a lieu en même temps : dates estimées. Visa pour le Japon à vérifier."
 
 - id: picoctf-africa-2027
   name: picoCTF-Africa
