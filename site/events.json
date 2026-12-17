@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:05:04+00:00",
+ "built_at": "2026-12-17T23:08:14+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -617,6 +617,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril, CTF de 12 h. 2026 : 17-19 avril (13e édition). Date 2027 estimée, conditions d'inscription pas encore publiées.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "connected-africa-ctf-2027",
+   "name": "Connected Africa Summit CTF",
+   "organizer": "Connected Africa Summit (Kenya)",
+   "url": "https://connected.go.ke/ctf",
+   "source": "https://connected.go.ke/ctf",
+   "format": "online",
+   "city": "Online",
+   "country": "Online",
+   "venue": "",
+   "start": "2027-04-26",
+   "end": "2027-04-26",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": "2027-04-16",
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "intermediate",
+   "team": "jusqu'à 4",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "none",
+   "notes": "CTF online de 24 h pour étudiants en licence ou master (web, systèmes). Un enseignant doit inscrire l'équipe. Les meilleures équipes présentent leurs solutions au sommet, au Kenya. 2026 : inscriptions jusqu'au 17 avril, CTF le 27 avril. Pays acceptés non précisés : vérifie avant de t'inscrire. Dates 2027 estimées.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

@@ -665,3 +665,27 @@
   travel_covered: unknown
   visa: none
   notes: "Pour les étudiants d'Afrique, avec une catégorie College Junior pour la 1re et la 2e année, et un prix pour l'Afrique du Nord. 2026 : 10 juin, online avec des points de rencontre par pays. Date 2027 estimée."
+
+- id: connected-africa-ctf-2027
+  name: Connected Africa Summit CTF
+  organizer: Connected Africa Summit (Kenya)
+  url: https://connected.go.ke/ctf
+  source: https://connected.go.ke/ctf
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-04-26
+  end: 2027-04-26
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: 2027-04-16
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: intermediate
+  team: "jusqu'à 4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "CTF online de 24 h pour étudiants en licence ou master (web, systèmes). Un enseignant doit inscrire l'équipe. Les meilleures équipes présentent leurs solutions au sommet, au Kenya. 2026 : inscriptions jusqu'au 17 avril, CTF le 27 avril. Pays acceptés non précisés : vérifie avant de t'inscrire. Dates 2027 estimées."
