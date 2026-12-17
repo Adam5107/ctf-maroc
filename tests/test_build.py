@@ -44,6 +44,7 @@ def test_ctftime_location_parsing(tmp_path, monkeypatch):
     out = {e["name"]: e for e in build.from_ctftime(skip_ids={3})}
     assert out["A"]["city"] == "Dubai" and out["A"]["country"] == "Émirats arabes unis"
     assert out["B"]["city"] == "Tunis" and out["B"]["visa"] == "none"
+    assert out["A"]["visa"] == "required"
     assert "C" not in out
 
 

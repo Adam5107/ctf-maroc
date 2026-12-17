@@ -13,7 +13,13 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA, SITE = ROOT / "data", ROOT / "site"
 
 # Pays où un Marocain entre sans visa (liste courte, à compléter par PR).
-NO_VISA = {"maroc", "morocco", "tunisie", "tunisia"}
+NO_VISA = {"maroc", "morocco", "tunisie", "tunisia", "kenya"}
+# Pays où un Marocain a besoin d'un visa ou d'un e-visa (passportindex.org, décembre 2026).
+VISA_NEEDED = {"france", "suisse", "switzerland", "roumanie", "romania", "allemagne", "germany", "italie", "italy",
+               "espagne", "spain", "pays-bas", "netherlands", "belgique", "belgium", "pologne", "poland",
+               "japon", "japan", "égypte", "egypt", "états-unis", "usa", "united states", "royaume-uni", "uk",
+               "united kingdom", "canada", "arabie saoudite", "saudi arabia", "émirats arabes unis", "uae",
+               "united arab emirates", "singapour", "singapore", "inde", "india", "chine", "china", "australie", "australia"}
 COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "egypt": "Égypte",
               "uae": "Émirats arabes unis", "united arab emirates": "Émirats arabes unis",
               "saudi arabia": "Arabie saoudite", "qatar": "Qatar", "jordan": "Jordanie",
@@ -83,7 +89,7 @@ def from_ctftime(skip_ids: set[int]) -> list[dict]:
             "years": [1, 2, 3, 4, 5],
             "eligibility": elig,
             "level": None, "team": None, "fees": None, "travel_covered": "unknown",
-            "visa": ("none" if country.lower() in NO_VISA else "unknown") if onsite else "none",
+            "visa": ("none" if country.lower() in NO_VISA else "required" if country.lower() in VISA_NEEDED else "unknown") if onsite else "none",
             "notes": c.get("format") or "", "origin": "ctftime",
         })
     return out
