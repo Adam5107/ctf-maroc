@@ -39,3 +39,12 @@ test('lien Google Agenda : fin exclusive et titre', () => {
   assert.equal(u.searchParams.get('text'), 'Finale : X');
   assert.equal(u.searchParams.get('location'), 'Dakhla, Maroc');
 });
+
+test('chaque id utilisé par app.js existe dans index.html', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'site', 'index.html'), 'utf8');
+  const ids = new Set([...src.matchAll(/\$\('([\w-]+)'\)/g)].map(m => m[1]));
+  for (const m of src.matchAll(/\[('[\w-]+'(?:,\s*'[\w-]+')*)\]\)\s*\$\(id\)/g))
+    for (const id of m[1].match(/[\w-]+/g)) ids.add(id);
+  const missing = [...ids].filter(id => !html.includes(`id="${id}"`));
+  assert.deepEqual(missing, []);
+});
