@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:11:58+00:00",
+ "built_at": "2026-12-17T23:14:47+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -892,6 +892,40 @@
    "notes": "Gratuit, 5 jours, possible en solo. 2026 : 24-29 juillet, inscriptions ouvertes le 12 juin. Date 2027 estimée.",
    "quals_start": null,
    "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "c2c-ctf-2027",
+   "name": "C2C CTF (Country-to-Country, INCS-CoE)",
+   "organizer": "INCS-CoE avec une université hôte",
+   "url": "https://c2c-ctf2026.ui.ac.id/",
+   "source": "https://c2c-ctf2026.ui.ac.id/faq/",
+   "format": "hybrid",
+   "city": "À confirmer",
+   "country": "À confirmer",
+   "venue": "Finale chez l'université hôte (Bali en 2026)",
+   "quals_start": "2027-02-13",
+   "quals_end": "2027-02-14",
+   "start": "2027-08-09",
+   "end": "2027-08-13",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": "2027-02-12",
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "academic_email",
+   "level": "intermediate",
+   "team": "solo en quals, équipe de 5 en finale",
+   "fees": "gratuit",
+   "travel_covered": false,
+   "visa": "unknown",
+   "notes": "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées.",
    "origin": "liste"
   },
   {
