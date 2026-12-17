@@ -13,8 +13,15 @@ DATA, SITE = ROOT / "data", ROOT / "site"
 
 # Pays où un Marocain entre sans visa (liste courte, à compléter par PR).
 NO_VISA = {"maroc", "morocco", "tunisie", "tunisia"}
-COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "uae": "Émirats arabes unis",
-              "united arab emirates": "Émirats arabes unis", "saudi arabia": "Arabie saoudite"}
+COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "egypt": "Égypte",
+              "uae": "Émirats arabes unis", "united arab emirates": "Émirats arabes unis",
+              "saudi arabia": "Arabie saoudite", "qatar": "Qatar", "jordan": "Jordanie",
+              "france": "France", "spain": "Espagne", "germany": "Allemagne", "italy": "Italie",
+              "romania": "Roumanie", "netherlands": "Pays-Bas", "belgium": "Belgique",
+              "switzerland": "Suisse", "united kingdom": "Royaume-Uni", "uk": "Royaume-Uni",
+              "usa": "États-Unis", "united states": "États-Unis", "india": "Inde",
+              "south korea": "Corée du Sud", "korea": "Corée du Sud", "japan": "Japon",
+              "singapore": "Singapour", "indonesia": "Indonésie", "turkey": "Turquie"}
 
 
 def as_date(v) -> str | None:
