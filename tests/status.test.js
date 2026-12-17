@@ -61,3 +61,12 @@ test('message WhatsApp avec quals et finale', () => {
   assert.match(text, /^X : quals online le 10 janvier \d{4}, finale le 5 mars \d{4}, à Paris\./);
   assert.match(text, /https:\/\/x\.github\.io\/ctf-maroc\/#x-1$/);
 });
+
+test('chaque pays étranger des données a une région', () => {
+  const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('let all'));
+  const region = new Function(s + ';return region;')();
+  const yaml = fs.readFileSync(path.join(__dirname, '..', 'data', 'events.yaml'), 'utf8');
+  const countries = new Set([...yaml.matchAll(/^  country: (.+)$/gm)].map(m => m[1].trim()))
+  const missing = [...countries].filter(c => !['Maroc', 'Online', 'À confirmer'].includes(c) && !region({country: c}));
+  assert.deepEqual(missing, []);
+});

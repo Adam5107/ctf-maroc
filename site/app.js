@@ -15,6 +15,13 @@ const days = (a, b) => Math.round((b - a) / DAY);
 const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`; };
 // Minuscules sans accents, pour la recherche.
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// Région d'un pays (noms en français, comme dans les données).
+const REGION = {
+  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', 'rwanda', 'kenya', 'nigeria'],
+  europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal'],
+  asia: ['corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan'],
+};
+const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';
 
 // Statut d'un CTF, calculé à l'ouverture de la page :
@@ -52,6 +59,7 @@ function filtered() {
     if (t === 'online' && e.format !== 'online') return false;
     if (w === 'ma' && !isMa(e)) return false;
     if (w === 'abroad' && (isMa(e) || e.format === 'online')) return false;
+    if (['mena', 'europe', 'asia'].includes(w) && (e.format === 'online' || region(e) !== w)) return false;
     if (c && e.city !== c) return false;
     if (y && !(e.years || []).includes(Number(y))) return false;
     if (l && e.level && e.level !== l) return false;
