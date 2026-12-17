@@ -444,3 +444,51 @@
   travel_covered: unknown
   visa: required
   notes: "Le format change selon les années : en 2025, quals online du 8 au 22 octobre puis finale à Rennes ; en 2026, « CTF All Stars » entre 14 équipes d'écoles de cybersécurité d'Europe (16-19 nov.). France : visa Schengen pour un Marocain."
+
+- id: codegate-2027
+  name: CODEGATE CTF
+  organizer: CODEGATE (Corée du Sud)
+  url: https://ctftime.org/event/3131
+  source: https://ctftime.org/event/3131
+  format: hybrid
+  city: Séoul
+  country: Corée du Sud
+  venue: COEX
+  quals_start: 2027-03-27
+  quals_end: 2027-03-27
+  start: 2027-07-22
+  end: 2027-07-23
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: advanced
+  team: "4 en finale"
+  fees: gratuit
+  travel_covered: unknown
+  visa: unknown
+  notes: "Dates estimées d'après 2026 (préliminaires online le 28 mars, finale à la COEX de Séoul les 23-24 juillet). Division générale : 20 équipes en finale, 4 joueurs sur place avec pièce d'identité. Division Junior en solo pour les personnes nées en 2008 ou après. Visa pour la Corée à vérifier."
+
+- id: seccon-15
+  name: SECCON CTF 15 (finale internationale)
+  organizer: SECCON (Japon)
+  url: https://ctftime.org/event/3106
+  source: https://www.seccon.jp/14/seccon_ctf/quals_en.html
+  format: hybrid
+  city: Tokyo
+  country: Japon
+  venue: SECCON Denno-Kaigi
+  start: 2027-02-27
+  end: 2027-02-28
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "équipe"
+  fees: gratuit
+  travel_covered: unknown
+  visa: unknown
+  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). Visa pour le Japon à vérifier."
