@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:49:03+00:00",
+ "built_at": "2026-12-17T22:49:18+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -654,6 +654,8 @@
    "city": "Riyad",
    "country": "Arabie saoudite",
    "venue": "Black Hat MEA",
+   "quals_start": "2026-09-05",
+   "quals_end": "2026-09-05",
    "start": "2027-05-31",
    "end": "2027-06-02",
    "confirmed": false,
@@ -673,8 +675,6 @@
    "travel_covered": "unknown",
    "visa": "required",
    "notes": "Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-2 juin 2027, dates de la finale à confirmer.",
-   "quals_start": null,
-   "quals_end": null,
    "origin": "liste"
   },
   {
