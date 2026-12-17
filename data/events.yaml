@@ -693,3 +693,29 @@
   travel_covered: "no"
   visa: unknown
   notes: "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées."
+
+- id: lakectf-27-28
+  name: LakeCTF (finale à l'EPFL)
+  organizer: polygl0ts (club CTF de l'EPFL)
+  url: https://lakectf.epfl.ch/
+  source: https://ctftime.org/event/3474
+  format: hybrid
+  city: Lausanne
+  country: Suisse
+  venue: EPFL
+  quals_start: 2027-11-26
+  quals_end: 2027-11-27
+  start: 2028-04-28
+  end: 2028-04-28
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: https://lakectf.epfl.ch/
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: advanced
+  team: "équipe d'étudiants (classement académique)"
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis."

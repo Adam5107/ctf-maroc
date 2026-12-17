@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:22:18+00:00",
+ "built_at": "2026-12-17T23:23:31+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1198,6 +1198,40 @@
    "travel_covered": "unknown",
    "visa": "required",
    "notes": "Pas un CTF classique : un vrai test d'intrusion avec rapport et présentation devant un jury. L'université inscrit une équipe de 3 à 6 étudiants avec au moins un coach. Qualif en ligne dès septembre, puis régionale Moyen-Orient, Afrique et Europe (25 oct. 2025, organisée par RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT en janvier. Dates estimées. États-Unis : visa requis.",
+   "origin": "liste"
+  },
+  {
+   "id": "lakectf-27-28",
+   "name": "LakeCTF (finale à l'EPFL)",
+   "organizer": "polygl0ts (club CTF de l'EPFL)",
+   "url": "https://lakectf.epfl.ch/",
+   "source": "https://ctftime.org/event/3474",
+   "format": "hybrid",
+   "city": "Lausanne",
+   "country": "Suisse",
+   "venue": "EPFL",
+   "quals_start": "2027-11-26",
+   "quals_end": "2027-11-27",
+   "start": "2028-04-28",
+   "end": "2028-04-28",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": "https://lakectf.epfl.ch/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "advanced",
+   "team": "équipe d'étudiants (classement académique)",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis.",
    "origin": "liste"
   }
  ]
