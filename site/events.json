@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:34:58+00:00",
+ "built_at": "2026-12-17T23:37:14+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -411,8 +411,8 @@
    "team": "équipe",
    "fees": "gratuit",
    "travel_covered": "unknown",
-   "visa": "unknown",
-   "notes": "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée le 20 février 2027 à Tokyo, et la finale a lieu en même temps : dates estimées. Visa pour le Japon à vérifier.",
+   "visa": "required",
+   "notes": "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée le 20 février 2027 à Tokyo, et la finale a lieu en même temps : dates estimées. Visa requis pour le Japon (d'après passportindex.org, décembre 2026).",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
@@ -653,7 +653,7 @@
    "fees": "gratuit",
    "travel_covered": "unknown",
    "visa": "none",
-   "notes": "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 5 international vont en finale sur place : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril, 2 000 $ de prix. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan (jusqu'à 30 jours, accord en vigueur depuis 2025). Dates 2027 estimées.",
+   "notes": "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 5 international vont en finale sur place : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril, 2 000 $ de prix. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan (jusqu'à 30 jours, accord en vigueur depuis 2025) ; vérifie s'il faut une autorisation électronique avant le départ. Dates 2027 estimées.",
    "origin": "liste"
   },
   {
@@ -856,8 +856,8 @@
    "team": "équipe",
    "fees": "gratuit",
    "travel_covered": "unknown",
-   "visa": "unknown",
-   "notes": "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Visa pour Singapour à vérifier.",
+   "visa": "required",
+   "notes": "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Singapour : e-visa à demander avant le départ (d'après passportindex.org, décembre 2026).",
    "origin": "liste"
   },
   {
@@ -924,8 +924,8 @@
    "team": "1-4",
    "fees": "inconnu",
    "travel_covered": "unknown",
-   "visa": "unknown",
-   "notes": "Étudiants de licence ou cycle ingénieur, pas de master. Division Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avril, finale le 9 juillet, inscriptions jusqu'au 22 avril.",
+   "visa": "none",
+   "notes": "Étudiants de licence ou cycle ingénieur, pas de master. Division Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avril, finale le 9 juillet, inscriptions jusqu'au 22 avril. Pas de visa pour la Corée, mais une autorisation K-ETA à demander en ligne (d'après passportindex.org, décembre 2026).",
    "origin": "liste"
   },
   {
@@ -958,8 +958,8 @@
    "team": "4 en finale",
    "fees": "gratuit",
    "travel_covered": "unknown",
-   "visa": "unknown",
-   "notes": "Dates estimées d'après 2026 (préliminaires online le 28 mars, finale à la COEX de Séoul les 23-24 juillet). Division générale : 20 équipes en finale, 4 joueurs sur place avec pièce d'identité. Division Junior en solo pour les personnes nées en 2008 ou après. Visa pour la Corée à vérifier.",
+   "visa": "none",
+   "notes": "Dates estimées d'après 2026 (préliminaires online le 28 mars, finale à la COEX de Séoul les 23-24 juillet). Division générale : 20 équipes en finale, 4 joueurs sur place avec pièce d'identité. Division Junior en solo pour les personnes nées en 2008 ou après. Pas de visa pour la Corée, mais une autorisation K-ETA à demander en ligne (d'après passportindex.org, décembre 2026).",
    "origin": "liste"
   },
   {
@@ -1058,8 +1058,8 @@
    "team": "équipe",
    "fees": "inconnu",
    "travel_covered": "unknown",
-   "visa": "unknown",
-   "notes": "Finale Jeopardy sur place pendant l'Arab Security Conference au Caire (27-28 sept. en 2026 ; en 2023, 10 équipes qualifiées). Les quals et les conditions de participation ne sont pas publiées : vérifier sur le site. Visa pour l'Égypte à vérifier.",
+   "visa": "required",
+   "notes": "Finale Jeopardy sur place pendant l'Arab Security Conference au Caire (27-28 sept. en 2026 ; en 2023, 10 équipes qualifiées). Les quals et les conditions de participation ne sont pas publiées : vérifier sur le site. Visa requis pour l'Égypte (d'après passportindex.org, décembre 2026).",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

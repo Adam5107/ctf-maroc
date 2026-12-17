@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ascwg-2027@ctf-calendar-maroc
-DTSTAMP:20261217T233458Z
+DTSTAMP:20261217T233714Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Arab Security Cyber Wargames (finale) (date estimée)
@@ -12,8 +12,8 @@ LOCATION:Le Caire\, Égypte
 DESCRIPTION:Finale Jeopardy sur place pendant l'Arab Security Conference au
   Caire (27-28 sept. en 2026 \; en 2023\, 10 équipes qualifiées). Les qua
  ls et les conditions de participation ne sont pas publiées : vérifier su
- r le site. Visa pour l'Égypte à vérifier.\nhttps://www.ascyberwargames.
- com/
+ r le site. Visa requis pour l'Égypte (d'après passportindex.org\, décem
+ bre 2026).\nhttps://www.ascyberwargames.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D

@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:greyctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T233458Z
+DTSTAMP:20261217T233714Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 SUMMARY:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée)
@@ -12,8 +12,8 @@ LOCATION:Singapour
 DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h le 30 mai\
  , finale sur place à Singapour le 27 juin. Les meilleures équipes univer
  sitaires éligibles vont en finale : vérifier les règles d'éligibilité
-  sur le site. Visa pour Singapour à vérifier.\nhttps://ctf.nusgreyhats.o
- rg/
+  sur le site. Singapour : e-visa à demander avant le départ (d'après pa
+ ssportindex.org\, décembre 2026).\nhttps://ctf.nusgreyhats.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:greyctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T233458Z
+DTSTAMP:20261217T233714Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
 SUMMARY:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
