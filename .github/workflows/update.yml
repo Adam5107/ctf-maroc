@@ -32,6 +32,19 @@ jobs:
       - run: python scripts/validate.py
       - run: python -m pytest -q tests
       - run: node --test tests/status.test.js
+  # Le lundi (ou à la main) : liste les liens morts dans le résumé du run. Ne bloque jamais le déploiement.
+  links:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(date -u +%u)" = 1 ]; then python scripts/check_links.py; else echo "Pas lundi."; fi
   build:
     needs: test
     runs-on: ubuntu-latest

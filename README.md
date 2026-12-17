@@ -21,7 +21,9 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 | API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». |
 | Issues et pull requests | Les clubs ajoutent leurs events avec le formulaire « Ajouter un CTF ». |
 
-`scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json` et `site/calendar.ics`.
+`scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics` et `site/calendar-sur-place.ics`.
+
+Pour garder la liste à jour : `scripts/validate.py` signale les dates estimées qui approchent et les infos vérifiées il y a plus de 90 jours, et `scripts/check_links.py` liste chaque lundi les liens morts dans le résumé de l'Action.
 
 ## Résumé de la semaine (Telegram)
 

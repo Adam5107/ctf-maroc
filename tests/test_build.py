@@ -108,3 +108,11 @@ def test_to_check_flags_old_checks():
           {"id": "frais", "confirmed": True, "start": date(2027, 9, 1), "checked": date(2027, 3, 1)}]
     out = validate.to_check(ev, date(2027, 4, 1))
     assert len(out) == 1 and out[0].startswith("vieux")
+
+
+def test_check_links_helpers():
+    import check_links
+    ev = [{"id": "a", "url": "https://x.ma", "source": "https://x.ma"}, {"id": "b", "url": "https://y.ma", "reg_url": None}]
+    assert check_links.links(ev) == {"https://x.ma": ["a"], "https://y.ma": ["b"]}
+    assert check_links.classify(200) == "ok" and check_links.classify(403) == "bloqué"
+    assert check_links.classify(404) == "mort" and check_links.classify(None) == "mort"
