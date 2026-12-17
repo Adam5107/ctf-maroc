@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lehack-wargame-2027@ctf-calendar-maroc
+DTSTAMP:20261217T233153Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:leHACK\, CTF public (WarGame) (date estimée)
+LOCATION:Paris\, France
+DESCRIPTION:CTF de nuit ouvert au public pendant la conférence leHACK\, un
+ e des plus grandes en France. 2026 : conférence du 26 au 28 juin\, CTF du
+  samedi 20 h au dimanche 6 h. Apporte un câble réseau et ton chargeur. I
+ l faut un billet pour la conférence. Dates 2027 estimées. France : visa 
+ Schengen.\nhttps://lehack.org/challenges
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:leHACK\, CTF public (WarGame) (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:leHACK\, CTF public (WarGame) (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

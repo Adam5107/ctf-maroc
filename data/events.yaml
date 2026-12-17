@@ -771,3 +771,27 @@
   travel_covered: unknown
   visa: unknown
   notes: "Ouvert aux plus de 18 ans qui résident dans un pays africain, étudiants compris. Quals online pour choisir les meilleures équipes, puis finale de 24 h sur place. 2026 : quals du 14 au 15 août, finale le 4 novembre à Nairobi. Dates 2027 estimées ; le pays de la finale peut changer. Voyage et frais pas indiqués."
+
+- id: lehack-wargame-2027
+  name: leHACK, CTF public (WarGame)
+  organizer: leHACK
+  url: https://lehack.org/challenges
+  source: https://lehack.org/challenges
+  format: onsite
+  city: Paris
+  country: France
+  venue: Cité des sciences
+  start: 2027-06-26
+  end: 2027-06-27
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: https://lehack.org/challenges
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "équipe libre"
+  fees: "billet leHACK (payant)"
+  travel_covered: "no"
+  visa: required
+  notes: "CTF de nuit ouvert au public pendant la conférence leHACK, une des plus grandes en France. 2026 : conférence du 26 au 28 juin, CTF du samedi 20 h au dimanche 6 h. Apporte un câble réseau et ton chargeur. Il faut un billet pour la conférence. Dates 2027 estimées. France : visa Schengen."
