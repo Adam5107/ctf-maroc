@@ -364,7 +364,7 @@
   fees: gratuit
   travel_covered: unknown
   visa: unknown
-  notes: "Quals online 24 h pour équipes universitaires ou d'entreprise (inscription avec l'email de l'université). 5 ligues régionales, dont Moyen-Orient, Turquie et Afrique : le gagnant de chaque ligue est invité en finale au Security Analyst Summit. 2026 : quals 29-30 août, finale à Bali 20-23 oct., gagnée côté MEA par l'équipe marocaine VoidSec. Dates 2027 estimées."
+  notes: "Quals online 24 h pour équipes universitaires ou d'entreprise (inscription avec l'email de l'université). 5 ligues régionales, dont Moyen-Orient, Turquie et Afrique : le gagnant de chaque ligue est invité en finale au Security Analyst Summit. 2026 : quals 29-30 août, finale à Bali 20-23 oct., gagnée côté MEA par l'équipe marocaine VoidSec. Dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026)."
 
 - id: hacktheon-sejong-2027
   name: HackTheon Sejong (universitaires)
@@ -692,7 +692,7 @@
   fees: gratuit
   travel_covered: partial
   visa: unknown
-  notes: "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées."
+  notes: "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026)."
 
 - id: lakectf-27-28
   name: LakeCTF (finale à l'EPFL)

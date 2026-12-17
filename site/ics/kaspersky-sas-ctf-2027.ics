@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T234915Z
+DTSTAMP:20261217T234927Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271024
 SUMMARY:Finale : Kaspersky{CTF} (finale au SAS) (date estimée)
@@ -14,8 +14,10 @@ DESCRIPTION:Quals online 24 h pour équipes universitaires ou d'entreprise
  oyen-Orient\, Turquie et Afrique : le gagnant de chaque ligue est invité 
  en finale au Security Analyst Summit. 2026 : quals 29-30 août\, finale à
   Bali 20-23 oct.\, gagnée côté MEA par l'équipe marocaine VoidSec. Dat
- es 2027 estimées.\nhttps://lematin.ma/hi-tech/cybersecurite-une-equipe-ma
- rocaine-qualifiee-pour-la-finale-a-bali/365919
+ es 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arriv
+ ée pour l'Indonésie (d'après passportindex.org\, décembre 2026).\nhttp
+ s://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-l
+ a-finale-a-bali/365919
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -31,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T234915Z
+DTSTAMP:20261217T234927Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 SUMMARY:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée)
