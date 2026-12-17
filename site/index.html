@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTF Maroc</title>
+<meta name="claude:search" content="Calendrier des compétitions CTF de cybersécurité pour les étudiants marocains, de la 1re à la 5e année. On filtre par sur place ou online, Maroc ou étranger, ville, année d'études et niveau, et on voit le prochain CTF sur place, les dates limites et un flux .ics. Fond sable, bandes rouges, liste par mois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#">CTF Maroc</a>
+    <nav><a href="#liste">Calendrier</a><a href="calendar.ics">Flux .ics</a><a href="#ajouter">Ajouter un CTF</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="intro">
+      <h1>Les CTF où tu peux aller, au Maroc et ailleurs</h1>
+      <p>Compétitions sur place et online ouvertes aux étudiants marocains, de la 1re à la 5e année. Mis à jour chaque jour depuis CTFtime et une liste tenue par la communauté.</p>
+      <div id="cities" class="cities" aria-label="Villes"></div>
+    </div>
+    <article id="next" class="next" aria-live="polite"><p class="muted">Chargement…</p></article>
+  </div>
+</section>
+
+<section id="alerts" class="alerts" hidden><div class="wrap" id="alerts-in"></div></section>
+
+<main id="liste" class="wrap main">
+  <form id="filters" class="filters" onsubmit="return false">
+    <label>Type
+      <select id="f-type"><option value="place">Sur place</option><option value="online">Online</option><option value="all">Tous</option></select>
+    </label>
+    <label>Où
+      <select id="f-where"><option value="all">Partout</option><option value="ma">Maroc</option><option value="abroad">Étranger</option></select>
+    </label>
+    <label>Ville
+      <select id="f-city"><option value="">Toutes</option></select>
+    </label>
+    <label>Mon année
+      <select id="f-year"><option value="">Toutes</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    </label>
+    <label>Niveau
+      <select id="f-level"><option value="">Tous</option><option value="beginner">Débutant</option><option value="intermediate">Intermédiaire</option><option value="advanced">Avancé</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="f-novisa"> Sans visa</label>
+    <label class="check"><input type="checkbox" id="f-past"> Voir les terminés</label>
+  </form>
+  <p id="count" class="count"></p>
+  <div id="list"></div>
+</main>
+
+<section id="ajouter" class="add">
+  <div class="wrap">
+    <h2>Ton club organise un CTF ?</h2>
+    <p>Ajoute-le dans <code>data/events.yaml</code> avec une pull request, ou ouvre une issue « Ajouter un CTF » sur le dépôt GitHub. Les dates marquées « estimée » viennent de l'édition précédente : une correction est la bienvenue.</p>
+    <p class="muted" id="built"></p>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

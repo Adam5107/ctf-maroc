@@ -1,0 +1,124 @@
+"""Fusionne data/events.yaml et data/ctftime.json, puis écrit site/events.json et site/calendar.ics.
+
+Usage : python scripts/build.py
+"""
+import json
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA, SITE = ROOT / "data", ROOT / "site"
+
+# Pays où un Marocain entre sans visa (liste courte, à compléter par PR).
+NO_VISA = {"maroc", "morocco", "tunisie", "tunisia"}
+COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "uae": "Émirats arabes unis",
+              "united arab emirates": "Émirats arabes unis", "saudi arabia": "Arabie saoudite"}
+
+
+def as_date(v) -> str | None:
+    if v in (None, ""):
+        return None
+    if isinstance(v, (date, datetime)):
+        return v.isoformat()[:10]
+    return str(v)[:10]
+
+
+def curated() -> list[dict]:
+    out = []
+    for e in yaml.safe_load((DATA / "events.yaml").read_text(encoding="utf-8")) or []:
+        e = dict(e)
+        for k in ("start", "end", "reg_deadline"):
+            e[k] = as_date(e.get(k))
+        e["origin"] = "liste"
+        out.append(e)
+    return out
+
+
+def from_ctftime(skip_ids: set[int]) -> list[dict]:
+    path = DATA / "ctftime.json"
+    if not path.exists():
+        return []
+    out = []
+    for c in json.loads(path.read_text(encoding="utf-8")).get("events", []):
+        if c.get("id") in skip_ids:
+            continue
+        onsite = bool(c.get("onsite"))
+        loc = (c.get("location") or "").strip()
+        parts = [p.strip() for p in loc.split(",") if p.strip()]
+        country_raw = parts[0] if parts and parts[0].lower() in COUNTRY_FR else (parts[-1] if parts else "")
+        country = COUNTRY_FR.get(country_raw.lower(), country_raw) if onsite else "Online"
+        city = (parts[1] if parts and parts[0].lower() in COUNTRY_FR and len(parts) > 1 else (parts[-2] if len(parts) > 1 else loc)) if onsite else "Online"
+        out.append({
+            "id": f"ctftime-{c['id']}",
+            "name": c.get("title", "").strip(),
+            "organizer": "via CTFtime",
+            "url": c.get("ctftime_url"),
+            "source": c.get("ctftime_url"),
+            "format": "onsite" if onsite else "online",
+            "city": city, "country": country, "venue": loc if onsite else "",
+            "start": as_date(c.get("start")), "end": as_date(c.get("finish")),
+            "confirmed": True, "reg_deadline": None, "reg_url": c.get("url"),
+            "years": [1, 2, 3, 4, 5],
+            "eligibility": "open" if (c.get("restrictions") or "Open") == "Open" else "academic_email",
+            "level": None, "team": None, "fees": None, "travel_covered": "unknown",
+            "visa": ("none" if country.lower() in NO_VISA else "unknown") if onsite else "none",
+            "notes": c.get("format") or "", "origin": "ctftime",
+        })
+    return out
+
+
+def ics_escape(s: str) -> str:
+    return (s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def ics(events: list[dict]) -> str:
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ctf-calendar-maroc//FR",
+             "CALSCALE:GREGORIAN", "X-WR-CALNAME:CTF Maroc — étudiants"]
+
+    def add(uid, summary, start, end, desc, where):
+        d1 = date.fromisoformat(start)
+        d2 = date.fromisoformat(end) + timedelta(days=1)
+        lines.extend(["BEGIN:VEVENT", f"UID:{uid}@ctf-calendar-maroc", f"DTSTAMP:{stamp}",
+                      f"DTSTART;VALUE=DATE:{d1:%Y%m%d}", f"DTEND;VALUE=DATE:{d2:%Y%m%d}",
+                      f"SUMMARY:{ics_escape(summary)}", f"LOCATION:{ics_escape(where)}",
+                      f"DESCRIPTION:{ics_escape(desc)}", "END:VEVENT"])
+
+    for e in events:
+        where = "Online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
+        tag = "" if e.get("confirmed") else " (date estimée)"
+        add(e["id"], f"{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where)
+        if e.get("reg_deadline"):
+            add(e["id"] + "-deadline", f"Date limite d'inscription : {e['name']}", e["reg_deadline"], e["reg_deadline"], e.get("reg_url") or "", where)
+    lines.append("END:VCALENDAR")
+    return "".join(fold(l) + "\r\n" for l in lines)
+
+
+def fold(line: str) -> str:
+    """Coupe les lignes à 75 octets comme le demande la RFC 5545."""
+    out, cur = [], ""
+    for ch in line:
+        if len((cur + ch).encode()) > 75:
+            out.append(cur)
+            cur = " " + ch
+        else:
+            cur += ch
+    out.append(cur)
+    return "\r\n".join(out)
+
+
+def main() -> None:
+    cur = curated()
+    skip = {e["ctftime_id"] for e in cur if e.get("ctftime_id")}
+    events = sorted(cur + from_ctftime(skip), key=lambda e: (e["start"] or "9999", e["name"]))
+    SITE.mkdir(exist_ok=True)
+    (SITE / "events.json").write_text(json.dumps({"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (SITE / "calendar.ics").write_text(ics(events), encoding="utf-8")
+    onsite = sum(e["format"] != "online" for e in events)
+    print(f"{len(events)} events ({onsite} sur place ou hybrides) -> site/events.json, site/calendar.ics")
+
+
+if __name__ == "__main__":
+    main()

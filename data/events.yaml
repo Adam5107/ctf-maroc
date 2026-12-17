@@ -1,0 +1,341 @@
+# Liste tenue à la main des CTF pour étudiants marocains (1re à 5e année).
+# Priorité : CTF sur place (au Maroc et à l'étranger). Les CTF online viennent après.
+#
+# Champs :
+#   id, name, organizer, url, source        identité et lien officiel
+#   format        onsite | hybrid (quals online + finale sur place) | online
+#   city, country, venue
+#   start, end    AAAA-MM-JJ
+#   confirmed     true si les dates viennent d'une annonce officielle, false si estimées
+#   reg_deadline  AAAA-MM-JJ ou null ; reg_url
+#   years         années d'études acceptées (1 à 5)
+#   eligibility   open | students_morocco | academic_email | uni_registered | qualified
+#   level         beginner | intermediate | advanced
+#   team          ex. "1-4" ; fees ; travel_covered (yes|no|unknown) ; visa (none|required|unknown) pour un Marocain
+#   notes
+
+# ---------- Sur place au Maroc ----------
+- id: aisec-2027
+  name: AISEC CTF 2027 — Secure the Dune
+  organizer: AISEC, ENSA Marrakech (UCA)
+  url: https://aisec.uca.ma/ctf/index.html
+  source: https://aisec.uca.ma/ctf/index.html
+  format: onsite
+  city: Dakhla
+  country: Maroc
+  venue: Lieu annoncé bientôt
+  start: 2027-05-09
+  end: 2027-05-09
+  confirmed: true
+  reg_deadline: null
+  reg_url: https://discord.gg/swFVcu2Shx
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "1-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "20 h sur place. Inscriptions annoncées sur le Discord AISEC."
+
+- id: dgssi-national-2027
+  name: CTF national académique DGSSI
+  organizer: DGSSI avec SecDojo
+  url: https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/
+  source: https://www.moroccoworldnews.com/2026/04/285762/moroccos-ai-school-in-berkane-wins-national-cybersecurity-competition/
+  format: hybrid
+  city: À confirmer
+  country: Maroc
+  venue: Finale nationale
+  start: 2027-03-15
+  end: 2027-04-15
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: uni_registered
+  level: beginner
+  team: "équipe d'établissement"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Mois estimés d'après 2026 (mars-avril). L'école s'inscrit, renseigne-toi auprès de ton club ou d'un prof."
+
+- id: citeflag-2027
+  name: CITEFLAG
+  organizer: CMC Tanger
+  url: https://ctftime.org/event/3175
+  source: https://ctftime.org/event/3175
+  format: hybrid
+  city: Tanger
+  country: Maroc
+  venue: CMC Tanger
+  start: 2027-04-03
+  end: 2027-04-04
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "1-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "Quals online (3-4 avril 2026 sur CTFtime). Dates 2027 estimées."
+
+- id: enset-challenge-2027
+  name: ENSET Challenge CTF
+  organizer: GDG on Campus ENSET Mohammedia
+  url: https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-enset-challenge-2026-ctf/
+  source: https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-enset-challenge-2026-ctf/
+  format: hybrid
+  city: Mohammedia
+  country: Maroc
+  venue: ENSET Mohammedia
+  start: 2027-04-15
+  end: 2027-04-16
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_morocco
+  level: beginner
+  team: "2-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "Quals online puis finale sur place. Mi-avril d'après 2026."
+
+- id: mcc-ensias-2027
+  name: Moroccan Cybersecurity Camp
+  organizer: INSEC, ENSIAS
+  url: https://www.infomediaire.net/?p=194352
+  source: https://www.infomediaire.net/?p=194352
+  format: onsite
+  city: Rabat
+  country: Maroc
+  venue: ENSIAS
+  start: 2027-04-17
+  end: 2027-04-18
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_morocco
+  level: intermediate
+  team: "2-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "Mi-avril d'après 2026."
+
+- id: nullhat-2027
+  name: NullHat
+  organizer: EliteSec (UM6P) avec 1337
+  url: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
+  source: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
+  format: hybrid
+  city: Benguerir
+  country: Maroc
+  venue: Campus UM6P / 1337
+  start: 2027-10-30
+  end: 2027-10-31
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_morocco
+  level: intermediate
+  team: "3"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "2025 : 5 jours online puis 2 jours sur place, 40 équipes d'universités marocaines. Dates estimées."
+
+- id: cyber-odyssey-2027
+  name: Cyber Odyssey
+  organizer: AKASEC, 1337 Khouribga
+  url: https://fr.hespress.com/452460-cyber-odyssey-2025-un-rendez-vous-strategique-pour-le-maroc-numerique.html
+  source: https://fr.hespress.com/452460-cyber-odyssey-2025-un-rendez-vous-strategique-pour-le-maroc-numerique.html
+  format: onsite
+  city: Khouribga
+  country: Maroc
+  venue: Campus 1337 Khouribga
+  start: 2027-12-03
+  end: 2027-12-07
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: beginner
+  team: "équipe"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "2025 : CTF débutant 8 h pour clubs et écoles, CTF principal 24 h (division étudiants présélectionnée en octobre)."
+
+# ---------- Sur place à l'étranger ----------
+- id: securinets-finals-2026
+  ctftime_id: 3520
+  name: Securinets CTF Finals 2026
+  organizer: Securinets, INSAT
+  url: https://ctftime.org/event/3520
+  source: https://ctftime.org/event/3520
+  format: onsite
+  city: Tunis
+  country: Tunisie
+  venue: INSAT
+  start: 2026-12-19
+  end: 2026-12-20
+  confirmed: true
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "équipe"
+  fees: inconnu
+  travel_covered: unknown
+  visa: none
+  notes: "Finale réservée aux équipes qualifiées. Pas de visa pour un Marocain en Tunisie."
+
+- id: blackhat-mea-2027
+  name: Black Hat MEA CTF — finale
+  organizer: Black Hat MEA / SAFCSP
+  url: https://blackhatmea.com/competition/capture-the-flag
+  source: https://blackhatmea.com/competition/capture-the-flag
+  format: hybrid
+  city: Riyad
+  country: Arabie saoudite
+  venue: Black Hat MEA
+  start: 2027-05-31
+  end: 2027-06-02
+  confirmed: false
+  reg_deadline: null
+  reg_url: https://blackhatmea.com/competition/capture-the-flag
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "3-5"
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-2 juin 2027, dates de la finale à confirmer."
+
+- id: csaw-mena-2027
+  name: CSAW MENA (finale)
+  organizer: NYU Abu Dhabi
+  url: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
+  source: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
+  format: hybrid
+  city: Abu Dhabi
+  country: Émirats arabes unis
+  venue: NYU Abu Dhabi
+  start: 2027-11-05
+  end: 2027-11-07
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "2-4"
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "Pour étudiants universitaires de la région MENA. Novembre d'après 2026."
+
+# ---------- Online (étudiants) ----------
+- id: htb-uni-2027
+  name: HTB University CTF
+  organizer: Hack The Box
+  url: https://help.hackthebox.com/en/articles/5599336-registering-for-university-ctf
+  source: https://help.hackthebox.com/en/articles/5599336-registering-for-university-ctf
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-12-10
+  end: 2027-12-12
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: uni_registered
+  level: intermediate
+  team: "équipe d'université"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "L'université doit être inscrite par un prof ou le club."
+
+- id: arab-uni-2027
+  name: Arab Universities Cybersecurity CTF
+  organizer: CyberTalents
+  url: https://cybertalents.com/competitions/arab-universities-cybersecurity-ctf-competition-2025-1
+  source: https://cybertalents.com/competitions/arab-universities-cybersecurity-ctf-competition-2025-1
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-02-15
+  end: 2027-02-16
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: uni_registered
+  level: intermediate
+  team: "équipe d'université"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Février d'après les éditions passées."
+
+- id: htb-cyber-apocalypse-2027
+  name: HTB Cyber Apocalypse
+  organizer: Hack The Box
+  url: https://www.hackthebox.com/events/cyber-apocalypse
+  source: https://www.hackthebox.com/events/cyber-apocalypse
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-07-15
+  end: 2027-07-20
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: beginner
+  team: "1-10"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Gratuit, possible en solo. Juillet d'après les éditions passées."
+
+- id: kaspersky-ctf-2027
+  name: Kaspersky{CTF}
+  organizer: Kaspersky
+  url: https://securitymea.com/2026/06/19/kaspersky-unveils-sas-ctf-winners-opens-registration-for-2026/
+  source: https://securitymea.com/2026/06/19/kaspersky-unveils-sas-ctf-winners-opens-registration-for-2026/
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-08-28
+  end: 2027-08-29
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: academic_email
+  level: intermediate
+  team: "équipe"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Inscription avec l'email universitaire. Fin août d'après 2026."
