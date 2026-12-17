@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:31:53+00:00",
+ "built_at": "2026-12-17T23:32:24+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -686,6 +686,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "breizhctf-2027",
+   "name": "BreizhCTF",
+   "organizer": "BreizhCTF (Rennes)",
+   "url": "https://www.breizhctf.com/",
+   "source": "https://cyberschool.univ-rennes.fr/en/cyberschool-and-iut-of-saint-malo-at-breizhctf-2026/",
+   "format": "onsite",
+   "city": "Rennes",
+   "country": "France",
+   "venue": "Couvent des Jacobins",
+   "start": "2027-05-21",
+   "end": "2027-05-22",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": null,
+   "fees": "inconnu",
+   "travel_covered": "no",
+   "visa": "required",
+   "notes": "Grand CTF de nuit sur place à Rennes : 118 équipes d'écoles, d'universités et d'entreprises en 2026, 8 h de compétition, avec un salon emploi et formation le samedi. 2026 : vendredi 22 et samedi 23 mai. Dates 2027 estimées. Prix du billet et taille des équipes : voir le site. France : visa Schengen.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

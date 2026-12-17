@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:breizhctf-2027@ctf-calendar-maroc
+DTSTAMP:20261217T233224Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+SUMMARY:BreizhCTF (date estimée)
+LOCATION:Rennes\, France
+DESCRIPTION:Grand CTF de nuit sur place à Rennes : 118 équipes d'écoles\
+ , d'universités et d'entreprises en 2026\, 8 h de compétition\, avec un 
+ salon emploi et formation le samedi. 2026 : vendredi 22 et samedi 23 mai. 
+ Dates 2027 estimées. Prix du billet et taille des équipes : voir le site
+ . France : visa Schengen.\nhttps://www.breizhctf.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:BreizhCTF (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:BreizhCTF (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR
