@@ -48,10 +48,10 @@ function status(e) {
   return {key:'later', label:'À venir'};
 }
 
-// CTF sur place dans un pays qui demande un visa, dans 75 jours ou moins : le visa prend du temps.
+// CTF sur place dans un pays qui demande un visa, dans 15 à 75 jours : le visa prend du temps (Schengen : au plus tard 15 jours avant).
 function visaSoon(list) {
   return list.filter(e => e.visa === 'required' && e.format !== 'online' && !e.final_tbd && e.start)
-    .filter(e => { const n = days(today, parse(e.start)); return n >= 0 && n <= 75; })
+    .filter(e => { const n = days(today, parse(e.start)); return n >= 15 && n <= 75; })
     .sort((a, b) => a.start.localeCompare(b.start));
 }
 
@@ -200,7 +200,7 @@ function renderAlerts() {
   const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all);
   if (!soon.length && !visa.length) return;
   $('alerts-in').innerHTML = soon.map(e => `<p><b>${esc(e.name)}</b> : ${esc(e._st.label)}${e.confirmed ? '' : ' (date estimée)'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</p>`).join('')
-    + visa.map(e => `<p><b>Visa</b> : ${esc(e.name)} à ${esc(e.city)} le ${esc(fmt(e.start))}${e.quals_start ? ', si ton équipe se qualifie' : ''}${e.confirmed ? '' : ' (date estimée)'}. Demande le visa maintenant : les rendez-vous peuvent prendre plusieurs semaines.</p>`).join('');
+    + visa.map(e => `<p><b>Visa</b> : ${esc(e.name)} à ${esc(e.city)} le ${esc(fmt(e.start))}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}${e.confirmed ? '' : ' (date estimée)'}. Demande le visa maintenant : les rendez-vous peuvent prendre plusieurs semaines.</p>`).join('');
   $('alerts').hidden = false;
 }
 

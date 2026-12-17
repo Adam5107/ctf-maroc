@@ -49,10 +49,10 @@ def digest(events: list[dict], today: date) -> str:
 
     visa = sorted([(d(e["start"]), e) for e in events
                    if e.get("visa") == "required" and e["format"] != "online" and not e.get("final_tbd")
-                   and today <= d(e["start"]) <= today + timedelta(days=75)], key=lambda t: t[0])
+                   and today + timedelta(days=15) <= d(e["start"]) <= today + timedelta(days=75)], key=lambda t: t[0])
     if visa:
         lines.append("Visa à demander maintenant :")
-        lines += [f"- {e['name']} · {lieu(e)} · {jour(x)}{', si ton équipe se qualifie' if e.get('quals_start') else ''}{est(e)}" for x, e in visa]
+        lines += [f"- {e['name']} · {lieu(e)} · {jour(x)}{', si ton équipe se qualifie' if e.get('quals_start') or e.get('eligibility') == 'qualified' else ''}{est(e)}" for x, e in visa]
         lines.append("")
 
     onsite = []

@@ -137,7 +137,8 @@ test('rappel visa : sur place, visa requis, dans 75 jours au plus', () => {
     {id: 'b', visa: 'required', format: 'onsite', start: day(100)},
     {id: 'c', visa: 'none', format: 'onsite', start: day(10)},
     {id: 'd', visa: 'required', format: 'online', start: day(10)},
-    {id: 'e', visa: 'required', format: 'hybrid', start: day(5), quals_start: day(-20)},
+    {id: 'e', visa: 'required', format: 'hybrid', start: day(20), quals_start: day(-20)},
+    {id: 'h', visa: 'required', format: 'onsite', start: day(3)},
     {id: 'f', visa: 'required', format: 'onsite', start: day(-3)},
     {id: 'g', visa: 'required', format: 'hybrid', start: day(5), final_tbd: true},
   ]).map(e => e.id);
