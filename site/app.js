@@ -129,7 +129,7 @@ function share(e) {
 
 function where(e) {
   if (e.format === 'online') return 'Online';
-  return [e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(Boolean).map(esc).join(' · ');
+  return [...new Set([e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(Boolean))].map(esc).join(' · ');
 }
 
 function render() {

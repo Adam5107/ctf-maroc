@@ -4,11 +4,11 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T233425Z
+DTSTAMP:20261217T233458Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271024
 SUMMARY:Finale : Kaspersky{CTF} (finale au SAS) (date estimée)
-LOCATION:À confirmer\, À confirmer
+LOCATION:À confirmer
 DESCRIPTION:Quals online 24 h pour équipes universitaires ou d'entreprise 
  (inscription avec l'email de l'université). 5 ligues régionales\, dont M
  oyen-Orient\, Turquie et Afrique : le gagnant de chaque ligue est invité 
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T233425Z
+DTSTAMP:20261217T233458Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 SUMMARY:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée)

@@ -160,3 +160,20 @@ def test_single_ics(tmp_path, monkeypatch):
     assert "X-WR-CALNAME" not in txt and "REFRESH-INTERVAL" not in txt
     assert "SUMMARY:Futur" in txt and "BEGIN:VALARM" in txt
     assert not (tmp_path / "ics" / "vieux-ctf.ics").exists()
+
+
+def test_digest_visa_and_place():
+    import digest
+    from datetime import date
+    ev = [
+        {"name": "Lausanne CTF", "format": "onsite", "city": "Lausanne", "country": "Suisse", "confirmed": False,
+         "visa": "required", "start": "2027-02-05", "end": "2027-02-06"},
+        {"name": "Tunis CTF", "format": "onsite", "city": "Tunis", "country": "Tunisie", "confirmed": True,
+         "visa": "none", "start": "2027-01-20", "end": "2027-01-20"},
+        {"name": "Flou", "format": "hybrid", "city": "À confirmer", "country": "À confirmer", "confirmed": False,
+         "visa": "unknown", "quals_start": "2027-01-10", "start": "2027-08-10", "end": "2027-08-12"},
+    ]
+    text = digest.digest(ev, date(2027, 1, 1))
+    assert "Visa à demander maintenant :\n- Lausanne CTF · Lausanne, Suisse · 5 févr. (date estimée)" in text
+    assert "Tunis CTF ·" not in text.split("Visa à demander")[1].split("Sur place")[0]
+    assert "À confirmer, À confirmer" not in text and "Quals online · À confirmer (date estimée)" in text

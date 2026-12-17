@@ -26,7 +26,10 @@ def jour(x: date) -> str:
 
 
 def lieu(e) -> str:
-    return "online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
+    if e["format"] == "online":
+        return "online"
+    parts = [x for x in (e.get("city"), e.get("country")) if x]
+    return ", ".join(dict.fromkeys(parts)) or "lieu à confirmer"
 
 
 def est(e) -> str:
@@ -34,7 +37,7 @@ def est(e) -> str:
 
 
 def digest(events: list[dict], today: date) -> str:
-    """Résumé en texte : dates limites (21 j), CTF sur place (60 j), online (14 j, 5 max)."""
+    """Résumé en texte : dates limites (21 j), visas (75 j), CTF sur place (60 j), online (14 j, 5 max)."""
     lines = [f"CTF de la semaine — {jour(today)} {today.year}", ""]
 
     deadlines = sorted([(d(e["reg_deadline"]), e) for e in events
@@ -42,6 +45,14 @@ def digest(events: list[dict], today: date) -> str:
     if deadlines:
         lines.append("Inscriptions qui ferment :")
         lines += [f"- {e['name']} : avant le {jour(x)}{est(e)}" for x, e in deadlines]
+        lines.append("")
+
+    visa = sorted([(d(e["start"]), e) for e in events
+                   if e.get("visa") == "required" and e["format"] != "online" and not e.get("final_tbd")
+                   and today <= d(e["start"]) <= today + timedelta(days=75)], key=lambda t: t[0])
+    if visa:
+        lines.append("Visa à demander maintenant :")
+        lines += [f"- {e['name']} · {lieu(e)} · {jour(x)}{', si ton équipe se qualifie' if e.get('quals_start') else ''}{est(e)}" for x, e in visa]
         lines.append("")
 
     onsite = []

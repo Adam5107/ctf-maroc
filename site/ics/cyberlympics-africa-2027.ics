@@ -4,11 +4,11 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cyberlympics-africa-2027@ctf-calendar-maroc
-DTSTAMP:20261217T233425Z
+DTSTAMP:20261217T233458Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Finale : Cyberlympics Africa (finale sur place) (date estimée)
-LOCATION:À confirmer\, À confirmer
+LOCATION:À confirmer
 DESCRIPTION:Ouvert aux plus de 18 ans qui résident dans un pays africain\,
   étudiants compris. Quals online pour choisir les meilleures équipes\, p
  uis finale de 24 h sur place. 2026 : quals du 14 au 15 août\, finale le 4
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cyberlympics-africa-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T233425Z
+DTSTAMP:20261217T233458Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270815
 SUMMARY:Quals online : Cyberlympics Africa (finale sur place) (date estimé

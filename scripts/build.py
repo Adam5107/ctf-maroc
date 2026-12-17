@@ -116,7 +116,7 @@ def ics(events: list[dict], name: str | None = "CTF Maroc — étudiants") -> st
         lines.append("END:VEVENT")
 
     for e in events:
-        where = "Online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
+        where = "Online" if e["format"] == "online" else ", ".join(dict.fromkeys(x for x in (e.get("city"), e.get("country")) if x))
         tag = "" if e.get("confirmed") else " (date estimée)"
         label = "Finale" if e.get("quals_start") else "Quals online" if e.get("final_tbd") else ""
         if e.get("final_tbd"):
