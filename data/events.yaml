@@ -43,28 +43,28 @@
   notes: "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC."
 
 - id: dgssi-national-2027
-  name: Academia Cyber Competition (DGSSI)
+  name: MACC, Morocco Academia Cyber Competition (DGSSI)
   organizer: DGSSI avec SecDojo
-  url: https://www.uit.ac.ma/?p=77586
-  source: https://www.uit.ac.ma/?p=77586
-  format: hybrid
-  city: À confirmer
+  url: https://macc26.sec-dojo.com/
+  source: https://macc26.sec-dojo.com/
+  format: online
+  city: Online
   country: Maroc
-  venue: Finale nationale
-  start: 2027-02-15
-  end: 2027-04-07
+  venue: "Online (remise des prix au GITEX Africa, Marrakech)"
+  start: 2027-03-08
+  end: 2027-03-27
   confirmed: false
   checked: 2026-12-17
-  reg_deadline: null
-  reg_url: null
+  reg_deadline: 2027-03-01
+  reg_url: https://macc26.sec-dojo.com/
   years: [1, 2, 3, 4, 5]
   eligibility: students_morocco
   level: beginner
-  team: "équipe d'établissement"
+  team: "jusqu'à 5, même établissement"
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Compétition nationale pour les étudiants des universités et grandes écoles, publiques et privées. Dates estimées d'après 2026 (16 février au 8 avril, sur la plateforme SecDojo). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. Renseigne-toi auprès de ton club ou d'un prof pour l'inscription."
+  notes: "Compétition nationale de la DGSSI pour les étudiants des universités et grandes écoles, publiques et privées. Les dates ci-dessus vont des quals à la finale. Dates estimées d'après 2026 : inscriptions du 16 février au 2 mars, quals online du 9 au 15 mars, finale online le 28 mars (15 h), remise des prix au GITEX Africa à Marrakech le 8 avril. En 2026 : 1 156 équipes de plus de 100 établissements ; 1er ENIAD Berkane, 2e 1337, 3e UM6P."
 
 - id: citeflag-2027
   name: CITEFLAG

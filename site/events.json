@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:15:52+00:00",
+ "built_at": "2026-12-17T23:18:08+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -384,40 +384,6 @@
    "origin": "liste"
   },
   {
-   "id": "dgssi-national-2027",
-   "name": "Academia Cyber Competition (DGSSI)",
-   "organizer": "DGSSI avec SecDojo",
-   "url": "https://www.uit.ac.ma/?p=77586",
-   "source": "https://www.uit.ac.ma/?p=77586",
-   "format": "hybrid",
-   "city": "À confirmer",
-   "country": "Maroc",
-   "venue": "Finale nationale",
-   "start": "2027-02-15",
-   "end": "2027-04-07",
-   "confirmed": false,
-   "checked": "2026-12-17",
-   "reg_deadline": null,
-   "reg_url": null,
-   "years": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "eligibility": "students_morocco",
-   "level": "beginner",
-   "team": "équipe d'établissement",
-   "fees": "gratuit",
-   "travel_covered": "unknown",
-   "visa": "none",
-   "notes": "Compétition nationale pour les étudiants des universités et grandes écoles, publiques et privées. Dates estimées d'après 2026 (16 février au 8 avril, sur la plateforme SecDojo). En 2026 : 1 156 équipes de plus de 100 établissements, finale de 15 h ; 1er ENIAD Berkane, 2e 1337, 3e UM6P. Renseigne-toi auprès de ton club ou d'un prof pour l'inscription.",
-   "quals_start": null,
-   "quals_end": null,
-   "origin": "liste"
-  },
-  {
    "id": "seccon-15",
    "name": "SECCON CTF 15 (finale internationale)",
    "organizer": "SECCON (Japon)",
@@ -447,6 +413,40 @@
    "travel_covered": "unknown",
    "visa": "unknown",
    "notes": "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). Visa pour le Japon à vérifier.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "dgssi-national-2027",
+   "name": "MACC, Morocco Academia Cyber Competition (DGSSI)",
+   "organizer": "DGSSI avec SecDojo",
+   "url": "https://macc26.sec-dojo.com/",
+   "source": "https://macc26.sec-dojo.com/",
+   "format": "online",
+   "city": "Online",
+   "country": "Maroc",
+   "venue": "Online (remise des prix au GITEX Africa, Marrakech)",
+   "start": "2027-03-08",
+   "end": "2027-03-27",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": "2027-03-01",
+   "reg_url": "https://macc26.sec-dojo.com/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_morocco",
+   "level": "beginner",
+   "team": "jusqu'à 5, même établissement",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "none",
+   "notes": "Compétition nationale de la DGSSI pour les étudiants des universités et grandes écoles, publiques et privées. Les dates ci-dessus vont des quals à la finale. Dates estimées d'après 2026 : inscriptions du 16 février au 2 mars, quals online du 9 au 15 mars, finale online le 28 mars (15 h), remise des prix au GITEX Africa à Marrakech le 8 avril. En 2026 : 1 156 équipes de plus de 100 établissements ; 1er ENIAD Berkane, 2e 1337, 3e UM6P.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

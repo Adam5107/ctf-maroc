@@ -139,3 +139,8 @@ def test_final_tbd():
     assert "Quals online (date de la finale pas annoncée)" in out
     ics = build.ics([{**base, "final_tbd": True, "start": "2027-04-02", "end": "2027-04-03"}])
     assert "SUMMARY:Quals online : Q" in ics and "TRIGGER:-P14D" not in ics
+
+
+def test_bool_enum_hint():
+    errs = validate.check([{"id": "x", "name": "X", "travel_covered": False}])
+    assert any("guillemets" in e for e in errs)

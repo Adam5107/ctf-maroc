@@ -39,7 +39,8 @@ def check(events: list[dict]) -> list[str]:
         seen.add(e.get("id"))
         for k, ok in ENUMS.items():
             if k in e and e[k] not in ok:
-                errors.append(f"{tag}: '{k}' = {e[k]!r} n'est pas permis")
+                hint = ' (mets "yes"/"no" entre guillemets, YAML lit yes/no comme booléen)' if isinstance(e[k], bool) else ""
+                errors.append(f"{tag}: '{k}' = {e[k]!r} n'est pas permis{hint}")
         try:
             s, f = as_date(e.get("start")), as_date(e.get("end"))
             qs, qe, dl = as_date(e.get("quals_start")), as_date(e.get("quals_end")), as_date(e.get("reg_deadline"))
