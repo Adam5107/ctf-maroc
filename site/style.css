@@ -61,3 +61,13 @@ h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0 0 14px;font-weight
 .add h2{margin:0 0 8px;font-size:26px}
 @media(max-width:520px){.ev{grid-template-columns:64px minmax(0,1fr)}.day{font-size:24px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.guide{padding:40px 0;border-top:1px solid var(--line)}
+.guide h2{font-family:Archivo,sans-serif;margin:0 0 16px}
+.guide-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.guide-grid>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.guide h3{margin:0 0 6px;font-size:17px}
+.guide p{margin:0 0 8px;line-height:1.5}
+.feed{display:flex;gap:8px}
+.feed input{flex:1;min-width:0;font:14px Inter,sans-serif;min-height:40px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.feed button{min-height:40px;padding:0 14px;border-radius:9px;border:0;background:var(--red);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}

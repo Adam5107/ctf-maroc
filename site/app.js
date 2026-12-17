@@ -163,6 +163,16 @@ function renderAlerts() {
   $('alerts').hidden = false;
 }
 
+// Lien absolu du flux .ics, à coller dans Google Agenda.
+(() => {
+  const url = new URL('calendar.ics', location.href).href;
+  $('feed').value = url;
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(url); $('copy').textContent = 'Copié'; }
+    catch { $('feed').select(); $('copy').textContent = 'Sélectionné'; }
+  });
+})();
+
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;

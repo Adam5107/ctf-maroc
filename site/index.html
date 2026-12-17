@@ -13,7 +13,7 @@
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="#">CTF Maroc</a>
-    <nav><a href="#liste">Calendrier</a><a href="calendar.ics">Flux .ics</a><a href="#ajouter">Ajouter un CTF</a></nav>
+    <nav><a href="#liste">Calendrier</a><a href="#guide">Guide</a><a href="calendar.ics">Flux .ics</a><a href="#ajouter">Ajouter un CTF</a></nav>
   </div>
 </header>
 
@@ -56,6 +56,27 @@
   <p id="count" class="count"></p>
   <div id="list"></div>
 </main>
+
+<section id="guide" class="guide">
+  <div class="wrap">
+    <h2>Avant un CTF sur place</h2>
+    <div class="guide-grid">
+      <div>
+        <h3>Suivre le calendrier</h3>
+        <p>Dans Google Agenda : Autres agendas, puis « À partir de l'URL », et colle ce lien. Les quals, les finales et les dates limites s'ajoutent toutes seules.</p>
+        <p class="feed"><input id="feed" readonly aria-label="Lien du flux .ics"> <button type="button" id="copy">Copier</button></p>
+      </div>
+      <div>
+        <h3>Visa</h3>
+        <p>Tunisie : pas de visa, juste le passeport. France, Roumanie et le reste de l'espace Schengen : visa Schengen, à demander au plus tôt 6 mois et au plus tard 15 jours avant le départ. Demande une lettre d'invitation à l'organisateur dès que ton équipe est qualifiée.</p>
+      </div>
+      <div>
+        <h3>Équipe et budget</h3>
+        <p>La plupart des finales se jouent à 4. Couvrez web, pwn, crypto et forensics à vous quatre. Certains CTF paient le voyage des meilleures équipes : regarde la fiche, et demande à ton école ou à ton club s'ils peuvent aider.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="ajouter" class="add">
   <div class="wrap">

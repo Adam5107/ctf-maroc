@@ -18,7 +18,7 @@
 # ---------- Sur place au Maroc ----------
 - id: aisec-2027
   name: AISEC CTF 2027 — Secure the Dune
-  organizer: AISEC, ENSA Marrakech (UCA)
+  organizer: Club GCDSTE, ENSA Marrakech (AISEC, UCA)
   url: https://aisec.uca.ma/ctf/index.html
   source: https://aisec.uca.ma/ctf/index.html
   format: onsite
@@ -37,7 +37,7 @@
   fees: inconnu
   travel_covered: unknown
   visa: none
-  notes: "20 h sur place. Inscriptions annoncées sur le Discord AISEC."
+  notes: "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC."
 
 - id: dgssi-national-2027
   name: CTF national académique DGSSI
