@@ -30,7 +30,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 | API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». |
 | Issues et pull requests | Les clubs ajoutent leurs events avec le formulaire « Ajouter un CTF ». |
 
-`scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics` et `site/calendar-sur-place.ics`.
+`scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics`, `site/calendar-sur-place.ics`, un `.ics` par CTF dans `site/ics/`, le flux RSS `site/feed.xml` et `site/sitemap.xml`.
 
 Les CTF vérifiés et laissés de côté (réservés aux lycéens, aux pros ou à des équipes choisies) sont dans [`data/exclus.md`](data/exclus.md), avec la raison.
 
@@ -39,16 +39,17 @@ flowchart LR
   A[data/events.yaml] --> C[scripts/build.py]
   B[API CTFtime] --> F[scripts/fetch_ctftime.py] --> C
   C --> D[site/events.json]
-  C --> E[calendar.ics et calendar-sur-place.ics]
+  C --> E[calendar.ics, calendar-sur-place.ics, ics/]
+  C --> R[feed.xml]
   D --> G[Site GitHub Pages]
   D --> H[scripts/digest.py] --> I[Telegram]
 ```
 
-Pour garder la liste à jour : `scripts/validate.py` signale les dates estimées qui approchent et les infos vérifiées il y a plus de 90 jours, et `scripts/check_links.py` liste chaque lundi les liens morts dans le résumé de l'Action.
+Pour garder la liste à jour : `scripts/stale.py` liste chaque jour les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent et les fiches anciennes, et `scripts/check_links.py` liste chaque lundi les liens morts. Les deux écrivent dans le résumé de l'Action.
 
 ## Résumé de la semaine (Telegram)
 
-`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les CTF sur place des 2 prochains mois et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
+`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les visas à demander, les CTF sur place des 2 prochains mois (avec l'aide au voyage quand il y en a) et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
 
 Pour le recevoir chaque lundi sur Telegram :
 
