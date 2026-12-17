@@ -28,6 +28,18 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 
 `scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics` et `site/calendar-sur-place.ics`.
 
+Les CTF vérifiés et laissés de côté (réservés aux lycéens, aux pros ou à des équipes choisies) sont dans [`data/exclus.md`](data/exclus.md), avec la raison.
+
+```mermaid
+flowchart LR
+  A[data/events.yaml] --> C[scripts/build.py]
+  B[API CTFtime] --> F[scripts/fetch_ctftime.py] --> C
+  C --> D[site/events.json]
+  C --> E[calendar.ics et calendar-sur-place.ics]
+  D --> G[Site GitHub Pages]
+  D --> H[scripts/digest.py] --> I[Telegram]
+```
+
 Pour garder la liste à jour : `scripts/validate.py` signale les dates estimées qui approchent et les infos vérifiées il y a plus de 90 jours, et `scripts/check_links.py` liste chaque lundi les liens morts dans le résumé de l'Action.
 
 ## Résumé de la semaine (Telegram)
@@ -55,10 +67,10 @@ python -m http.server -d site 8000
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-python scripts/validate.py          # vérifie data/events.yaml
-python -m pytest -q tests           # build, .ics, CTFtime
-node --test tests/status.test.js    # calcul des statuts du site
+bash scripts/check_all.sh           # tout, et s'arrête à la première erreur
 ```
+
+Ou une par une : `python scripts/validate.py` (données), `python -m pytest -q tests` (build, .ics, CTFtime, liens), `node --test tests/status.test.js` (statuts, filtres et favoris du site).
 
 ## Déploiement
 
