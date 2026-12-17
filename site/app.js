@@ -184,7 +184,7 @@ function renderCities() {
     cityPick = cityPick === b.dataset.city ? '' : b.dataset.city;
     $('f-city').value = cityPick;
     for (const x of $('cities').children) x.setAttribute('aria-pressed', String(x.dataset.city === cityPick));
-    render();
+    render(); writeUrlFilters();
     $('liste').scrollIntoView({behavior: 'smooth'});
   });
 }
@@ -208,17 +208,43 @@ function renderAlerts() {
   });
 })();
 
+// Les filtres sont gardés dans l'adresse (?type=onsite&ou=maroc...), pour partager une recherche avec ton club.
+const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', passes: 'f-past'};
+const FILTER_DEFAULTS = {};
+function readUrlFilters() {
+  const p = new URLSearchParams(location.search);
+  for (const [k, id] of Object.entries(URL_FILTERS)) {
+    const el = $(id);
+    FILTER_DEFAULTS[id] = el.type === 'checkbox' ? el.checked : el.value;
+    if (!p.has(k)) continue;
+    if (el.type === 'checkbox') { el.checked = p.get(k) === '1'; continue; }
+    el.value = p.get(k);
+    if (el.tagName === 'SELECT' && el.value !== p.get(k)) el.value = FILTER_DEFAULTS[id];
+  }
+}
+function writeUrlFilters() {
+  const p = new URLSearchParams();
+  for (const [k, id] of Object.entries(URL_FILTERS)) {
+    const el = $(id), v = el.type === 'checkbox' ? el.checked : el.value.trim();
+    if (v !== FILTER_DEFAULTS[id] && v !== '') p.set(k, v === true ? '1' : v === false ? '0' : v);
+  }
+  const qs = p.toString();
+  try { history.replaceState(null, '', (qs ? '?' + qs : location.pathname) + location.hash); } catch { /* aperçu sans history */ }
+}
+
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
   renderNext(); renderCities(); renderAlerts();
+  readUrlFilters();
+  for (const x of $('cities').children) x.setAttribute('aria-pressed', String(!!$('f-city').value && x.dataset.city === $('f-city').value));
   // Un lien #id vers un CTF terminé ou en ligne doit quand même l'afficher.
   const hash = decodeURIComponent(location.hash.slice(1)), target = all.find(e => e.id === hash);
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
   render();
   if (target) document.getElementById(hash)?.scrollIntoView();
-  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); });
-  $('f-q').addEventListener('input', render);
+  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
+  $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('list').addEventListener('click', ev => {
     const b = ev.target.closest('[data-fav]'); if (!b) return;
     toggleFav(b.dataset.fav);

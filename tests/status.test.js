@@ -92,3 +92,40 @@ test('chaque région du filtre « Où » existe dans app.js', () => {
   const REGION = new Function(src.slice(src.indexOf('const REGION'), src.indexOf('const region')) + ';return REGION;')();
   for (const v of values) assert.ok(v in REGION, v);
 });
+
+test('les filtres passent par l\'adresse et reviennent', () => {
+  const s = src.slice(src.indexOf('const URL_FILTERS'), src.indexOf("fetch('events.json')"));
+  const opts = {'f-type': ['upcoming', 'all', 'onsite'], 'f-where': ['all', 'maroc', 'mena'], 'f-city': [''], 'f-year': ['all', '1'], 'f-level': ['all']};
+  const make = () => {
+    const els = {};
+    for (const [id, o] of Object.entries(opts)) {
+      const el = {tagName: 'SELECT', type: 'select-one', _v: o[0]};
+      Object.defineProperty(el, 'value', {get() { return this._v; }, set(v) { this._v = o.includes(v) ? v : ''; }});
+      els[id] = el;
+    }
+    els['f-q'] = {tagName: 'INPUT', type: 'search', value: ''};
+    els['f-novisa'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
+    els['f-past'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
+    return els;
+  };
+  const run = (search, els) => {
+    const loc = {search, pathname: '/ctf-maroc/', hash: ''}, hist = {url: null, replaceState(a, b, u) { this.url = u; }};
+    const fns = new Function('$', 'location', 'history', s + ';return {readUrlFilters, writeUrlFilters};')(id => els[id], loc, hist);
+    fns.readUrlFilters();
+    return {fns, hist};
+  };
+  const a = make();
+  const {hist} = run('?type=onsite&ou=maroc&sansvisa=1&annee=9', a);
+  assert.equal(a['f-type'].value, 'onsite');
+  assert.equal(a['f-where'].value, 'maroc');
+  assert.equal(a['f-novisa'].checked, true);
+  assert.equal(a['f-year'].value, 'all', 'une valeur inconnue revient au défaut');
+  const b = make(), r = run('', b);
+  b['f-type'].value = 'onsite'; b['f-q'].value = ' dakhla '; b['f-past'].checked = true;
+  r.fns.writeUrlFilters();
+  assert.equal(r.hist.url, '?q=dakhla&type=onsite&passes=1');
+  b['f-type'].value = 'upcoming'; b['f-q'].value = ''; b['f-past'].checked = false;
+  r.fns.writeUrlFilters();
+  assert.equal(r.hist.url, '/ctf-maroc/');
+  assert.equal(hist.url, null);
+});
