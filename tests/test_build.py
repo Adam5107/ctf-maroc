@@ -116,3 +116,13 @@ def test_check_links_helpers():
     assert check_links.links(ev) == {"https://x.ma": ["a"], "https://y.ma": ["b"]}
     assert check_links.classify(200) == "ok" and check_links.classify(403) == "bloqué"
     assert check_links.classify(404) == "mort" and check_links.classify(None) == "mort"
+
+
+def test_ics_reminders():
+    ev = [{"id": "x", "name": "X", "format": "hybrid", "city": "Rabat", "country": "Maroc", "confirmed": True,
+           "start": "2027-05-01", "end": "2027-05-02", "quals_start": "2027-03-01", "reg_deadline": "2027-02-20"}]
+    out = build.ics(ev)
+    assert "REFRESH-INTERVAL;VALUE=DURATION:PT12H" in out
+    assert out.count("BEGIN:VALARM") == 6  # finale 14 j et 3 j, quals 7 j et 1 j, date limite 7 j et 1 j
+    assert out.count("BEGIN:VEVENT") == out.count("END:VEVENT") == 3
+    assert "TRIGGER:-P14D" in out and "TRIGGER:-P1D" in out

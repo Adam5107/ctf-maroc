@@ -95,25 +95,33 @@ def ics_escape(s: str) -> str:
 def ics(events: list[dict], name: str = "CTF Maroc — étudiants") -> str:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ctf-calendar-maroc//FR",
-             "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{name}"]
+             "CALSCALE:GREGORIAN", f"X-WR-CALNAME:{name}",
+             # Demande aux agendas abonnés de relire le flux deux fois par jour.
+             "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
 
-    def add(uid, summary, start, end, desc, where):
+    def add(uid, summary, start, end, desc, where, alarms=()):
         d1 = date.fromisoformat(start)
         d2 = date.fromisoformat(end) + timedelta(days=1)
         lines.extend(["BEGIN:VEVENT", f"UID:{uid}@ctf-calendar-maroc", f"DTSTAMP:{stamp}",
                       f"DTSTART;VALUE=DATE:{d1:%Y%m%d}", f"DTEND;VALUE=DATE:{d2:%Y%m%d}",
                       f"SUMMARY:{ics_escape(summary)}", f"LOCATION:{ics_escape(where)}",
-                      f"DESCRIPTION:{ics_escape(desc)}", "END:VEVENT"])
+                      f"DESCRIPTION:{ics_escape(desc)}"])
+        # Rappels (Apple Agenda, Thunderbird… ; Google Agenda les ignore pour un agenda abonné).
+        for days in alarms:
+            lines.extend(["BEGIN:VALARM", "ACTION:DISPLAY", f"TRIGGER:-P{days}D",
+                          f"DESCRIPTION:{ics_escape(summary)} dans {days} jour{'s' if days > 1 else ''}", "END:VALARM"])
+        lines.append("END:VEVENT")
 
     for e in events:
         where = "Online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
         tag = "" if e.get("confirmed") else " (date estimée)"
         label = "Finale" if e.get("quals_start") else ""
-        add(e["id"], f"{label + ' : ' if label else ''}{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where)
+        add(e["id"], f"{label + ' : ' if label else ''}{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where,
+            (7,) if e["format"] == "online" else (14, 3))
         if e.get("quals_start"):
-            add(e["id"] + "-quals", f"Quals online : {e['name']}{tag}", e["quals_start"], e.get("quals_end") or e["quals_start"], e.get("url") or "", "Online")
+            add(e["id"] + "-quals", f"Quals online : {e['name']}{tag}", e["quals_start"], e.get("quals_end") or e["quals_start"], e.get("url") or "", "Online", (7, 1))
         if e.get("reg_deadline"):
-            add(e["id"] + "-deadline", f"Date limite d'inscription : {e['name']}", e["reg_deadline"], e["reg_deadline"], e.get("reg_url") or "", where)
+            add(e["id"] + "-deadline", f"Date limite d'inscription : {e['name']}", e["reg_deadline"], e["reg_deadline"], e.get("reg_url") or "", where, (7, 1))
     lines.append("END:VCALENDAR")
     return "".join(fold(l) + "\r\n" for l in lines)
 
