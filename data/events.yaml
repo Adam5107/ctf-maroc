@@ -122,7 +122,7 @@
   city: Rabat
   country: Maroc
   venue: ENSIAS
-  start: 2027-04-17
+  start: 2027-04-16
   end: 2027-04-18
   confirmed: false
   checked: 2026-12-17
@@ -135,7 +135,7 @@
   fees: inconnu
   travel_covered: unknown
   visa: none
-  notes: "Mi-avril d'après 2026."
+  notes: "Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril, CTF de 12 h. 2026 : 17-19 avril (13e édition). Date 2027 estimée, conditions d'inscription pas encore publiées."
 
 - id: nullhat-2027
   name: NullHat
@@ -262,7 +262,8 @@
   fees: gratuit
   travel_covered: unknown
   visa: required
-  notes: "Pour étudiants universitaires de la région MENA. Novembre d'après 2026."
+  checked: 2026-12-17
+  notes: "Pour étudiants universitaires de la région MENA, finale sur place à NYU Abu Dhabi. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée."
 
 # ---------- Online (étudiants) ----------
 - id: htb-uni-2027
@@ -286,7 +287,8 @@
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "L'université doit être inscrite par un prof ou le club."
+  checked: 2026-12-17
+  notes: "Chaque année en décembre (2024 : 13-15 déc.). Inscription avec l'email universitaire ; si l'université n'est pas listée, un prof signe le formulaire gratuit de HTB, quelques semaines avant."
 
 - id: arab-uni-2027
   name: Arab Universities Cybersecurity CTF
@@ -297,19 +299,20 @@
   city: Online
   country: Online
   venue: ""
-  start: 2027-02-15
-  end: 2027-02-16
+  start: 2027-02-13
+  end: 2027-02-13
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
   eligibility: uni_registered
   level: intermediate
-  team: "équipe d'université"
+  team: "2-3"
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Février d'après les éditions passées."
+  notes: "CTF online de 6 h (8 févr. 2025). Seuls les étudiants des universités inscrites peuvent jouer : demande à ton club ou à un prof d'inscrire l'université. Date 2027 estimée."
 
 - id: htb-cyber-apocalypse-2027
   name: HTB Cyber Apocalypse
@@ -320,19 +323,20 @@
   city: Online
   country: Online
   venue: ""
-  start: 2027-07-15
-  end: 2027-07-20
+  start: 2027-07-23
+  end: 2027-07-28
   confirmed: false
+  checked: 2026-12-17
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: beginner
-  team: "1-10"
+  team: "1-30"
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Gratuit, possible en solo. Juillet d'après les éditions passées."
+  notes: "Gratuit, 5 jours, possible en solo. 2026 : 24-29 juillet, inscriptions ouvertes le 12 juin. Date 2027 estimée."
 
 - id: kaspersky-sas-ctf-2027
   name: Kaspersky SAS CTF
