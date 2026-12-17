@@ -17,7 +17,7 @@ const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMont
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 // Région d'un pays (noms en français, comme dans les données).
 const REGION = {
-  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', 'rwanda', 'kenya', 'nigeria'],
+  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', "côte d'ivoire", 'rwanda', 'kenya', 'nigeria'],
   europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal'],
   americas: ['états-unis', 'canada', 'brésil', 'mexique'],
   asia: ['kazakhstan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan'],

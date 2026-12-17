@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aitu-ctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T234628Z
+DTSTAMP:20261217T234915Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
 SUMMARY:Finale : AITU CTF (finale à Astana) (date estimée)
@@ -13,9 +13,9 @@ DESCRIPTION:Quals online de 12 h ouvertes au monde entier. Le top 10 du Kaz
  akhstan et le top 5 international vont en finale sur place : un cyber rang
  e Red Team avec Active Directory. 2026 : quals le 23 mars\, finale les 24-
  25 avril\, 2 000 $ de prix. Voyage et logement pas mentionnés. Pas de vis
- a pour un Marocain au Kazakhstan (jusqu'à 30 jours\, accord en vigueur de
- puis 2025) \; vérifie s'il faut une autorisation électronique avant le d
- épart. Dates 2027 estimées.\nhttps://ctftime.org/event/3204/
+ a pour un Marocain au Kazakhstan\, mais une autorisation électronique (eT
+ A) à demander en ligne avant le départ (d'après passportindex.org\, dé
+ cembre 2026). Dates 2027 estimées.\nhttps://ctftime.org/event/3204/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aitu-ctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T234628Z
+DTSTAMP:20261217T234915Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Quals online : AITU CTF (finale à Astana) (date estimée)

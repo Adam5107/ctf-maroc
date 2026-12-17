@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nuit-du-hack-dakar-2027@ctf-calendar-maroc
+DTSTAMP:20261217T234915Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271205
+SUMMARY:Nuit du Hack Dakar (date estimée)
+LOCATION:Dakar\, Sénégal
+DESCRIPTION:CTF de nuit sur place pour étudiants\, pros et chercheurs : qu
+ alifications jusqu'à minuit\, puis finale Boot2Root de minuit à 6 h pour
+  les équipes qualifiées. 2026 : du vendredi 4 décembre 20 h au samedi 5
+  à 7 h\, environ 250 participants visés\, nouvelle catégorie ICS/SCADA.
+  L'article ne parle pas d'équipes étrangères : vérifie avant de réser
+ ver. Dates 2027 estimées. Pas de visa pour un Marocain au Sénégal (d'ap
+ rès passportindex.org\, décembre 2026).\nhttps://www.osiris.sn/nuit-du-h
+ ack-dakar-2026-une-nuit-de-cybersecurite-les-4-et-5-decembre-avec-un.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Nuit du Hack Dakar (date estimée) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Nuit du Hack Dakar (date estimée) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

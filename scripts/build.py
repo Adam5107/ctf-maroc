@@ -15,13 +15,14 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA, SITE = ROOT / "data", ROOT / "site"
 
 # Pays où un Marocain entre sans visa (liste courte, à compléter par PR).
-NO_VISA = {"maroc", "morocco", "tunisie", "tunisia", "kenya"}
+NO_VISA = {"maroc", "morocco", "tunisie", "tunisia", "kenya", "sénégal", "senegal", "côte d'ivoire", "ivory coast",
+           "turquie", "turkey", "türkiye"}
 # Pays où un Marocain a besoin d'un visa ou d'un e-visa (passportindex.org, décembre 2026).
 VISA_NEEDED = {"france", "suisse", "switzerland", "roumanie", "romania", "allemagne", "germany", "italie", "italy",
                "espagne", "spain", "pays-bas", "netherlands", "belgique", "belgium", "pologne", "poland",
                "japon", "japan", "égypte", "egypt", "états-unis", "usa", "united states", "royaume-uni", "uk",
                "united kingdom", "canada", "arabie saoudite", "saudi arabia", "émirats arabes unis", "uae",
-               "united arab emirates", "singapour", "singapore", "inde", "india", "chine", "china", "australie", "australia"}
+               "united arab emirates", "qatar", "jordanie", "jordan", "indonésie", "indonesia", "singapour", "singapore", "inde", "india", "chine", "china", "australie", "australia"}
 COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "egypt": "Égypte",
               "uae": "Émirats arabes unis", "united arab emirates": "Émirats arabes unis",
               "saudi arabia": "Arabie saoudite", "qatar": "Qatar", "jordan": "Jordanie",
@@ -30,7 +31,8 @@ COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "
               "switzerland": "Suisse", "united kingdom": "Royaume-Uni", "uk": "Royaume-Uni",
               "usa": "États-Unis", "united states": "États-Unis", "india": "Inde",
               "south korea": "Corée du Sud", "korea": "Corée du Sud", "japan": "Japon",
-              "singapore": "Singapour", "indonesia": "Indonésie", "turkey": "Turquie"}
+              "singapore": "Singapour", "indonesia": "Indonésie", "turkey": "Turquie",
+              "senegal": "Sénégal", "ivory coast": "Côte d'Ivoire", "kenya": "Kenya", "kazakhstan": "Kazakhstan"}
 
 
 def as_date(v) -> str | None:
