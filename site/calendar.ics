@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:CTF Maroc — étudiants
 BEGIN:VEVENT
 UID:ctftime-3475@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261220
 SUMMARY:BSides Algiers 2026
@@ -14,7 +14,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3475/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3523@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Root the Night: OffSec Dubai Chapter CTF 2026
@@ -23,7 +23,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3523/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3472@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:BackdoorCTF 2026
@@ -32,7 +32,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3472/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3490@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Cyber Ninja CTF 2026 - BLACKOUT
@@ -41,7 +41,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3490/
 END:VEVENT
 BEGIN:VEVENT
 UID:securinets-finals-2026@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Finale : Securinets CTF Finals 2026
@@ -53,7 +53,7 @@ DESCRIPTION:Quals online de 36 h (quals.securinets.tn). Top 10 internationa
 END:VEVENT
 BEGIN:VEVENT
 UID:securinets-finals-2026-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261019
 SUMMARY:Quals online : Securinets CTF Finals 2026
@@ -62,7 +62,7 @@ DESCRIPTION:https://ctftime.org/event/3520
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3543@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sherlock'd CTF 2026 Qualifiers
@@ -71,7 +71,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3543/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3429@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261229
 SUMMARY:idktheCTF 2026
@@ -80,7 +80,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3429/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3062@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261229
 SUMMARY:ASIS CTF Finals 2026
@@ -89,7 +89,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3062/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3516@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261230
 SUMMARY:pothloe CTF 2026
@@ -98,7 +98,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3516/
 END:VEVENT
 BEGIN:VEVENT
 UID:ctftime-3511@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:THE FINAL EXPLOIT CTF 2026- QUALIFIERS
@@ -107,7 +107,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3511/
 END:VEVENT
 BEGIN:VEVENT
 UID:cybertalents-arab-africa-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CyberTalents Arab & Africa Regional CTF (date estimée)
@@ -118,7 +118,7 @@ DESCRIPTION:Réservé à l'équipe gagnante de chaque CTF national CyberTal
 END:VEVENT
 BEGIN:VEVENT
 UID:arab-uni-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Arab Universities Cybersecurity CTF (date estimée)
@@ -130,7 +130,7 @@ DESCRIPTION:CTF online de 6 h (8 févr. 2025). Seuls les étudiants des uni
 END:VEVENT
 BEGIN:VEVENT
 UID:dgssi-national-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270408
 SUMMARY:Academia Cyber Competition (DGSSI) (date estimée)
@@ -144,7 +144,7 @@ DESCRIPTION:Compétition nationale pour les étudiants des universités et
 END:VEVENT
 BEGIN:VEVENT
 UID:seccon-15@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:SECCON CTF 15 (finale internationale) (date estimée)
@@ -156,19 +156,20 @@ DESCRIPTION:Les quals online de 24 h ne sont pas encore annoncées (13-14 d
 END:VEVENT
 BEGIN:VEVENT
 UID:picoctf-africa-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270319
 SUMMARY:picoCTF-Africa (date estimée)
 LOCATION:Online
-DESCRIPTION:Gratuit et fait pour débuter\, pensé pour les étudiants d'Af
- rique. Dates estimées d'après 2026 (9-19 mars\, online). Bon premier CTF
-  en 1re année.\nhttps://www.africa.engineering.cmu.edu/events/2026/03/9-1
- 9-picoctf-africa.html
+DESCRIPTION:Gratuit et fait pour débuter : classement Afrique dans picoCTF
+ \, pour les étudiants de 13 à 25 ans d'un pays africain. Chaque année e
+ n mars (2026 : 9-19 mars)\, avec des formations en ligne avant. Bon premie
+ r CTF en 1re année.\nhttps://africa.engineering.cmu.edu/research/cybersec
+ urity/cylab/picoctf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:hackday-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:Finale : HackDay (ESIEE Paris) (date estimée)
@@ -181,7 +182,7 @@ DESCRIPTION:Réservé aux équipes d'étudiants. Dates estimées d'après 2
 END:VEVENT
 BEGIN:VEVENT
 UID:hackday-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:Quals online : HackDay (ESIEE Paris) (date estimée)
@@ -190,7 +191,7 @@ DESCRIPTION:https://ctftime.org/ctf/1060
 END:VEVENT
 BEGIN:VEVENT
 UID:citeflag-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:CITEFLAG (date estimée)
@@ -202,7 +203,7 @@ DESCRIPTION:Les dates sont celles des quals online de 24 h (3-4 avril en 20
 END:VEVENT
 BEGIN:VEVENT
 UID:enset-challenge-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 SUMMARY:ENSET Challenge CTF (date estimée)
@@ -215,7 +216,7 @@ DESCRIPTION:Quals online\, puis les 10 meilleures équipes jouent la finale
 END:VEVENT
 BEGIN:VEVENT
 UID:mcc-ensias-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Moroccan Cybersecurity Camp (date estimée)
@@ -227,7 +228,7 @@ DESCRIPTION:Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril\, CTF d
 END:VEVENT
 BEGIN:VEVENT
 UID:aisec-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:AISEC CTF 2027 — Secure the Dune
@@ -238,7 +239,7 @@ DESCRIPTION:20 h sur place\, équipes de 4 au plus. Compétition nationale
 END:VEVENT
 BEGIN:VEVENT
 UID:blackhat-mea-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270603
 SUMMARY:Finale : Black Hat MEA CTF — finale (date estimée)
@@ -249,7 +250,7 @@ DESCRIPTION:Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-
 END:VEVENT
 BEGIN:VEVENT
 UID:blackhat-mea-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Quals online : Black Hat MEA CTF — finale (date estimée)
@@ -257,8 +258,20 @@ LOCATION:Online
 DESCRIPTION:https://blackhatmea.com/competition/capture-the-flag
 END:VEVENT
 BEGIN:VEVENT
+UID:primectf-africa-2027@ctf-calendar-maroc
+DTSTAMP:20261217T230504Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:PrimeCTF-Africa (CyLab Security Academy) (date estimée)
+LOCATION:Online
+DESCRIPTION:Pour les étudiants d'Afrique\, avec une catégorie College Jun
+ ior pour la 1re et la 2e année\, et un prix pour l'Afrique du Nord. 2026 
+ : 10 juin\, online avec des points de rencontre par pays. Date 2027 estim
+ ée.\nhttps://cylab-africa.github.io/events/primectf-2026.html
+END:VEVENT
+BEGIN:VEVENT
 UID:greyctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 SUMMARY:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée)
@@ -271,7 +284,7 @@ DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h le 30 mai\
 END:VEVENT
 BEGIN:VEVENT
 UID:greyctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
 SUMMARY:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
@@ -280,7 +293,7 @@ DESCRIPTION:https://ctf.nusgreyhats.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270710
 SUMMARY:Finale : HackTheon Sejong (universitaires) (date estimée)
@@ -293,7 +306,7 @@ DESCRIPTION:Étudiants de licence ou cycle ingénieur\, pas de master. Divi
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Quals online : HackTheon Sejong (universitaires) (date estimée)
@@ -303,7 +316,7 @@ DESCRIPTION:https://studentcompetitions.com/competitions/2026-hacktheon-sej
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027-deadline@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Date limite d'inscription : HackTheon Sejong (universitaires)
@@ -312,7 +325,7 @@ DESCRIPTION:https://hacktheon.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:codegate-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270724
 SUMMARY:Finale : CODEGATE CTF (date estimée)
@@ -325,7 +338,7 @@ DESCRIPTION:Dates estimées d'après 2026 (préliminaires online le 28 mars
 END:VEVENT
 BEGIN:VEVENT
 UID:codegate-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Quals online : CODEGATE CTF (date estimée)
@@ -334,7 +347,7 @@ DESCRIPTION:https://ctftime.org/event/3131
 END:VEVENT
 BEGIN:VEVENT
 UID:htb-cyber-apocalypse-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270729
 SUMMARY:HTB Cyber Apocalypse (date estimée)
@@ -345,7 +358,7 @@ DESCRIPTION:Gratuit\, 5 jours\, possible en solo. 2026 : 24-29 juillet\, in
 END:VEVENT
 BEGIN:VEVENT
 UID:ascwg-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Arab Security Cyber Wargames (finale) (date estimée)
@@ -358,7 +371,7 @@ DESCRIPTION:Finale Jeopardy sur place pendant l'Arab Security Conference au
 END:VEVENT
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271024
 SUMMARY:Finale : Kaspersky{CTF} (finale au SAS) (date estimée)
@@ -373,7 +386,7 @@ DESCRIPTION:Quals online 24 h pour équipes universitaires ou d'entreprise
 END:VEVENT
 BEGIN:VEVENT
 UID:kaspersky-sas-ctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 SUMMARY:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée)
@@ -383,7 +396,7 @@ DESCRIPTION:https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-q
 END:VEVENT
 BEGIN:VEVENT
 UID:nullhat-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271101
 SUMMARY:Finale : NullHat (date estimée)
@@ -396,7 +409,7 @@ DESCRIPTION:2025 : 5 jours online puis 2 jours sur place au campus 1337 de
 END:VEVENT
 BEGIN:VEVENT
 UID:nullhat-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271030
 SUMMARY:Quals online : NullHat (date estimée)
@@ -406,7 +419,7 @@ DESCRIPTION:https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-co
 END:VEVENT
 BEGIN:VEVENT
 UID:csaw-mena-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
 SUMMARY:CSAW MENA (finale) (date estimée)
@@ -417,7 +430,7 @@ DESCRIPTION:Pour étudiants universitaires de la région MENA\, finale sur
 END:VEVENT
 BEGIN:VEVENT
 UID:ecw-rennes-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Finale : European Cyber Week CTF (date estimée)
@@ -429,7 +442,7 @@ DESCRIPTION:Le format change selon les années : en 2025\, quals online du
 END:VEVENT
 BEGIN:VEVENT
 UID:ecw-rennes-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271023
 SUMMARY:Quals online : European Cyber Week CTF (date estimée)
@@ -438,7 +451,7 @@ DESCRIPTION:https://ctftime.org/ctf/1420
 END:VEVENT
 BEGIN:VEVENT
 UID:defcamp-dctf-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271120
 SUMMARY:Finale : DefCamp CTF (D-CTF) (date estimée)
@@ -451,7 +464,7 @@ DESCRIPTION:Quals online Jeopardy en septembre\, ouvertes à tous. Les meil
 END:VEVENT
 BEGIN:VEVENT
 UID:defcamp-dctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Quals online : DefCamp CTF (D-CTF) (date estimée)
@@ -461,7 +474,7 @@ DESCRIPTION:https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at
 END:VEVENT
 BEGIN:VEVENT
 UID:cyber-odyssey-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271208
 SUMMARY:Cyber Odyssey (date estimée)
@@ -474,19 +487,19 @@ DESCRIPTION:2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant
 END:VEVENT
 BEGIN:VEVENT
 UID:htb-uni-2027@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271213
 SUMMARY:HTB University CTF (date estimée)
 LOCATION:Online
 DESCRIPTION:Chaque année en décembre (2024 : 13-15 déc.). Inscription av
  ec l'email universitaire \; si l'université n'est pas listée\, un prof s
- igne le formulaire gratuit de HTB\, quelques semaines avant.\nhttps://help
- .hackthebox.com/en/articles/5599336-registering-for-university-ctf
+ igne le formulaire gratuit de HTB\, quelques semaines avant.\nhttps://www.
+ hackthebox.com/blog/htb-university-ctf-2024-recap
 END:VEVENT
 BEGIN:VEVENT
 UID:cptc-13@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20280113
 DTEND;VALUE=DATE:20280116
 SUMMARY:Finale : CPTC (Collegiate Penetration Testing Competition) (date es
@@ -497,17 +510,16 @@ DESCRIPTION:Pas un CTF classique : un vrai test d'intrusion avec rapport et
   étudiants avec au moins un coach. Qualif en ligne dès septembre\, puis 
  régionale Moyen-Orient\, Afrique et Europe (25 oct. 2025\, organisée par
   RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT
-  en janvier. Dates estimées. États-Unis : visa requis.\nhttps://cp.tc/ov
- erview
+  en janvier. Dates estimées. États-Unis : visa requis.\nhttps://cp.tc/
 END:VEVENT
 BEGIN:VEVENT
 UID:cptc-13-quals@ctf-calendar-maroc
-DTSTAMP:20261217T230037Z
+DTSTAMP:20261217T230504Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271025
 SUMMARY:Quals online : CPTC (Collegiate Penetration Testing Competition) (d
  ate estimée)
 LOCATION:Online
-DESCRIPTION:https://cp.tc/overview
+DESCRIPTION:https://cp.tc/
 END:VEVENT
 END:VCALENDAR

@@ -269,8 +269,8 @@
 - id: htb-uni-2027
   name: HTB University CTF
   organizer: Hack The Box
-  url: https://help.hackthebox.com/en/articles/5599336-registering-for-university-ctf
-  source: https://help.hackthebox.com/en/articles/5599336-registering-for-university-ctf
+  url: https://www.hackthebox.com/blog/htb-university-ctf-2024-recap
+  source: https://hackerdna.com/fr/blog/hack-the-box-ctf
   format: online
   city: Online
   country: Online
@@ -519,8 +519,8 @@
 - id: picoctf-africa-2027
   name: picoCTF-Africa
   organizer: CMU-Africa (Kigali) et picoCTF
-  url: https://www.africa.engineering.cmu.edu/events/2026/03/9-19-picoctf-africa.html
-  source: https://www.africa.engineering.cmu.edu/events/2026/03/9-19-picoctf-africa.html
+  url: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
+  source: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
   format: online
   city: Online
   country: Online
@@ -534,11 +534,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: beginner
-  team: "équipe"
+  team: "2-5"
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Gratuit et fait pour débuter, pensé pour les étudiants d'Afrique. Dates estimées d'après 2026 (9-19 mars, online). Bon premier CTF en 1re année."
+  notes: "Gratuit et fait pour débuter : classement Afrique dans picoCTF, pour les étudiants de 13 à 25 ans d'un pays africain. Chaque année en mars (2026 : 9-19 mars), avec des formations en ligne avant. Bon premier CTF en 1re année."
 
 - id: ascwg-2027
   name: Arab Security Cyber Wargames (finale)
@@ -619,7 +619,7 @@
 - id: cptc-13
   name: CPTC (Collegiate Penetration Testing Competition)
   organizer: RIT (Rochester Institute of Technology)
-  url: https://cp.tc/overview
+  url: https://cp.tc/
   source: https://psut.edu.jo/en/news/psut-cptc-2025-2026
   format: hybrid
   city: Rochester
@@ -641,3 +641,27 @@
   travel_covered: unknown
   visa: required
   notes: "Pas un CTF classique : un vrai test d'intrusion avec rapport et présentation devant un jury. L'université inscrit une équipe de 3 à 6 étudiants avec au moins un coach. Qualif en ligne dès septembre, puis régionale Moyen-Orient, Afrique et Europe (25 oct. 2025, organisée par RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT en janvier. Dates estimées. États-Unis : visa requis."
+
+- id: primectf-africa-2027
+  name: PrimeCTF-Africa (CyLab Security Academy)
+  organizer: CMU-Africa, Upanzi Network
+  url: https://cylab-africa.github.io/events/primectf-2026.html
+  source: https://cylab-africa.github.io/events/primectf-2026.html
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-06-09
+  end: 2027-06-09
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: beginner
+  team: "2-5"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Pour les étudiants d'Afrique, avec une catégorie College Junior pour la 1re et la 2e année, et un prix pour l'Afrique du Nord. 2026 : 10 juin, online avec des points de rencontre par pays. Date 2027 estimée."
