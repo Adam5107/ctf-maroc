@@ -745,3 +745,29 @@
   travel_covered: unknown
   visa: none
   notes: "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 5 international vont en finale sur place : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril, 2 000 $ de prix. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan (jusqu'à 30 jours, accord en vigueur depuis 2025). Dates 2027 estimées."
+
+- id: cyberlympics-africa-2027
+  name: Cyberlympics Africa (finale sur place)
+  organizer: Africa Cyber Defense Forum (ACDF)
+  url: https://cyberlympics.africa/
+  source: https://cyberlympics.africa/
+  format: hybrid
+  city: À confirmer
+  country: À confirmer
+  venue: "Finale dans le pays hôte (Nairobi, Kenya en 2026)"
+  quals_start: 2027-08-13
+  quals_end: 2027-08-14
+  start: 2027-11-03
+  end: 2027-11-03
+  confirmed: false
+  checked: 2026-12-17
+  reg_deadline: null
+  reg_url: https://cyberlympics.africa/
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "2-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: unknown
+  notes: "Ouvert aux plus de 18 ans qui résident dans un pays africain, étudiants compris. Quals online pour choisir les meilleures équipes, puis finale de 24 h sur place. 2026 : quals du 14 au 15 août, finale le 4 novembre à Nairobi. Dates 2027 estimées ; le pays de la finale peut changer. Voyage et frais pas indiqués."

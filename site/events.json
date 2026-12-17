@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:28:44+00:00",
+ "built_at": "2026-12-17T23:31:10+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1028,6 +1028,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "2025 : 5 jours online puis 2 jours sur place au campus 1337 de l'UM6P (31 oct.-1er nov.), 40 équipes d'écoles et universités marocaines, 8 domaines dont l'AI hacking. Top 3 : certifications et crédits HackerOne. Dates estimées.",
+   "origin": "liste"
+  },
+  {
+   "id": "cyberlympics-africa-2027",
+   "name": "Cyberlympics Africa (finale sur place)",
+   "organizer": "Africa Cyber Defense Forum (ACDF)",
+   "url": "https://cyberlympics.africa/",
+   "source": "https://cyberlympics.africa/",
+   "format": "hybrid",
+   "city": "À confirmer",
+   "country": "À confirmer",
+   "venue": "Finale dans le pays hôte (Nairobi, Kenya en 2026)",
+   "quals_start": "2027-08-13",
+   "quals_end": "2027-08-14",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": "https://cyberlympics.africa/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": "2-4",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "unknown",
+   "notes": "Ouvert aux plus de 18 ans qui résident dans un pays africain, étudiants compris. Quals online pour choisir les meilleures équipes, puis finale de 24 h sur place. 2026 : quals du 14 au 15 août, finale le 4 novembre à Nairobi. Dates 2027 estimées ; le pays de la finale peut changer. Voyage et frais pas indiqués.",
    "origin": "liste"
   },
   {
