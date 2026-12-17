@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:43:32+00:00",
+ "built_at": "2026-12-17T22:45:12+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -741,6 +741,39 @@
    "travel_covered": "unknown",
    "visa": "unknown",
    "notes": "Dates estimées d'après 2026 (préliminaires online le 28 mars, finale à la COEX de Séoul les 23-24 juillet). Division générale : 20 équipes en finale, 4 joueurs sur place avec pièce d'identité. Division Junior en solo pour les personnes nées en 2008 ou après. Visa pour la Corée à vérifier.",
+   "origin": "liste"
+  },
+  {
+   "id": "ascwg-2027",
+   "name": "Arab Security Cyber Wargames (finale)",
+   "organizer": "Arab Security Conference",
+   "url": "https://www.ascyberwargames.com/",
+   "source": "https://ctftime.org/event/2089",
+   "format": "hybrid",
+   "city": "Le Caire",
+   "country": "Égypte",
+   "venue": "Arab Security Conference",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "confirmed": false,
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "qualified",
+   "level": "advanced",
+   "team": "équipe",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "unknown",
+   "notes": "Finale Jeopardy sur place pendant l'Arab Security Conference au Caire (27-28 sept. en 2026 ; en 2023, 10 équipes qualifiées). Les quals et les conditions de participation ne sont pas publiées : vérifier sur le site. Visa pour l'Égypte à vérifier.",
+   "quals_start": null,
+   "quals_end": null,
    "origin": "liste"
   },
   {

@@ -515,3 +515,26 @@
   travel_covered: unknown
   visa: none
   notes: "Gratuit et fait pour débuter, pensé pour les étudiants d'Afrique. Dates estimées d'après 2026 (9-19 mars, online). Bon premier CTF en 1re année."
+
+- id: ascwg-2027
+  name: Arab Security Cyber Wargames (finale)
+  organizer: Arab Security Conference
+  url: https://www.ascyberwargames.com/
+  source: https://ctftime.org/event/2089
+  format: hybrid
+  city: Le Caire
+  country: Égypte
+  venue: Arab Security Conference
+  start: 2027-09-26
+  end: 2027-09-26
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "équipe"
+  fees: inconnu
+  travel_covered: unknown
+  visa: unknown
+  notes: "Finale Jeopardy sur place pendant l'Arab Security Conference au Caire (27-28 sept. en 2026 ; en 2023, 10 équipes qualifiées). Les quals et les conditions de participation ne sont pas publiées : vérifier sur le site. Visa pour l'Égypte à vérifier."
