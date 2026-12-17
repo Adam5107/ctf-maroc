@@ -8,6 +8,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
+from email.utils import format_datetime
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, SITE = ROOT / "data", ROOT / "site"
@@ -161,6 +163,7 @@ def main() -> None:
     place = [e for e in events if e["format"] != "online"]
     (SITE / "calendar-sur-place.ics").write_text(ics(place, "CTF Maroc — sur place"), encoding="utf-8")
     n = write_single_ics(events, date.today())
+    (SITE / "feed.xml").write_text(rss(events, date.today()), encoding="utf-8")
     print(f"{len(events)} events ({len(place)} sur place ou hybrides) -> site/events.json, site/calendar.ics, site/calendar-sur-place.ics, {n} fichiers site/ics/")
 
 
@@ -179,6 +182,50 @@ def write_single_ics(events: list[dict], today: date) -> int:
         (out / f"{e['id']}.ics").write_text(ics([e], None), encoding="utf-8")
         n += 1
     return n
+
+
+SITE_URL = "https://adam5107.github.io/ctf-maroc/"
+MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+
+
+def jour_fr(s: str) -> str:
+    x = date.fromisoformat(s)
+    return f"{x.day} {MOIS[x.month - 1]} {x.year}"
+
+
+FMT_FR = {"onsite": "sur place", "hybrid": "quals en ligne, finale sur place", "online": "en ligne"}
+
+
+def rss(events: list[dict], today: date) -> str:
+    """Flux RSS des CTF à venir : un lecteur RSS signale chaque nouveau CTF ajouté (sur place d'abord)."""
+    items = []
+    up = [e for e in events if e.get("start") and date.fromisoformat(e.get("end") or e["start"]) >= today]
+    up.sort(key=lambda e: (e["format"] == "online", e["start"]))
+    for e in up:
+        where = ", ".join(dict.fromkeys(x for x in (e.get("city"), e.get("country")) if x and x != "Online")) or "en ligne"
+        end = e.get("end") or e["start"]
+        bits = [f"{FMT_FR.get(e['format'], e['format'])} · {where}",
+                f"le {jour_fr(e['start'])}" if end == e["start"] else f"du {jour_fr(e['start'])} au {jour_fr(end)}"]
+        if e.get("quals_start"):
+            bits.append(f"quals le {jour_fr(e['quals_start'])}")
+        if e.get("reg_deadline"):
+            bits.append(f"inscription avant le {jour_fr(e['reg_deadline'])}")
+        if e.get("visa") == "required":
+            bits.append("visa à demander")
+        pub = datetime.combine(date.fromisoformat(str(e.get("checked") or today)[:10]), datetime.min.time(), timezone.utc)
+        items.append(
+            "<item>"
+            f"<title>{escape(e['name'])}</title>"
+            f"<link>{escape(SITE_URL + '#' + e['id'])}</link>"
+            f"<guid isPermaLink=\"false\">{escape(e['id'])}</guid>"
+            f"<pubDate>{format_datetime(pub)}</pubDate>"
+            f"<description>{escape(' · '.join(bits))}</description>"
+            "</item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            "<title>CTF Maroc — étudiants</title>"
+            f"<link>{SITE_URL}</link>"
+            "<description>CTF sur place et en ligne ouverts aux étudiants marocains</description>"
+            "<language>fr</language>" + "".join(items) + "</channel></rss>\n")
 
 
 if __name__ == "__main__":

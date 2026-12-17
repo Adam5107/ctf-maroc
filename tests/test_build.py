@@ -178,3 +178,18 @@ def test_digest_visa_and_place():
     assert "Visa à demander maintenant :\n- Lausanne CTF · Lausanne, Suisse · 5 févr. (date estimée)" in text
     assert "Tunis CTF ·" not in text.split("Visa à demander")[1].split("Sur place")[0]
     assert "À confirmer, À confirmer" not in text and "Quals online · À confirmer (date estimée)" in text
+
+
+def test_rss_feed():
+    import xml.dom.minidom
+    from datetime import date
+    evs = [
+        {"id": "a", "name": "A & B", "format": "online", "city": "Online", "country": "Online", "start": "2027-01-10", "end": "2027-01-11"},
+        {"id": "b", "name": "B", "format": "onsite", "city": "Rabat", "country": "Maroc", "start": "2027-02-01", "end": "2027-02-01", "visa": "none", "checked": "2026-12-17"},
+        {"id": "old", "name": "Old", "format": "onsite", "city": "Rabat", "country": "Maroc", "start": "2026-01-01", "end": "2026-01-02"},
+    ]
+    doc = xml.dom.minidom.parseString(build.rss(evs, date(2026, 12, 17)))
+    items = doc.getElementsByTagName("item")
+    assert [i.getElementsByTagName("guid")[0].firstChild.data for i in items] == ["b", "a"]
+    desc = items[0].getElementsByTagName("description")[0].firstChild.data
+    assert "sur place · Rabat, Maroc" in desc and "le 1 févr. 2027" in desc
