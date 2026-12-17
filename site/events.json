@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:32:24+00:00",
+ "built_at": "2026-12-17T23:33:57+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -314,6 +314,40 @@
    "visa": "none",
    "notes": "Jeopardy",
    "origin": "ctftime"
+  },
+  {
+   "id": "insomnihack-2027",
+   "name": "Insomni'hack CTF",
+   "organizer": "Insomni'hack",
+   "url": "https://insomnihack.ch/contests",
+   "source": "https://www.helpnetsecurity.com/event/insomnihack-2027/",
+   "format": "onsite",
+   "city": "Lausanne",
+   "country": "Suisse",
+   "venue": "SwissTech Convention Center",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "confirmed": false,
+   "checked": "2026-12-17",
+   "reg_deadline": null,
+   "reg_url": "https://insomnihack.ch/contests",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": "jusqu'à 8 (équipe d'école : 2 profs max)",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Un des plus grands CTF sur place au monde, gratuit mais sur inscription (environ 700 places), avec un classement séparé pour les équipes d'écoles et d'universités. Il se joue le vendredi soir, dernier jour de la conférence (1er au 5 février 2027), jusqu'à 5 h. Un teaser online a lieu environ 2 mois avant ; les meilleures équipes du teaser ont l'hôtel payé. Un article dit que le CTF 2027 ne serait plus compétitif : vérifie sur le site. Suisse : visa Schengen.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
   },
   {
    "id": "arab-uni-2027",
