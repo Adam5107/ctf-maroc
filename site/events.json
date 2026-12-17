@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:57:13+00:00",
+ "built_at": "2026-12-17T23:00:37+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -861,10 +861,10 @@
   },
   {
    "id": "kaspersky-sas-ctf-2027",
-   "name": "Kaspersky SAS CTF",
+   "name": "Kaspersky{CTF} (finale au SAS)",
    "organizer": "Kaspersky (Security Analyst Summit)",
    "url": "https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919",
-   "source": "https://securitymea.com/2026/06/19/kaspersky-unveils-sas-ctf-winners-opens-registration-for-2026/",
+   "source": "https://www.kaspersky.com/about/press-releases/kaspersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-2026",
    "format": "hybrid",
    "city": "À confirmer",
    "country": "À confirmer",
@@ -884,13 +884,13 @@
     4,
     5
    ],
-   "eligibility": "open",
+   "eligibility": "academic_email",
    "level": "advanced",
    "team": "équipe",
    "fees": "gratuit",
    "travel_covered": "unknown",
    "visa": "unknown",
-   "notes": "Quals online 24 h, division Moyen-Orient, Turquie et Afrique. En 2026, l'équipe marocaine VoidSec a gagné la division et est allée en finale à Bali (20-23 oct.). Inscription avec l'email universitaire pour la catégorie étudiants.",
+   "notes": "Quals online 24 h pour équipes universitaires ou d'entreprise (inscription avec l'email de l'université). 5 ligues régionales, dont Moyen-Orient, Turquie et Afrique : le gagnant de chaque ligue est invité en finale au Security Analyst Summit. 2026 : quals 29-30 août, finale à Bali 20-23 oct., gagnée côté MEA par l'équipe marocaine VoidSec. Dates 2027 estimées.",
    "origin": "liste"
   },
   {
