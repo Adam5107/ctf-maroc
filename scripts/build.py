@@ -29,7 +29,7 @@ def curated() -> list[dict]:
     out = []
     for e in yaml.safe_load((DATA / "events.yaml").read_text(encoding="utf-8")) or []:
         e = dict(e)
-        for k in ("start", "end", "reg_deadline"):
+        for k in ("start", "end", "reg_deadline", "quals_start", "quals_end"):
             e[k] = as_date(e.get(k))
         e["origin"] = "liste"
         out.append(e)
@@ -89,7 +89,10 @@ def ics(events: list[dict]) -> str:
     for e in events:
         where = "Online" if e["format"] == "online" else f"{e.get('city')}, {e.get('country')}"
         tag = "" if e.get("confirmed") else " (date estimée)"
-        add(e["id"], f"{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where)
+        label = "Finale" if e.get("quals_start") else ""
+        add(e["id"], f"{label + ' : ' if label else ''}{e['name']}{tag}", e["start"], e["end"] or e["start"], f"{e.get('notes') or ''}\n{e.get('url') or ''}", where)
+        if e.get("quals_start"):
+            add(e["id"] + "-quals", f"Quals online : {e['name']}{tag}", e["quals_start"], e.get("quals_end") or e["quals_start"], e.get("url") or "", "Online")
         if e.get("reg_deadline"):
             add(e["id"] + "-deadline", f"Date limite d'inscription : {e['name']}", e["reg_deadline"], e["reg_deadline"], e.get("reg_url") or "", where)
     lines.append("END:VCALENDAR")

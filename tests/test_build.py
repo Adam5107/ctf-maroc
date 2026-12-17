@@ -1,0 +1,57 @@
+import json
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import build  # noqa: E402
+import validate  # noqa: E402
+
+
+def test_events_yaml_is_valid():
+    events = yaml.safe_load((ROOT / "data" / "events.yaml").read_text(encoding="utf-8"))
+    assert validate.check(events) == []
+
+
+def test_validate_catches_errors():
+    bad = [{"id": "x", "name": "X", "url": "http://x", "format": "onsite", "city": "Rabat", "country": "Maroc",
+            "start": "2027-05-10", "end": "2027-05-09", "confirmed": True, "years": [6], "eligibility": "nope"}]
+    msgs = " ".join(validate.check(bad))
+    assert "fin est avant" in msgs and "years" in msgs and "eligibility" in msgs and "https" in msgs
+
+
+def test_fold_keeps_lines_short():
+    line = "DESCRIPTION:" + "é" * 120
+    folded = build.fold(line)
+    assert all(len(part.encode()) <= 75 for part in folded.split("\r\n"))
+    assert folded.replace("\r\n ", "") == line
+
+
+def test_ctftime_location_parsing(tmp_path, monkeypatch):
+    data = {"events": [
+        {"id": 1, "title": "A", "start": "2026-12-18T14:00:00+00:00", "finish": "2026-12-18T16:00:00+00:00",
+         "onsite": True, "location": "UAE, Dubai", "format": "Jeopardy", "ctftime_url": "https://ctftime.org/event/1/"},
+        {"id": 2, "title": "B", "start": "2026-12-19T08:00:00+00:00", "finish": "2026-12-20T19:00:00+00:00",
+         "onsite": True, "location": "INSAT University, Tunis, Tunisia", "format": "Jeopardy", "ctftime_url": "https://ctftime.org/event/2/"},
+        {"id": 3, "title": "C", "start": "2026-12-19T08:00:00+00:00", "finish": "2026-12-20T08:00:00+00:00",
+         "onsite": False, "location": "", "format": "Jeopardy", "ctftime_url": "https://ctftime.org/event/3/"},
+    ]}
+    (tmp_path / "ctftime.json").write_text(json.dumps(data))
+    monkeypatch.setattr(build, "DATA", tmp_path)
+    out = {e["name"]: e for e in build.from_ctftime(skip_ids={3})}
+    assert out["A"]["city"] == "Dubai" and out["A"]["country"] == "Émirats arabes unis"
+    assert out["B"]["city"] == "Tunis" and out["B"]["visa"] == "none"
+    assert "C" not in out
+
+
+def test_ics_has_quals_and_final():
+    ev = [{"id": "x", "name": "X", "format": "hybrid", "city": "Rabat", "country": "Maroc", "confirmed": True,
+           "start": "2027-05-10", "end": "2027-05-11", "quals_start": "2027-04-01", "quals_end": "2027-04-02",
+           "reg_deadline": "2027-03-20", "url": "https://x.ma"}]
+    text = build.ics(ev)
+    assert text.count("BEGIN:VEVENT") == 3
+    assert "SUMMARY:Finale : X" in text and "Quals online : X" in text
+    assert "DTEND;VALUE=DATE:20270512" in text

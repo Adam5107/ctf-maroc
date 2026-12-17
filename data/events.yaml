@@ -12,6 +12,7 @@
 #   eligibility   open | students_morocco | academic_email | uni_registered | qualified
 #   level         beginner | intermediate | advanced
 #   team          ex. "1-4" ; fees ; travel_covered (yes|no|unknown) ; visa (none|required|unknown) pour un Marocain
+#   quals_start, quals_end   dates des qualifications online, si la finale est sur place
 #   notes
 
 # ---------- Sur place au Maroc ----------
@@ -139,6 +140,8 @@
   city: Benguerir
   country: Maroc
   venue: Campus UM6P / 1337
+  quals_start: 2027-10-25
+  quals_end: 2027-10-29
   start: 2027-10-30
   end: 2027-10-31
   confirmed: false
@@ -317,25 +320,75 @@
   visa: none
   notes: "Gratuit, possible en solo. Juillet d'après les éditions passées."
 
-- id: kaspersky-ctf-2027
-  name: Kaspersky{CTF}
-  organizer: Kaspersky
-  url: https://securitymea.com/2026/06/19/kaspersky-unveils-sas-ctf-winners-opens-registration-for-2026/
+- id: kaspersky-sas-ctf-2027
+  name: Kaspersky SAS CTF
+  organizer: Kaspersky (Security Analyst Summit)
+  url: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
   source: https://securitymea.com/2026/06/19/kaspersky-unveils-sas-ctf-winners-opens-registration-for-2026/
-  format: online
-  city: Online
-  country: Online
-  venue: ""
-  start: 2027-08-28
-  end: 2027-08-29
+  format: hybrid
+  city: À confirmer
+  country: À confirmer
+  venue: Finale au Security Analyst Summit
+  quals_start: 2027-08-28
+  quals_end: 2027-08-29
+  start: 2027-10-20
+  end: 2027-10-23
   confirmed: false
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
-  eligibility: academic_email
-  level: intermediate
+  eligibility: open
+  level: advanced
   team: "équipe"
   fees: gratuit
   travel_covered: unknown
-  visa: none
-  notes: "Inscription avec l'email universitaire. Fin août d'après 2026."
+  visa: unknown
+  notes: "Quals online 24 h, division Moyen-Orient, Turquie et Afrique. En 2026, l'équipe marocaine VoidSec a gagné la division et est allée en finale à Bali (20-23 oct.). Inscription avec l'email universitaire pour la catégorie étudiants."
+
+- id: hacktheon-sejong-2027
+  name: HackTheon Sejong (universitaires)
+  organizer: Ville de Sejong
+  url: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
+  source: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
+  format: hybrid
+  city: Sejong
+  country: Corée du Sud
+  venue: Finale à Sejong
+  quals_start: 2027-04-24
+  quals_end: 2027-04-24
+  start: 2027-07-08
+  end: 2027-07-09
+  confirmed: false
+  reg_deadline: 2027-04-21
+  reg_url: https://hacktheon.org/
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: beginner
+  team: "1-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: unknown
+  notes: "Étudiants de licence ou cycle ingénieur, pas de master. Division Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avril, finale le 9 juillet, inscriptions jusqu'au 22 avril."
+
+- id: cybertalents-arab-africa-2027
+  name: CyberTalents Arab & Africa Regional CTF
+  organizer: CyberTalents
+  url: https://cybertalents.com/competitions/arab-and-africa-regional-cybersecurity-ctf-2025
+  source: https://cybertalents.com/competitions/arab-and-africa-regional-cybersecurity-ctf-2025
+  format: onsite
+  city: Le Caire
+  country: Égypte
+  venue: InterContinental Citystars
+  start: 2027-02-06
+  end: 2027-02-06
+  confirmed: false
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: qualified
+  level: advanced
+  team: "2-4"
+  fees: inconnu
+  travel_covered: unknown
+  visa: unknown
+  notes: "Réservé à l'équipe gagnante de chaque CTF national CyberTalents. Édition 2026 le 7 février au Caire."

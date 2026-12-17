@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const LEVEL = {beginner:'Débutant', intermediate:'Intermédiaire', advanced:'Avancé'};
-const ELIG = {open:'Ouvert à tous', students_morocco:'Étudiants au Maroc', academic_email:'Email universitaire', uni_registered:'Université inscrite', qualified:'Sur qualification'};
+const ELIG = {open:'Ouvert à tous', students_morocco:'Étudiants au Maroc', academic_email:'Email universitaire', students_any:'Étudiants (toutes nationalités)', uni_registered:'Université inscrite', qualified:'Sur qualification'};
 const FORMAT = {onsite:'Sur place', hybrid:'Quals online + finale sur place', online:'Online'};
 const DAY = 86400000;
 
@@ -12,24 +12,29 @@ const now = new Date();
 const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const parse = s => { if (!s) return null; const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const days = (a, b) => Math.round((b - a) / DAY);
+const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`; };
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';
 
 // Statut d'un CTF, calculé à l'ouverture de la page :
-//  terminé            fin passée
-//  en cours           aujourd'hui entre début et fin
+//  terminé            fin de la finale passée
+//  en cours           aujourd'hui pendant la finale (ou pendant les quals online)
 //  inscriptions       date limite connue et pas encore passée (urgent si 14 jours ou moins)
-//  bientôt            début dans 30 jours ou moins
+//  bientôt            prochaine étape (quals ou finale) dans 30 jours ou moins
 //  à venir            le reste
 function status(e) {
   const s = parse(e.start), f = parse(e.end) || s, dl = parse(e.reg_deadline);
+  const qs = parse(e.quals_start), qe = parse(e.quals_end) || qs;
   if (f < today) return {key:'done', label:'Terminé'};
-  if (s <= today) return {key:'live', label:'En cours'};
+  if (s <= today) return {key:'live', label: qs ? 'Finale en cours' : 'En cours'};
+  if (qs && qs <= today && qe >= today) return {key:'live', label:'Quals en cours'};
   if (dl && dl >= today) {
     const n = days(today, dl);
     return {key: n <= 14 ? 'deadline' : 'reg', label: n === 0 ? "Inscription : dernier jour" : `Inscription : encore ${n} j`};
   }
-  const n = days(today, s);
-  if (n <= 30) return {key:'soon', label: n === 1 ? 'Demain' : `Dans ${n} j`};
+  const next = qs && qe >= today ? qs : s, what = qs && qe >= today ? 'Quals' : (qs ? 'Finale' : '');
+  const n = days(today, next);
+  const when = n === 1 ? 'demain' : `dans ${n} j`;
+  if (n <= 30) return {key:'soon', label: what ? `${what} ${when}` : when[0].toUpperCase() + when.slice(1)};
   return {key:'later', label:'À venir'};
 }
 
@@ -81,6 +86,7 @@ function render() {
     html += `<article class="ev"><div class="day">${s.getDate()}<small>${esc(span)}</small></div><div>
       <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
+      ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
       <div class="tags">${tags(e)}</div>
       ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}</div></article>`;
   }
@@ -101,6 +107,7 @@ function renderNext() {
     <div class="count-big"><div><b>${n}</b><span>jours</span></div><div><b>${parse(e.start).getDate()}</b><span>${esc(MONTHS[parse(e.start).getMonth()])}</span></div></div>
     <dl class="facts">
       <div><dt>Format</dt><dd>${esc(FORMAT[e.format])}</dd></div>
+      ${e.quals_start ? `<div><dt>Quals online</dt><dd>${esc(fmt(e.quals_start))}</dd></div>` : ''}
       <div><dt>Qui</dt><dd>${esc(ELIG[e.eligibility] || 'À vérifier')}</dd></div>
       <div><dt>Visa</dt><dd>${isMa(e) || e.visa === 'none' ? 'Pas besoin' : e.visa === 'required' ? 'Requis' : 'À vérifier'}</dd></div>
     </dl>
@@ -127,7 +134,7 @@ function renderCities() {
 function renderAlerts() {
   const soon = all.filter(e => e._st.key === 'deadline');
   if (!soon.length) return;
-  $('alerts-in').innerHTML = soon.map(e => `<p><b>${esc(e.name)}</b> : ${esc(e._st.label)}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</p>`).join('');
+  $('alerts-in').innerHTML = soon.map(e => `<p><b>${esc(e.name)}</b> : ${esc(e._st.label)}${e.confirmed ? '' : ' (date estimée)'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</p>`).join('');
   $('alerts').hidden = false;
 }
 

@@ -7,8 +7,9 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 
 - Le prochain CTF sur place, avec le compte à rebours.
 - Une liste par mois, avec filtres : sur place ou online, Maroc ou étranger, ville, année d'études, niveau, sans visa.
-- Un statut calculé chaque jour : en cours, inscription (et alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
-- Un flux `calendar.ics` à ajouter dans Google Calendar, avec les dates limites d'inscription.
+- Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
+- Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
+- Un flux `calendar.ics` à ajouter dans Google Calendar, avec les quals, les finales et les dates limites d'inscription.
 
 ## D'où viennent les données
 
@@ -29,9 +30,18 @@ python scripts/build.py
 python -m http.server -d site 8000
 ```
 
+## Tests
+
+```bash
+pip install -r requirements.txt -r requirements-dev.txt
+python scripts/validate.py          # vérifie data/events.yaml
+python -m pytest -q tests           # build, .ics, CTFtime
+node --test tests/status.test.js    # calcul des statuts du site
+```
+
 ## Déploiement
 
-La GitHub Action `.github/workflows/update.yml` tourne chaque jour, refait les données et publie `site/` sur GitHub Pages.
+La GitHub Action `.github/workflows/update.yml` lance les tests, puis chaque jour refait les données et publie `site/` sur GitHub Pages (seulement quand le repo est public).
 
 ## Contribuer
 

@@ -1,0 +1,31 @@
+// Tests du calcul des statuts dans site/app.js (node --test tests/status.test.js)
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const src = fs.readFileSync(path.join(__dirname, '..', 'site', 'app.js'), 'utf8');
+const status = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return status;')();
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const t = new Date();
+const day = n => iso(new Date(t.getFullYear(), t.getMonth(), t.getDate() + n));
+
+test('terminé, en cours, bientôt, à venir', () => {
+  assert.equal(status({start: day(-5), end: day(-1)}).key, 'done');
+  assert.equal(status({start: day(0), end: day(1)}).label, 'En cours');
+  assert.equal(status({start: day(1), end: day(2)}).label, 'Demain');
+  assert.equal(status({start: day(200), end: day(201)}).key, 'later');
+});
+
+test('date limite proche ou lointaine', () => {
+  assert.equal(status({start: day(60), end: day(61), reg_deadline: day(10)}).key, 'deadline');
+  assert.equal(status({start: day(60), end: day(61), reg_deadline: day(40)}).key, 'reg');
+  assert.equal(status({start: day(60), end: day(61), reg_deadline: day(0)}).label, 'Inscription : dernier jour');
+});
+
+test('quals online puis finale sur place', () => {
+  assert.equal(status({start: day(90), end: day(91), quals_start: day(5), quals_end: day(6)}).label, 'Quals dans 5 j');
+  assert.equal(status({start: day(90), end: day(91), quals_start: day(-1), quals_end: day(0)}).label, 'Quals en cours');
+  assert.equal(status({start: day(20), end: day(21), quals_start: day(-10), quals_end: day(-9)}).label, 'Finale dans 20 j');
+  assert.equal(status({start: day(0), end: day(1), quals_start: day(-10), quals_end: day(-9)}).label, 'Finale en cours');
+});
