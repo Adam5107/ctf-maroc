@@ -8,6 +8,8 @@ Ouvre une issue « Ajouter un CTF » sur GitHub et remplis le formulaire. Quelqu
 
 ## Par pull request
 
+Avant tout, regarde `data/exclus.md` : les CTF déjà vérifiés et laissés de côté y sont, avec la raison.
+
 1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier.
 2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».

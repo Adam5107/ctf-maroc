@@ -392,30 +392,6 @@
   visa: unknown
   notes: "Étudiants de licence ou cycle ingénieur, pas de master. Division Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avril, finale le 9 juillet, inscriptions jusqu'au 22 avril."
 
-- id: cybertalents-arab-africa-2027
-  name: CyberTalents Arab & Africa Regional CTF
-  organizer: CyberTalents
-  url: https://cybertalents.com/competitions/arab-and-africa-regional-cybersecurity-ctf-2025
-  source: https://cybertalents.com/competitions/arab-and-africa-regional-cybersecurity-ctf-2025
-  format: onsite
-  city: Le Caire
-  country: Égypte
-  venue: InterContinental Citystars
-  start: 2027-02-06
-  end: 2027-02-06
-  confirmed: false
-  checked: 2026-12-17
-  reg_deadline: null
-  reg_url: null
-  years: [1, 2, 3, 4, 5]
-  eligibility: qualified
-  level: advanced
-  team: "2-4"
-  fees: inconnu
-  travel_covered: unknown
-  visa: unknown
-  notes: "Réservé à l'équipe gagnante de chaque CTF national CyberTalents. Édition 2026 le 7 février au Caire."
-
 - id: defcamp-dctf-2027
   name: DefCamp CTF (D-CTF)
   organizer: DefCamp
