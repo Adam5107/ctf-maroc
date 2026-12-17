@@ -16,6 +16,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | Journée régionale de la cybersécurité (Tours) | Réservé à la région Centre-Val de Loire. | 2026-12-17 |
 | Hackathon cybersécurité de la CEDEAO (Accra) | Équipes nationales des 12 pays d'Afrique de l'Ouest, choisies par présélection. | 2026-12-17 |
 | Hacklantique (IMT Atlantique, Rennes) | Réservé aux écoles de Bretagne et des régions voisines (règlement 2026). | 2026-12-17 |
+| CySec Qatar CTF (Doha) | Ouvert aux talents « de tout le Qatar » : quals online fin août, finale sur place en septembre. | 2026-12-17 |
 
 ## À surveiller
 
