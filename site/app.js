@@ -49,8 +49,11 @@ function status(e) {
 }
 
 // CTF sur place dans un pays qui demande un visa, dans 15 à 75 jours : le visa prend du temps (Schengen : au plus tard 15 jours avant).
+// Les CTF sur place venus seulement de CTFtime (souvent des rencontres locales) restent dans la liste, mais pas dans les rappels.
+const vetted = e => e.origin !== 'ctftime' || isMa(e);
+
 function visaSoon(list) {
-  return list.filter(e => e.visa === 'required' && e.format !== 'online' && !e.final_tbd && e.start)
+  return list.filter(e => e.visa === 'required' && e.format !== 'online' && !e.final_tbd && e.start && vetted(e))
     .filter(e => { const n = days(today, parse(e.start)); return n >= 15 && n <= 75; })
     .sort((a, b) => a.start.localeCompare(b.start));
 }
@@ -164,7 +167,7 @@ function render() {
 }
 
 function renderNext() {
-  const up = all.filter(e => e.format !== 'online' && !e.final_tbd && e._st.key !== 'done');
+  const up = all.filter(e => e.format !== 'online' && !e.final_tbd && e._st.key !== 'done' && vetted(e));
   const e = up[0];
   if (!e) { $('next').innerHTML = '<p>Aucun CTF sur place annoncé.</p>'; return; }
   const n = Math.max(0, days(today, parse(e.start)));

@@ -145,6 +145,7 @@ test('rappel visa : sur place, visa requis, dans 75 jours au plus', () => {
     {id: 'h', visa: 'required', format: 'onsite', start: day(3)},
     {id: 'f', visa: 'required', format: 'onsite', start: day(-3)},
     {id: 'g', visa: 'required', format: 'hybrid', start: day(5), final_tbd: true},
+    {id: 'i', visa: 'required', format: 'onsite', start: day(30), origin: 'ctftime', country: 'France'},
   ]).map(e => e.id);
   assert.deepEqual(got, ['e', 'a']);
 });
