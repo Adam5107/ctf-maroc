@@ -324,6 +324,31 @@
   checked: 2026-12-17
   notes: "Chaque année en décembre (2024 : 13-15 déc.). Inscription avec l'email universitaire ; si l'université n'est pas listée, un prof signe le formulaire gratuit de HTB, quelques semaines avant."
 
+- id: mitre-ectf-2027
+  name: MITRE eCTF (CTF embarqué)
+  organizer: MITRE (États-Unis)
+  url: https://ectf.mitre.org/
+  source: https://ectf.mitre.org/
+  ctftime_keyword: ectf
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-01-20
+  end: 2027-04-23
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: 2027-01-13
+  reg_url: https://ectf.mitre.org/
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: advanced
+  team: "taille libre (3 à 10 conseillé), avec un prof encadrant"
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "CTF sur tout un semestre : l'équipe conçoit un système embarqué sécurisé, puis attaque ceux des autres équipes. MITRE envoie les cartes de développement. Le site donne : lancement le 20 janvier, fin des attaques le 14 avril, remise des prix le 23 avril (en ligne ces deux dernières années). Inscris-toi avant le 13 janvier pour être prêt au lancement ; dernière limite le 31 janvier. Ouvert aux étudiants étrangers de 18 ans et plus, avec quelques exceptions : lire l'accord de participation. Pas de prix en argent pour les équipes hors des États-Unis. Très bon projet de club."
+
 - id: arab-uni-2027
   name: Arab Universities Cybersecurity CTF
   organizer: CyberTalents

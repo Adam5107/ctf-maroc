@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mitre-ectf-2027@ctf-calendar-maroc
+DTSTAMP:20261218T161702Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270424
+SUMMARY:MITRE eCTF (CTF embarqué) (date estimée)
+LOCATION:Online
+DESCRIPTION:CTF sur tout un semestre : l'équipe conçoit un système embar
+ qué sécurisé\, puis attaque ceux des autres équipes. MITRE envoie les 
+ cartes de développement. Le site donne : lancement le 20 janvier\, fin de
+ s attaques le 14 avril\, remise des prix le 23 avril (en ligne ces deux de
+ rnières années). Inscris-toi avant le 13 janvier pour être prêt au lan
+ cement \; dernière limite le 31 janvier. Ouvert aux étudiants étrangers
+  de 18 ans et plus\, avec quelques exceptions : lire l'accord de participa
+ tion. Pas de prix en argent pour les équipes hors des États-Unis. Très 
+ bon projet de club.\nhttps://ectf.mitre.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:MITRE eCTF (CTF embarqué) (date estimée) dans 7 jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mitre-ectf-2027-deadline@ctf-calendar-maroc
+DTSTAMP:20261218T161702Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Date limite d'inscription : MITRE eCTF (CTF embarqué)
+LOCATION:Online
+DESCRIPTION:https://ectf.mitre.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Date limite d'inscription : MITRE eCTF (CTF embarqué) dans 7 j
+ ours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Date limite d'inscription : MITRE eCTF (CTF embarqué) dans 1 j
+ our
+END:VALARM
+END:VEVENT
+END:VCALENDAR
