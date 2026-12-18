@@ -156,7 +156,7 @@
   start: 2027-10-30
   end: 2027-10-31
   confirmed: false
-  checked: 2026-12-17
+  checked: 2026-12-18
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -180,7 +180,7 @@
   start: 2027-12-03
   end: 2027-12-07
   confirmed: false
-  checked: 2026-12-17
+  checked: 2026-12-18
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -190,7 +190,7 @@
   fees: inconnu
   travel_covered: unknown
   visa: none
-  notes: "2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant de 8 h pour clubs et écoles (25 équipes de 18 établissements), CTF principal de 24 h avec une division étudiants (10 équipes présélectionnées en octobre) et une division open."
+  notes: "2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant de 8 h pour clubs et écoles (25 équipes de 18 établissements), CTF principal de 24 h avec une division étudiants (10 équipes présélectionnées en octobre) et une division open. Aucune annonce d'une édition 2026 trouvée (recherche du 18 déc. 2026) : dates 2027 très incertaines."
 
 # ---------- Sur place à l'étranger ----------
 - id: securinets-finals-2026
@@ -1186,7 +1186,7 @@
   start: 2027-12-03
   end: 2027-12-04
   confirmed: false
-  checked: 2026-12-17
+  checked: 2026-12-18
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
