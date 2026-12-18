@@ -47,7 +47,7 @@ flowchart LR
   D --> H[scripts/digest.py] --> I[Telegram]
 ```
 
-Pour garder la liste à jour : `scripts/stale.py` liste chaque jour les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent et les fiches anciennes, et `scripts/check_links.py` liste chaque lundi les liens morts. Les deux écrivent dans le résumé de l'Action.
+Pour garder la liste à jour : `scripts/stale.py` liste chaque jour les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent et les fiches anciennes, et `scripts/check_links.py` liste chaque lundi les liens morts (404 d'abord, puis les sites qui ne répondent pas aux serveurs de GitHub : à ouvrir à la main avant de changer le lien). Les deux écrivent dans le résumé de l'Action.
 
 ## Résumé de la semaine (Telegram)
 

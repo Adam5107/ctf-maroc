@@ -26,8 +26,9 @@ def links(events):
 
 
 def classify(code):
+    # Pas de réponse : site en panne, ou qui refuse les serveurs de GitHub. À ouvrir à la main avant de changer le lien.
     if code is None:
-        return "mort"
+        return "injoignable"
     if code < 400:
         return "ok"
     return "bloqué" if code in BLOCKED else "mort"
@@ -48,9 +49,13 @@ def main():
     rows = []
     for url, ids in sorted(links(events).items()):
         code = check(url)
+        if code is None:  # une deuxième chance : beaucoup de sites lents répondent au second essai
+            code = check(url)
         state = classify(code)
         if state != "ok":
             rows.append(f"| {state} | {code or 'pas de réponse'} | {', '.join(ids)} | {url} |")
+    order = {"mort": 0, "injoignable": 1, "bloqué": 2}
+    rows.sort(key=lambda r: order.get(r.split(" | ")[0].strip("| "), 3))
     report = ["## Liens à revoir", "", "| État | Code | CTF | Lien |", "|---|---|---|---|", *rows] if rows else ["Tous les liens répondent."]
     text = "\n".join(report)
     print(text)

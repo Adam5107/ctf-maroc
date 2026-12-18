@@ -116,7 +116,7 @@ def test_check_links_helpers():
     ev = [{"id": "a", "url": "https://x.ma", "source": "https://x.ma"}, {"id": "b", "url": "https://y.ma", "reg_url": None}]
     assert check_links.links(ev) == {"https://x.ma": ["a"], "https://y.ma": ["b"]}
     assert check_links.classify(200) == "ok" and check_links.classify(403) == "bloqué"
-    assert check_links.classify(404) == "mort" and check_links.classify(None) == "mort"
+    assert check_links.classify(404) == "mort" and check_links.classify(None) == "injoignable"
 
 
 def test_ics_reminders():
