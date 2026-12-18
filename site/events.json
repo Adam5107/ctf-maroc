@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T15:46:36+00:00",
+ "built_at": "2026-12-18T16:10:20+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -521,6 +521,41 @@
    "travel_covered": "unknown",
    "visa": "required",
    "notes": "Dates 2027 annoncées sur le site : quals online du 29 au 31 janvier (48 h, départ 20 h), puis les 25 meilleures équipes en finale de 24 h sur place à ESIEE Paris les 12 et 13 mars, avec conférences et stands le 12. Ouvert aux étudiants du supérieur (et aux lycéens), avec un justificatif de scolarité à envoyer avant le dimanche 24 janvier, 23 h 59. Le site ne dit pas si les équipes étrangères peuvent aller en finale : demande aux organisateurs avant de t'inscrire. France : visa Schengen pour un Marocain.",
+   "origin": "liste"
+  },
+  {
+   "id": "ph0wn-2027",
+   "name": "Ph0wn CTF (objets connectés)",
+   "organizer": "Ph0wn (Sophia Antipolis)",
+   "url": "https://ph0wn.org/",
+   "source": "https://ph0wn.org/",
+   "ctftime_keyword": "ph0wn",
+   "format": "onsite",
+   "city": "Sophia Antipolis",
+   "country": "France",
+   "venue": "Campus SophiaTech",
+   "start": "2027-03-12",
+   "end": "2027-03-13",
+   "confirmed": true,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": null,
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "CTF sur place sur de vrais objets connectés (IoT, matériel), avec des ateliers. Gratuit. Le site annonce les 12-13 mars 2027 et l'ouverture des inscriptions en février 2027. Taille des équipes et nombre de places : voir le site à l'ouverture. France : visa Schengen.",
+   "quals_start": null,
+   "quals_end": null,
    "origin": "liste"
   },
   {

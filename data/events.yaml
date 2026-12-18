@@ -896,6 +896,31 @@
   visa: required
   notes: "Dates estimées d'après 2026 : quals online de 24 h les 11-12 avril, finale sur place à Stockholm pendant la conférence Midnight Sun (4-5 juin 2026, Posthuset). Le site confirme l'édition 2027 mais pas encore ses dates. Les meilleures équipes des quals vont en finale. Ouvert à tous, pas réservé aux étudiants : niveau très élevé. Visa Schengen nécessaire."
 
+- id: ph0wn-2027
+  name: Ph0wn CTF (objets connectés)
+  organizer: Ph0wn (Sophia Antipolis)
+  url: https://ph0wn.org/
+  source: https://ph0wn.org/
+  ctftime_keyword: ph0wn
+  format: onsite
+  city: Sophia Antipolis
+  country: France
+  venue: Campus SophiaTech
+  start: 2027-03-12
+  end: 2027-03-13
+  confirmed: true
+  checked: 2026-12-18
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: null
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "CTF sur place sur de vrais objets connectés (IoT, matériel), avec des ateliers. Gratuit. Le site annonce les 12-13 mars 2027 et l'ouverture des inscriptions en février 2027. Taille des équipes et nombre de places : voir le site à l'ouverture. France : visa Schengen."
+
 - id: breizhctf-2027
   name: BreizhCTF
   organizer: BreizhCTF (Rennes)

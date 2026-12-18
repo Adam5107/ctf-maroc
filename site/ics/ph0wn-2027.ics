@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ph0wn-2027@ctf-calendar-maroc
+DTSTAMP:20261218T161020Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ph0wn CTF (objets connectés)
+LOCATION:Sophia Antipolis\, France
+DESCRIPTION:CTF sur place sur de vrais objets connectés (IoT\, matériel)\
+ , avec des ateliers. Gratuit. Le site annonce les 12-13 mars 2027 et l'ouv
+ erture des inscriptions en février 2027. Taille des équipes et nombre de
+  places : voir le site à l'ouverture. France : visa Schengen.\nhttps://ph
+ 0wn.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Ph0wn CTF (objets connectés) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Ph0wn CTF (objets connectés) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR
