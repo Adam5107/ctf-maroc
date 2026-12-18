@@ -22,6 +22,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | Nullcon HackIM (Goa, Inde) | Le CTF est online (il apparaît via CTFtime) ; le prix est un billet pour la conférence à Goa, sans voyage payé, et l'Inde demande un visa. | 2026-12-18 |
 | PolyPwnCTF (Polytechnique Montréal) | CTF débutant d'une journée, loin et visa pour le Canada : le voyage ne vaut pas le coup. | 2026-12-18 |
 | CISPA Hackathon Championship (Europe, finale à Sarrebruck) | Hackathon IA et sécurité, pas un CTF, et réservé aux étudiants inscrits dans une université de l'UE. | 2026-12-18 |
+| Ctrl+Space CTF (ESA, ESTEC, Pays-Bas) | Finale réservée aux étudiants des pays membres de l'ESA ou associés ; le Maroc n'en fait pas partie. | 2026-12-18 |
 | Cyber Security Challenge Belgium (Bruxelles) | Pour les étudiants et jeunes de Belgique ; le règlement ne parle pas d'équipes étrangères. | 2026-12-18 |
 | CTF UPC (Barcelone) | Événement de campus de deux jours : le visa et le voyage ne valent pas le coup. | 2026-12-18 |
 | CyberChallenge.IT (Italie) | Programme de 4 mois en présentiel dans une ville italienne (tests en janvier, cours de février à mai) : impossible depuis le Maroc. | 2026-12-18 |
@@ -48,3 +49,4 @@ Pas dans le calendrier pour l'instant, mais ça peut changer. Regarde de nouveau
 | HackerLab (ASIN et Cyber Africa Forum, Cotonou) | CTF par équipes : quals online (17 août-15 sept. 2026), puis 20 équipes en finale de 48 h sur place à Cotonou (15-17 nov. 2026), prix en argent. Présenté comme un vivier béninois : les articles ne disent pas si une équipe étrangère peut jouer. À demander à l'ASIN avant l'été 2027. | 2026-12-18 |
 | PwnMe CTF (École 2600, Montigny-le-Bretonneux) | Quals online puis finale sur place à l'École 2600 en 2025 (d'après CTFtime). Pas de date 2026 ou 2027 trouvée, ni les conditions pour aller en finale : les quals apparaîtront via CTFtime. | 2026-12-18 |
 | IEEE Victoris CTF (IEEE Mansoura, Égypte) | Quals online ouvertes au monde entier, puis finale sur place à Mansoura pour le top 20 (équipes de 3), d'après CTFtime. Dates de la prochaine édition (Victoris 5.0) pas trouvées. Égypte : visa requis. | 2026-12-18 |
+| snakeCTF (MadrHacks, Université d'Udine, Lignano Sabbiadoro) | Quals online ouvertes à tous (fin août 2025), puis les 15 meilleures équipes en finale sur place en Italie (20-23 nov. 2025), d'après CTFtime. Pas d'édition 2026 trouvée ; on ne sait pas si le voyage est payé. Italie : visa Schengen requis. | 2026-12-18 |
