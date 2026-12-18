@@ -220,13 +220,13 @@ test('active filter count ignores defaults', () => {
   assert.equal(activeFilters({where: 'ma', city: 'Rabat', year: '2', level: '', novisa: true, past: true}), 5);
 });
 
-test('old French filter links still work', () => {
+test('filter links fill the filters', () => {
   const s = src.slice(src.indexOf('const URL_FILTERS'), src.indexOf('function resetFilters'));
   const els = {'f-q': {tagName: 'INPUT', type: 'search', value: ''}, 'f-type': {tagName: 'INPUT', type: 'text', value: 'place'},
     'f-where': {tagName: 'INPUT', type: 'text', value: 'all'}, 'f-city': {tagName: 'INPUT', type: 'text', value: ''},
     'f-year': {tagName: 'INPUT', type: 'text', value: ''}, 'f-level': {tagName: 'INPUT', type: 'text', value: ''},
     'f-novisa': {type: 'checkbox', checked: false}, 'f-travel': {type: 'checkbox', checked: false}, 'f-free': {type: 'checkbox', checked: false}, 'f-top': {type: 'checkbox', checked: false}, 'f-past': {type: 'checkbox', checked: false}};
-  const fns = new Function('$', 'location', 'history', s + ';return {readUrlFilters};')(id => els[id], {search: '?ou=ma&sansvisa=1', pathname: '/', hash: ''}, {});
+  const fns = new Function('$', 'location', 'history', s + ';return {readUrlFilters};')(id => els[id], {search: '?where=ma&novisa=1', pathname: '/', hash: ''}, {});
   fns.readUrlFilters();
   assert.equal(els['f-where'].value, 'ma');
   assert.equal(els['f-novisa'].checked, true);

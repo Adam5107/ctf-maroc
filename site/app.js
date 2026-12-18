@@ -319,12 +319,9 @@ function fillCities() {
 
 // Filters live in the address (?type=online&where=ma...), to share a search with your club.
 const URL_FILTERS = {q: 'f-q', type: 'f-type', where: 'f-where', city: 'f-city', year: 'f-year', level: 'f-level', novisa: 'f-novisa', travel: 'f-travel', free: 'f-free', top: 'f-top', past: 'f-past'};
-// Older French links keep working.
-const URL_OLD = {ou: 'where', ville: 'city', annee: 'year', niveau: 'level', sansvisa: 'novisa', voyage: 'travel', gratuit: 'free', passes: 'past'};
 const FILTER_DEFAULTS = {};
 function readUrlFilters() {
   const p = new URLSearchParams(location.search);
-  for (const [old, k] of Object.entries(URL_OLD)) if (p.has(old) && !p.has(k)) p.set(k, p.get(old));
   for (const [k, id] of Object.entries(URL_FILTERS)) {
     const el = $(id);
     FILTER_DEFAULTS[id] = el.type === 'checkbox' ? el.checked : el.value;
@@ -393,7 +390,6 @@ fetch('events.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
   });
   // Close an open "Add to calendar" menu when clicking elsewhere.
   document.addEventListener('click', ev => { for (const m of document.querySelectorAll('details.cal[open]')) if (!m.contains(ev.target)) m.open = false; });
-  addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Start: e.start, End: e.end, Place: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Status: e._st.label, Link: e.url || ''}))));
 }).catch(() => { $('next').innerHTML = '<p class="muted">Couldn\'t load the CTFs. Try reloading the page.</p>'; });
 
 // Offline: keep the last version seen (not inside a preview embedded in another page).

@@ -1,5 +1,5 @@
 // Keeps the calendar readable offline (the last version seen) and updates it as soon as there's a network.
-const CACHE = 'ctf-maroc-v4';
+const CACHE = 'ctf-maroc-v5';
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'events.json', 'favicon.svg', 'icon-192.png'];
 
 self.addEventListener('install', ev => {

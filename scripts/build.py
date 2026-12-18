@@ -5,7 +5,6 @@ Usage: python scripts/build.py
 import hashlib
 import json
 import re
-import shutil
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -261,7 +260,6 @@ def main() -> None:
     place = [e for e in events if e["format"] != "online"]
     (SITE / "calendar-onsite.ics").write_text(ics(place, f"{NAME}: on-site CTFs"), encoding="utf-8")
     # Old name of the same feed, kept so calendars already subscribed keep updating.
-    shutil.copyfile(SITE / "calendar-onsite.ics", SITE / "calendar-sur-place.ics")
     n = write_single_ics(events, date.today())
     (SITE / "feed.xml").write_text(rss(events, date.today()), encoding="utf-8")
     (SITE / "sitemap.xml").write_text(
