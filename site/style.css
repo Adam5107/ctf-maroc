@@ -113,11 +113,12 @@ code{font:500 .9em var(--mono);background:var(--surface-2);border:1px solid var(
 .section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 16px}
 .section-head h2{font-size:24px;font-weight:800}
 .section-head p{margin:0}
+@media (max-width:560px){.section-head{flex-direction:column;align-items:flex-start;gap:2px}}
 
 /* Alerts */
 .alerts{padding:20px 0 8px}
 .alert-grid{display:grid;gap:12px}
-@media (min-width:720px){.alert-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}}
+@media (min-width:720px){.alert-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}}
 .alert{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px 14px;box-shadow:var(--shadow);overflow:hidden}
 .alert::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--c)}
 .alert .kind{display:inline-block;margin-bottom:6px;color:var(--c);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
@@ -125,10 +126,16 @@ code{font:500 .9em var(--mono);background:var(--surface-2);border:1px solid var(
 .alert p{color:var(--muted);font-size:14px;margin:0 0 8px}
 .alert a{font-weight:600;font-size:14px}
 .k-deadline{--c:var(--amber)}.k-quals{--c:var(--accent)}.k-visa{--c:var(--sky)}
-.regs{grid-column:1/-1;padding:12px 18px}
-.regs summary{cursor:pointer;font-weight:600}
-.regs ul{margin:10px 0 4px;padding-left:18px;color:var(--muted)}
-.regs li{margin:4px 0}.regs b{color:var(--text)}
+.k-regs{--c:var(--teal)}
+.dl-list{list-style:none;margin:2px 0 0;padding:0}
+.dl-list li{display:flex;gap:12px;align-items:baseline;padding:7px 0;border-top:1px solid var(--border)}
+.dl-list li:first-child{border-top:0}
+.dl-list .when{flex:none;width:52px;font:600 13px/1.4 var(--mono);color:var(--text)}
+.dl-list a{font-weight:600}
+.dl-list small{display:block;color:var(--muted);font-size:12.5px}
+.dl-list small a{font-weight:500;font-size:12.5px}
+.regs details{margin-top:4px}
+.regs summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent-ink)}
 
 /* Filters */
 .main{padding:36px 20px 20px}

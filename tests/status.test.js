@@ -299,3 +299,14 @@ test('place names: TBA is hidden', () => {
   assert.equal(where({format: 'onsite', city: 'Dubai', country: 'United Arab Emirates', venue: 'UAE, Dubai'}), 'Dubai · United Arab Emirates');
   assert.equal(where({format: 'onsite', city: 'Rabat', country: 'Morocco', venue: 'ENSIAS'}), 'ENSIAS · Rabat · Morocco');
 });
+
+test('deadline card: next three, then the rest folded', () => {
+  const fn = src.slice(src.indexOf('function regsCard'), src.indexOf('function renderAlerts'));
+  const regsCard = new Function(src.slice(src.indexOf('const $'), src.indexOf('let all')) + fn + ';return regsCard;')();
+  const ev = ['a', 'b', 'c', 'd', 'e'].map((id, i) => ({id, name: id.toUpperCase() + ' <x>', reg_deadline: day(i + 1), city: 'Rabat', confirmed: true}));
+  const html = regsCard(ev);
+  assert.match(html, /2 more deadlines/);
+  assert.match(html, /A &lt;x&gt;/);
+  assert.equal(regsCard(ev.slice(0, 3)).includes('<details>'), false);
+  assert.match(regsCard([{...ev[0], format: 'online', confirmed: false}]), /Online · estimated/);
+});

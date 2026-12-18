@@ -331,6 +331,13 @@ function renderWatch(list) {
   $('watch').hidden = false;
 }
 
+// The registration deadlines as one card: the next three, then the rest on demand.
+function regsCard(regs) {
+  const li = e => `<li><span class="when">${esc(short(parse(e.reg_deadline)))}</span><span><a href="#${esc(e.id)}">${esc(e.name)}</a><small>${e.format === 'online' ? 'Online' : esc(e.city)}${e.confirmed ? '' : ' · estimated'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">register</a>` : ''}</small></span></li>`;
+  const first = regs.slice(0, 3), rest = regs.slice(3);
+  return `<div class="alert k-regs regs"><span class="kind">Registration deadlines</span><ul class="dl-list">${first.map(li).join('')}</ul>${rest.length ? `<details><summary>${rest.length} more deadline${rest.length === 1 ? '' : 's'}</summary><ul class="dl-list">${rest.map(li).join('')}</ul></details>` : ''}</div>`;
+}
+
 function renderAlerts() {
   const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all), quals = qualsSoon(all), regs = deadlines(all);
   if (!soon.length && !visa.length && !quals.length && !regs.length) return;
@@ -340,7 +347,7 @@ function renderAlerts() {
   $('alerts-in').innerHTML = soon.map(e => box('deadline', 'Registration closing', e, `${esc(e._st.label)}.${est(e)}`, reg(e))).join('')
     + quals.map(e => { const n = days(today, parse(e.quals_start)); return box('quals', 'Online quals', e, `Starts ${inDays(n)} (${esc(fmt(e.quals_start))}).${est(e)} Top teams go to the final in ${esc(e.city)}.`, `<a href="#${esc(e.id)}">See the CTF</a>`); }).join('')
     + visa.map(e => box('visa', 'Apply for your visa', e, `${esc(e.city)}, ${esc(fmt(e.start))}${e.quals_start || e.eligibility === 'qualified' ? ', if your team qualifies' : ''}.${est(e)} Visa appointments can take weeks.`, `<a href="#${esc(e.id)}">See the CTF</a>`)).join('')
-    + (regs.length ? `<details class="regs card"><summary>All registration deadlines (${regs.length})</summary><ul>${regs.map(e => `<li><b>${esc(fmt(e.reg_deadline))}</b> · ${esc(e.name)}${e.format === 'online' ? ' (online)' : ` (${esc(e.city)})`}${e.confirmed ? '' : ', estimated'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">register</a>` : ''}</li>`).join('')}</ul></details>` : '');
+    + (regs.length ? regsCard(regs) : '');
   $('alerts').hidden = false;
 }
 
