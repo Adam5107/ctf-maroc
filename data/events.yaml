@@ -348,6 +348,31 @@
   visa: none
   notes: "CTF online de 6 h (8 févr. 2025). Seuls les étudiants des universités inscrites peuvent jouer : demande à ton club ou à un prof d'inscrire l'université. Date 2027 estimée."
 
+- id: ctf-404-2027
+  name: 404 CTF
+  organizer: DGSE et Télécom SudParis (France)
+  url: https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/
+  source: https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/
+  ctftime_keyword: 404 ctf
+  format: online
+  city: Online
+  country: Online
+  venue: ""
+  start: 2027-05-15
+  end: 2027-06-06
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: beginner
+  team: null
+  fees: gratuit
+  travel_covered: unknown
+  visa: none
+  notes: "Grand CTF online en français, ouvert à tous et pour tous les niveaux, sur trois semaines : on peut s'inscrire pendant toute la compétition. 2026 : 16 mai au 7 juin, inscriptions dès le 30 avril, remise des prix à VivaTech à Paris. Dates 2027 estimées. Bon pour s'entraîner avant un CTF sur place."
+
 - id: htb-cyber-apocalypse-2027
   name: HTB Cyber Apocalypse
   organizer: Hack The Box

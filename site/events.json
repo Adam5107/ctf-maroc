@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:11:04+00:00",
+ "built_at": "2026-12-18T16:12:07+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -865,6 +865,41 @@
    "travel_covered": "no",
    "visa": "required",
    "notes": "Un des plus grands CTF sur place d'Amérique du Nord : 48 h, plus de 90 équipes de 8, pendant la conférence NorthSec (10 au 16 mai 2027). Si ton équipe n'a pas 8 joueurs, l'organisation la complète avec d'autres. Billet étudiant bien moins cher que le billet normal. Canada : visa de visiteur à demander tôt (plusieurs semaines).",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "ctf-404-2027",
+   "name": "404 CTF",
+   "organizer": "DGSE et Télécom SudParis (France)",
+   "url": "https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/",
+   "source": "https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/",
+   "ctftime_keyword": "404 ctf",
+   "format": "online",
+   "city": "Online",
+   "country": "Online",
+   "venue": "",
+   "start": "2027-05-15",
+   "end": "2027-06-06",
+   "confirmed": false,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "beginner",
+   "team": null,
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "none",
+   "notes": "Grand CTF online en français, ouvert à tous et pour tous les niveaux, sur trois semaines : on peut s'inscrire pendant toute la compétition. 2026 : 16 mai au 7 juin, inscriptions dès le 30 avril, remise des prix à VivaTech à Paris. Dates 2027 estimées. Bon pour s'entraîner avant un CTF sur place.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
