@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:teknofest-hackmasters-2027@ctf-calendar-maroc
-DTSTAMP:20261218T163932Z
+DTSTAMP:20261218T164106Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270920
 SUMMARY:Finale : TEKNOFEST HackMasters (date estimée)
@@ -14,10 +14,10 @@ DESCRIPTION:Ouvert aux lycéens\, étudiants et jeunes diplômés de Turqui
  lace avec des scénarios d'incident. Les finalistes ont une aide pour le t
  ransport et le logement. Attention : les épreuves se font en turc. 2025 :
   candidatures jusqu'au 31 mai\, demi-finale en août\, finale en septembre
-  à TEKNOFEST Istanbul. Dates 2027 estimées. Visa pour la Turquie : les s
- ources ne sont pas d'accord (e-visa ou sans visa)\, vérifie sur le site o
- fficiel turc avant de partir.\nhttps://teknofest.org/en/competitions/hackm
- asters/
+  à TEKNOFEST Istanbul. Dates 2027 estimées. Pas de visa pour un Marocain
+  jusqu'à 90 jours (ministère turc des Affaires étrangères\, décembre 
+ 2026) \; passeport valide au moins 6 mois conseillé.\nhttps://teknofest.o
+ rg/en/competitions/hackmasters/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:teknofest-hackmasters-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T163932Z
+DTSTAMP:20261218T164106Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270901
 SUMMARY:Quals online : TEKNOFEST HackMasters (date estimée)
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:teknofest-hackmasters-2027-deadline@ctf-calendar-maroc
-DTSTAMP:20261218T163932Z
+DTSTAMP:20261218T164106Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Date limite d'inscription : TEKNOFEST HackMasters

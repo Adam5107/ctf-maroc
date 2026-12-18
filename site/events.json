@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:39:32+00:00",
+ "built_at": "2026-12-18T16:41:06+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1350,8 +1350,8 @@
    "team": "2 à 4",
    "fees": "gratuit",
    "travel_covered": "partial",
-   "visa": "unknown",
-   "notes": "Ouvert aux lycéens, étudiants et jeunes diplômés de Turquie et de l'étranger. Demi-finale online (CTF Jeopardy), puis finale sur place avec des scénarios d'incident. Les finalistes ont une aide pour le transport et le logement. Attention : les épreuves se font en turc. 2025 : candidatures jusqu'au 31 mai, demi-finale en août, finale en septembre à TEKNOFEST Istanbul. Dates 2027 estimées. Visa pour la Turquie : les sources ne sont pas d'accord (e-visa ou sans visa), vérifie sur le site officiel turc avant de partir.",
+   "visa": "none",
+   "notes": "Ouvert aux lycéens, étudiants et jeunes diplômés de Turquie et de l'étranger. Demi-finale online (CTF Jeopardy), puis finale sur place avec des scénarios d'incident. Les finalistes ont une aide pour le transport et le logement. Attention : les épreuves se font en turc. 2025 : candidatures jusqu'au 31 mai, demi-finale en août, finale en septembre à TEKNOFEST Istanbul. Dates 2027 estimées. Pas de visa pour un Marocain jusqu'à 90 jours (ministère turc des Affaires étrangères, décembre 2026) ; passeport valide au moins 6 mois conseillé.",
    "origin": "liste"
   },
   {
