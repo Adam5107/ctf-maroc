@@ -19,6 +19,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | CySec Qatar CTF (Doha) | Ouvert aux talents « de tout le Qatar » : quals online fin août, finale sur place en septembre. | 2026-12-17 |
 | PolyPwnCTF (Polytechnique Montréal) | CTF débutant d'une journée, loin et visa pour le Canada : le voyage ne vaut pas le coup. | 2026-12-18 |
 | HackOn (URJC, Madrid) | Le CTF est online, seules les conférences sont sur place. | 2026-12-18 |
+| SANS CTF European Championship | Réservé aux joueurs de 45 pays européens, en solo et en ligne. | 2026-12-18 |
 
 ## À surveiller
 
