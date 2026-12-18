@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T00:22:28+00:00",
+ "built_at": "2026-12-18T00:26:16+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1230,6 +1230,40 @@
    "visa": "required",
    "checked": "2026-12-17",
    "notes": "Pour étudiants universitaires de la région MENA, finale sur place à NYU Abu Dhabi. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "grehack-2027",
+   "name": "GreHack CTF",
+   "organizer": "GreHack (Grenoble)",
+   "url": "https://grehack.fr/program",
+   "source": "https://www.evous.fr/grenoble/salons/grehack-grenoble/",
+   "format": "onsite",
+   "city": "Grenoble",
+   "country": "France",
+   "venue": "ENSIMAG (Saint-Martin-d'Hères)",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "confirmed": false,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": "1 à 8, sur place",
+   "fees": "billet conférence (85 € en 2026, tarif étudiant 15 € vite épuisé) + 3 € pour le CTF",
+   "travel_covered": "no",
+   "visa": "required",
+   "notes": "CTF de 8 h le samedi, pour débutants et confirmés : crypto, web, forensics, hardware. Apporte ton PC et un câble Ethernet. 2026 : conférences le 13 novembre à Grenoble, CTF le 14. Dates 2027 estimées. Le billet étudiant part vite : surveille l'ouverture de la billetterie. France : visa Schengen.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
