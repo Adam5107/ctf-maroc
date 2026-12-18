@@ -141,22 +141,6 @@ test('filters go into the address and come back', () => {
   assert.equal(hist.url, null);
 });
 
-test('visa reminder: on-site, visa needed, within 75 days', () => {
-  const visaSoon = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return visaSoon;')();
-  const got = visaSoon([
-    {id: 'a', visa: 'required', format: 'onsite', start: day(40)},
-    {id: 'b', visa: 'required', format: 'onsite', start: day(100)},
-    {id: 'c', visa: 'none', format: 'onsite', start: day(10)},
-    {id: 'd', visa: 'required', format: 'online', start: day(10)},
-    {id: 'e', visa: 'required', format: 'hybrid', start: day(20), quals_start: day(-20)},
-    {id: 'h', visa: 'required', format: 'onsite', start: day(3)},
-    {id: 'f', visa: 'required', format: 'onsite', start: day(-3)},
-    {id: 'g', visa: 'required', format: 'hybrid', start: day(5), final_tbd: true},
-    {id: 'i', visa: 'required', format: 'onsite', start: day(30), origin: 'ctftime', country: 'France'},
-  ]).map(e => e.id);
-  assert.deepEqual(got, ['e', 'a']);
-});
-
 test('eventsLd: upcoming CTFs as schema.org Event, without finished ones or TBA places', () => {
   const body = src.slice(src.indexOf('const MODE'), src.indexOf("fetch('events.json')"));
   const tbaSrc = src.slice(src.indexOf('const tba'), src.indexOf('\n', src.indexOf('const tba')));
@@ -192,19 +176,6 @@ test('print: the list stays, filters and buttons go', () => {
   assert.ok(!/\.ev\{[^}]*display:none/.test(print));
 });
 
-test('quals reminder: on-site final, online quals within 14 days', () => {
-  const qualsSoon = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return qualsSoon;')();
-  const got = qualsSoon([
-    {id: 'a', format: 'hybrid', quals_start: day(10), start: day(60)},
-    {id: 'b', format: 'hybrid', quals_start: day(20), start: day(60)},
-    {id: 'c', format: 'hybrid', quals_start: day(0), start: day(30)},
-    {id: 'd', format: 'hybrid', quals_start: day(-1), start: day(30)},
-    {id: 'e', format: 'online', quals_start: day(5), start: day(30)},
-    {id: 'f', format: 'hybrid', quals_start: day(5), start: day(30), origin: 'ctftime', country: 'France'},
-  ]).map(e => e.id);
-  assert.deepEqual(got, ['c', 'a']);
-});
-
 test('My CTFs as .ics: VEVENTs of the files merged in one calendar', () => {
   const mergeIcs = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return mergeIcs;')();
   const one = id => `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nUID:${id}\r\nBEGIN:VALARM\r\nTRIGGER:-P3D\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n`;
@@ -226,19 +197,6 @@ test('Schengen visa window: 6 months to 15 days before, on-site in Schengen only
   assert.equal(schengenWindow({format: 'hybrid', visa: 'required', country: 'France', start: '2027-02-20', final_tbd: true}), null);
 });
 
-test('summary: upcoming on-site, Morocco, abroad with no visa', () => {
-  const summaryLine = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return summaryLine;')();
-  const st = key => ({key});
-  assert.equal(summaryLine([
-    {format: 'onsite', country: 'Morocco', _st: st('later')},
-    {format: 'hybrid', country: 'Tunisia', visa: 'none', _st: st('soon')},
-    {format: 'onsite', country: 'France', visa: 'required', _st: st('later')},
-    {format: 'onsite', country: 'Morocco', _st: st('done')},
-    {format: 'online', country: 'Online', _st: st('later')},
-  ]), '3 upcoming on-site CTFs: 1 in Morocco, 2 abroad (1 with no visa).');
-  assert.equal(summaryLine([]), '');
-});
-
 test('CTFtime listing on an estimated entry', () => {
   const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('let all'));
   const escSrc = src.slice(src.indexOf("const esc"), src.indexOf("\n", src.indexOf("const esc")));
@@ -250,25 +208,6 @@ test('CTFtime listing on an estimated entry', () => {
   assert.equal(ctftimeHint({confirmed: true, ctftime_hint: h}), '');
   assert.equal(ctftimeHint({confirmed: false}), '');
   assert.doesNotMatch(ctftimeHint({confirmed: false, ctftime_hint: {...h, url: 'javascript:x'}}), /href/);
-});
-
-test('deadline list: upcoming only, nearest first', () => {
-  const fn = src.slice(src.indexOf('function deadlines'), src.indexOf('function renderAlerts'));
-  const deadlines = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + fn + ';return deadlines;')();
-  const ev = [{id: 'a', reg_deadline: day(30)}, {id: 'b', reg_deadline: day(-2)}, {id: 'c', reg_deadline: day(3)}, {id: 'd'}];
-  assert.deepEqual(deadlines(ev).map(e => e.id), ['c', 'a']);
-});
-
-test('watchlist: text escaped, hidden when empty', () => {
-  const fn = src.slice(src.indexOf('function renderWatch'), src.indexOf('function renderAlerts'));
-  const els = {watch: {hidden: true}, 'watch-in': {innerHTML: ''}};
-  const renderWatch = new Function('$', src.slice(src.indexOf('const esc'), src.indexOf('let all')) + fn + ';return renderWatch;')(id => els[id]);
-  renderWatch([]);
-  assert.equal(els.watch.hidden, true);
-  renderWatch([{name: 'A <b>', what: 'no date', checked: '2026-12-18'}]);
-  assert.equal(els.watch.hidden, false);
-  assert.match(els['watch-in'].innerHTML, /A &lt;b&gt;/);
-  assert.match(els['watch-in'].innerHTML, /checked/);
 });
 
 test('active filter count ignores defaults', () => {
@@ -300,13 +239,11 @@ test('place names: TBA is hidden', () => {
   assert.equal(where({format: 'onsite', city: 'Rabat', country: 'Morocco', venue: 'ENSIAS'}), 'ENSIAS · Rabat · Morocco');
 });
 
-test('deadline card: next three, then the rest folded', () => {
-  const fn = src.slice(src.indexOf('function regsCard'), src.indexOf('function renderAlerts'));
-  const regsCard = new Function(src.slice(src.indexOf('const $'), src.indexOf('let all')) + fn + ';return regsCard;')();
-  const ev = ['a', 'b', 'c', 'd', 'e'].map((id, i) => ({id, name: id.toUpperCase() + ' <x>', reg_deadline: day(i + 1), city: 'Rabat', confirmed: true}));
-  const html = regsCard(ev);
-  assert.match(html, /2 more deadlines/);
-  assert.match(html, /A &lt;x&gt;/);
-  assert.equal(regsCard(ev.slice(0, 3)).includes('<details>'), false);
-  assert.match(regsCard([{...ev[0], format: 'online', confirmed: false}]), /Online · estimated/);
+test('cards: few badges, the rest under Details', () => {
+  const body = src.slice(src.indexOf('const MONTHS'), src.indexOf('function filtered'));
+  const tags = new Function('localStorage', src.slice(src.indexOf('const esc'), src.indexOf('const MONTHS')) + body + src.slice(src.indexOf('const TRAVEL'), src.indexOf('function facts')) + ';return tags;')({getItem: () => null});
+  const html = tags({format: 'hybrid', country: 'France', visa: 'required', fees: 'free', travel_covered: 'yes', confirmed: false, _st: {key: 'later', label: 'Upcoming'}});
+  assert.equal((html.match(/class="badge/g) || []).length, 3);
+  assert.doesNotMatch(html, /Free|Travel|Estimated/);
+  assert.equal((tags({format: 'onsite', country: 'Morocco', _st: {key: 'later', label: 'Upcoming'}}).match(/class="badge/g) || []).length, 1);
 });
