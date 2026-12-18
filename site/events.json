@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:20:22+00:00",
+ "built_at": "2026-12-18T16:20:59+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1397,6 +1397,41 @@
    "travel_covered": "unknown",
    "visa": "unknown",
    "notes": "Quals online 24 h pour équipes universitaires ou d'entreprise (inscription avec l'email de l'université). 5 ligues régionales, dont Moyen-Orient, Turquie et Afrique : le gagnant de chaque ligue est invité en finale au Security Analyst Summit. 2026 : quals 29-30 août, finale à Bali 20-23 oct., gagnée côté MEA par l'équipe marocaine VoidSec. Dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026).",
+   "origin": "liste"
+  },
+  {
+   "id": "ctf-ac-2027",
+   "name": "CTF@AC (Politehnica Timișoara)",
+   "organizer": "UPT-CTF, Université Politehnica de Timișoara",
+   "url": "https://ctf.ac.upt.ro/",
+   "source": "https://ctftime.org/event/3463",
+   "ctftime_keyword": "ctf ac",
+   "format": "hybrid",
+   "city": "Timișoara",
+   "country": "Roumanie",
+   "venue": "Faculté d'automatique et d'informatique (UPT)",
+   "quals_start": "2027-04-24",
+   "quals_end": "2027-04-25",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "confirmed": false,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": "3 max (règle 2025)",
+   "fees": "gratuit",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Quals online de 24 h, puis finale sur place de 2 jours à Timișoara. 2026 : quals les 25-26 avril (161 équipes), finale du 30 octobre au 1er novembre (14 équipes). 3 000 euros de prix, avec un classement université (1 000, 500 et 250 euros). Seuls les moins de 25 ans peuvent gagner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. Roumanie : visa Schengen.",
    "origin": "liste"
   },
   {

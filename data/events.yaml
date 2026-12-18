@@ -504,6 +504,33 @@
   visa: required
   notes: "Quals online Jeopardy en septembre, ouvertes à tous. Les meilleures équipes jouent la finale Attack & Defence sur place pendant DefCamp, en novembre (19-20 nov. en 2026). Roumanie : visa Schengen pour un Marocain."
 
+- id: ctf-ac-2027
+  name: CTF@AC (Politehnica Timișoara)
+  organizer: UPT-CTF, Université Politehnica de Timișoara
+  url: https://ctf.ac.upt.ro/
+  source: https://ctftime.org/event/3463
+  ctftime_keyword: ctf ac
+  format: hybrid
+  city: Timișoara
+  country: Roumanie
+  venue: Faculté d'automatique et d'informatique (UPT)
+  quals_start: 2027-04-24
+  quals_end: 2027-04-25
+  start: 2027-10-29
+  end: 2027-10-31
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: "3 max (règle 2025)"
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "Quals online de 24 h, puis finale sur place de 2 jours à Timișoara. 2026 : quals les 25-26 avril (161 équipes), finale du 30 octobre au 1er novembre (14 équipes). 3 000 euros de prix, avec un classement université (1 000, 500 et 250 euros). Seuls les moins de 25 ans peuvent gagner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. Roumanie : visa Schengen."
+
 - id: ecw-rennes-2027
   name: European Cyber Week CTF
   organizer: European Cyber Week

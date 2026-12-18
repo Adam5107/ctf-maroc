@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ctf-ac-2027@ctf-calendar-maroc
+DTSTAMP:20261218T162059Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:Finale : CTF@AC (Politehnica Timișoara) (date estimée)
+LOCATION:Timișoara\, Roumanie
+DESCRIPTION:Quals online de 24 h\, puis finale sur place de 2 jours à Timi
+ șoara. 2026 : quals les 25-26 avril (161 équipes)\, finale du 30 octobre
+  au 1er novembre (14 équipes). 3 000 euros de prix\, avec un classement u
+ niversité (1 000\, 500 et 250 euros). Seuls les moins de 25 ans peuvent g
+ agner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. R
+ oumanie : visa Schengen.\nhttps://ctf.ac.upt.ro/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 1
+ 4 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 3
+  jours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ctf-ac-2027-quals@ctf-calendar-maroc
+DTSTAMP:20261218T162059Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Quals online : CTF@AC (Politehnica Timișoara) (date estimée)
+LOCATION:Online
+DESCRIPTION:https://ctf.ac.upt.ro/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
+ dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
+ dans 1 jour
+END:VALARM
+END:VEVENT
+END:VCALENDAR
