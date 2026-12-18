@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T00:26:16+00:00",
+ "built_at": "2026-12-18T00:27:02+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -686,6 +686,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "CTF online de 24 h pour étudiants en licence ou master (web, systèmes). Un enseignant doit inscrire l'équipe. Les meilleures équipes présentent leurs solutions au sommet, au Kenya. 2026 : inscriptions jusqu'au 17 avril, CTF le 27 avril. Pays acceptés non précisés : vérifie avant de t'inscrire. Dates 2027 estimées.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "thcon-2027",
+   "name": "THCon CTF",
+   "organizer": "THCon (Toulouse Hacking Convention)",
+   "url": "https://thcon.party/",
+   "source": "https://thcon.party/",
+   "format": "onsite",
+   "city": "Toulouse",
+   "country": "France",
+   "venue": "Université Toulouse III Paul Sabatier",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "confirmed": false,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": "https://ctf.thcon.party/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "intermediate",
+   "team": null,
+   "fees": "inconnu",
+   "travel_covered": "no",
+   "visa": "required",
+   "notes": "Conférences confirmées les 29 et 30 avril 2027 à l'université Paul Sabatier ; le CTF vient juste après, d'où la date estimée. Sur place : sprint de 8 h, avec un classement séparé du CTF à distance (24 h, ouvert à tous en ligne, bon plan si tu n'as pas de visa). Web, pwn, reverse, forensics, crypto, OSINT. France : visa Schengen.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
