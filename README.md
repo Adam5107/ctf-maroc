@@ -29,7 +29,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 | Source | Comment |
 |---|---|
 | `data/events.yaml` | Liste tenue à la main : CTF marocains qui reviennent chaque année et CTF étudiants à l'étranger. Les dates non annoncées sont marquées `confirmed: false`. |
-| API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». |
+| API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». Une annonce qui correspond à une fiche estimée (champ `ctftime_keyword`) n'est pas affichée deux fois : sa date apparaît sur la fiche. |
 | Issues et pull requests | Les clubs ajoutent leurs events avec le formulaire « Ajouter un CTF ». |
 
 `scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics`, `site/calendar-sur-place.ics`, un `.ics` par CTF dans `site/ics/`, le flux RSS `site/feed.xml` et `site/sitemap.xml`.

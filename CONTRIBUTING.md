@@ -16,7 +16,7 @@ Pour savoir quoi mettre à jour : `python3 scripts/stale.py` liste les CTF termi
 2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
 4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`. Si la date de la finale n'est pas encore annoncée, mets les quals dans `start` / `end` et ajoute `final_tbd: true`.
-5. Si le CTF est aussi sur CTFtime, ajoute `ctftime_id` : on évite ainsi les doublons.
+5. Si le CTF est aussi sur CTFtime, ajoute `ctftime_id` : on évite ainsi les doublons. Pour une édition pas encore annoncée, mets plutôt `ctftime_keyword` (un mot du titre CTFtime, ex. `hackday`) : quand l'annonce sort, elle est fusionnée avec la fiche, le site montre sa date à côté de la date estimée, et `scripts/stale.py` te dit de mettre la fiche à jour.
 6. Quand tu vérifies les infos à la source, mets la date du jour dans `checked`. Le site l'affiche avec le lien vers la source.
 7. Vérifie avant d'envoyer :
 

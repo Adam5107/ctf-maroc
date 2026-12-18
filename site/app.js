@@ -33,6 +33,15 @@ function schengenWindow(e) {
   return {from, to, text: `Visa Schengen : dépose la demande entre le ${f(from)} et le ${f(to)}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}.`};
 }
 
+// Date estimée dans la liste mais CTFtime a déjà une annonce qui ressemble (ajoutée par build.py).
+function ctftimeHint(e) {
+  const h = e.ctftime_hint;
+  if (!h || !h.start || e.confirmed) return '';
+  const span = h.end && h.end !== h.start ? `${fmt(h.start)} au ${fmt(h.end)}` : fmt(h.start);
+  const link = /^https:\/\//.test(h.url || '') ? ` <a href="${esc(h.url)}" rel="noopener">voir sur CTFtime</a>` : '';
+  return `<p class="meta hint">Annonce sur CTFtime : « ${esc(h.title)} », ${esc(span)}. Les dates ci-dessus sont estimées, celle-ci est sans doute la bonne.${link}</p>`;
+}
+
 // Statut d'un CTF, calculé à l'ouverture de la page :
 //  terminé            fin de la finale passée
 //  en cours           aujourd'hui pendant la finale (ou pendant les quals online)
@@ -203,6 +212,7 @@ function render() {
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
       ${e.final_tbd ? `<p class="meta">Date ci-dessus : quals online. Finale sur place à ${esc(e.city)} : date pas encore annoncée.</p>` : ''}
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
+      ${ctftimeHint(e)}
       ${(w => w && w.to >= today ? `<p class="meta">${esc(w.text)}</p>` : '')(schengenWindow(e))}
       <div class="tags">${tags(e)}</div>
       ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}

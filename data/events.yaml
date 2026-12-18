@@ -72,6 +72,7 @@
   organizer: CITEFLAG avec le CMC TTA (Tanger)
   url: https://ctftime.org/event/3175
   source: https://ctftime.org/event/3175
+  ctftime_keyword: citeflag
   format: hybrid
   city: Tanger
   country: Maroc
@@ -145,6 +146,7 @@
   organizer: EliteSec (UM6P) avec 1337
   url: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
   source: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
+  ctftime_keyword: nullhat
   format: hybrid
   city: Benguerir
   country: Maroc
@@ -223,6 +225,7 @@
   organizer: Securinets, INSAT
   url: https://ctftime.org/event/3364
   source: https://ctftime.org/event/3364
+  ctftime_keyword: securinets
   format: hybrid
   city: Tunis
   country: Tunisie
@@ -249,6 +252,7 @@
   organizer: Black Hat MEA / SAFCSP
   url: https://blackhatmea.com/competition/capture-the-flag
   source: https://blackhatmea.com/competition/capture-the-flag
+  ctftime_keyword: blackhatmea
   format: hybrid
   city: Riyad
   country: Arabie saoudite
@@ -300,6 +304,7 @@
   organizer: Hack The Box
   url: https://www.hackthebox.com/blog/htb-university-ctf-2024-recap
   source: https://hackerdna.com/fr/blog/hack-the-box-ctf
+  ctftime_keyword: htbuniversity
   format: online
   city: Online
   country: Online
@@ -348,6 +353,7 @@
   organizer: Hack The Box
   url: https://www.hackthebox.com/events/cyber-apocalypse
   source: https://www.hackthebox.com/events/cyber-apocalypse
+  ctftime_keyword: cyberapocalypse
   format: online
   city: Online
   country: Online
@@ -372,6 +378,7 @@
   organizer: Kaspersky (Security Analyst Summit)
   url: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
   source: https://www.kaspersky.com/about/press-releases/kaspersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-2026
+  ctftime_keyword: kaspersky
   format: hybrid
   city: À confirmer
   country: À confirmer
@@ -398,6 +405,7 @@
   organizer: Ville de Sejong
   url: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
   source: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
+  ctftime_keyword: hacktheon
   format: hybrid
   city: Sejong
   country: Corée du Sud
@@ -424,6 +432,7 @@
   organizer: DefCamp
   url: https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
   source: https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
+  ctftime_keyword: defcamp
   format: hybrid
   city: Bucarest
   country: Roumanie
@@ -450,6 +459,7 @@
   organizer: European Cyber Week
   url: https://ctftime.org/ctf/1420
   source: https://ctftime.org/ctf/1420
+  ctftime_keyword: europeancyberweek
   format: hybrid
   city: Rennes
   country: France
@@ -476,6 +486,7 @@
   organizer: CODEGATE (Corée du Sud)
   url: https://ctftime.org/event/3131
   source: https://ctftime.org/event/3131
+  ctftime_keyword: codegate
   format: hybrid
   city: Séoul
   country: Corée du Sud
@@ -502,6 +513,7 @@
   organizer: SECCON (Japon)
   url: https://ctftime.org/event/3106
   source: https://www.seccon.jp/15/seccon_conference/open_conference_en.html
+  ctftime_keyword: seccon
   format: hybrid
   city: Tokyo
   country: Japon
@@ -526,6 +538,7 @@
   organizer: CMU-Africa (Kigali) et picoCTF
   url: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
   source: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
+  ctftime_keyword: picoctf
   format: online
   city: Online
   country: Online
@@ -550,6 +563,7 @@
   organizer: Arab Security Conference
   url: https://www.ascyberwargames.com/
   source: https://ctftime.org/event/2089
+  ctftime_keyword: ascwg
   format: hybrid
   city: Le Caire
   country: Égypte
@@ -574,6 +588,7 @@
   organizer: Étudiants d'ESIEE Paris
   url: https://ctftime.org/ctf/1060
   source: https://ctftime.org/event/3039
+  ctftime_keyword: hackday
   format: hybrid
   city: Paris
   country: France
@@ -600,6 +615,7 @@
   organizer: NUS Greyhats, Singapour
   url: https://ctf.nusgreyhats.org/
   source: https://ctftime.org/event/3173
+  ctftime_keyword: greyctf
   format: hybrid
   city: Singapour
   country: Singapour
@@ -700,6 +716,7 @@
   organizer: INCS-CoE avec une université hôte
   url: https://c2c-ctf2026.ui.ac.id/
   source: https://c2c-ctf2026.ui.ac.id/faq/
+  ctftime_keyword: c2c
   format: hybrid
   city: À confirmer
   country: À confirmer
@@ -726,6 +743,7 @@
   organizer: polygl0ts (club CTF de l'EPFL)
   url: https://lakectf.epfl.ch/
   source: https://ctftime.org/event/3474
+  ctftime_keyword: lakectf
   format: hybrid
   city: Lausanne
   country: Suisse
@@ -752,6 +770,7 @@
   organizer: Astana IT University
   url: https://ctftime.org/event/3204/
   source: https://ctftime.org/event/3204/
+  ctftime_keyword: aitu
   format: hybrid
   city: Astana
   country: Kazakhstan
@@ -778,6 +797,7 @@
   organizer: Africa Cyber Defense Forum (ACDF)
   url: https://cyberlympics.africa/
   source: https://cyberlympics.africa/
+  ctftime_keyword: cyberlympics
   format: hybrid
   city: À confirmer
   country: À confirmer
@@ -804,6 +824,7 @@
   organizer: leHACK
   url: https://lehack.org/challenges
   source: https://lehack.org/challenges
+  ctftime_keyword: lehack
   format: onsite
   city: Paris
   country: France
@@ -828,6 +849,7 @@
   organizer: NorthSec
   url: https://nsec.io/competition/
   source: https://nsec.io/competition/
+  ctftime_keyword: northsec
   format: onsite
   city: Montréal
   country: Canada
@@ -852,6 +874,7 @@
   organizer: BreizhCTF (Rennes)
   url: https://www.breizhctf.com/
   source: https://cyberschool.univ-rennes.fr/en/cyberschool-and-iut-of-saint-malo-at-breizhctf-2026/
+  ctftime_keyword: breizhctf
   format: onsite
   city: Rennes
   country: France
@@ -876,6 +899,7 @@
   organizer: GreHack (Grenoble)
   url: https://grehack.fr/program
   source: https://www.evous.fr/grenoble/salons/grehack-grenoble/
+  ctftime_keyword: grehack
   format: onsite
   city: Grenoble
   country: France
@@ -900,6 +924,7 @@
   organizer: THCon (Toulouse Hacking Convention)
   url: https://thcon.party/
   source: https://thcon.party/
+  ctftime_keyword: thcon
   format: onsite
   city: Toulouse
   country: France
@@ -924,6 +949,7 @@
   organizer: Insomni'hack
   url: https://insomnihack.ch/contests
   source: https://www.helpnetsecurity.com/event/insomnihack-2027/
+  ctftime_keyword: insomnihack
   format: onsite
   city: Lausanne
   country: Suisse

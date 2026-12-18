@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cyberlympics-africa-2027@ctf-calendar-maroc
-DTSTAMP:20261218T002702Z
+DTSTAMP:20261218T002915Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Finale : Cyberlympics Africa (finale sur place) (date estimée)
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cyberlympics-africa-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T002702Z
+DTSTAMP:20261218T002915Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270815
 SUMMARY:Quals online : Cyberlympics Africa (finale sur place) (date estimé

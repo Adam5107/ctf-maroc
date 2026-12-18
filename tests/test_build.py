@@ -242,3 +242,24 @@ def test_events_yaml_matches_editor_schema():
         assert set(item["properties"][k]["enum"]) == ok, k
     events = yaml.safe_load((ROOT / "data" / "events.yaml").read_text(encoding="utf-8"))
     jsonschema.validate(json.loads(json.dumps(events, default=str)), schema)
+
+
+def test_ctftime_keyword_merges_and_hints(tmp_path, monkeypatch):
+    """Une annonce CTFtime qui ressemble à une fiche estimée n'est pas affichée deux fois, et sa date est montrée."""
+    cur = [
+        {"id": "hackday", "name": "HackDay", "ctftime_keyword": "HackDay", "quals_start": "2027-01-22", "start": "2027-03-26", "confirmed": False},
+        {"id": "sec", "name": "Securinets", "ctftime_keyword": "securinets", "quals_start": "2027-10-16", "start": "2027-12-18", "confirmed": False},
+        {"id": "plain", "name": "Autre", "start": "2027-02-01", "confirmed": False},
+    ]
+    ctf = [
+        {"id": 1, "title": "HackDay 2027 - Qualifications", "start": "2027-01-23T19:00:00+00:00", "finish": "2027-01-25T19:00:00+00:00"},
+        {"id": 2, "title": "Securinets CTF Finals 2026", "start": "2026-12-19T08:00:00+00:00", "finish": "2026-12-20T08:00:00+00:00"},
+        {"id": 3, "title": "Autre CTF", "start": "2027-02-01T00:00:00+00:00", "finish": "2027-02-02T00:00:00+00:00"},
+    ]
+    m = build.ctftime_matches(cur, ctf)
+    assert set(m) == {"hackday"} and m["hackday"]["id"] == 1  # Securinets 2026 est trop loin de la fiche 2027
+    assert build.norm("Insomni'hack 2027") == "insomnihack2027"
+    assert validate.check([{"id": "x", "ctftime_keyword": "ab"}]) and any("ctftime_keyword" in x for x in validate.check([{"id": "x", "ctftime_keyword": "ab"}]))
+    import stale
+    rows = stale.announced(cur, ctf)
+    assert rows == [("annonce CTFtime", "hackday", "« HackDay 2027 - Qualifications » le 2027-01-23 : mets les dates à jour (None)")]

@@ -64,6 +64,41 @@ def curated() -> list[dict]:
     return out
 
 
+def norm(s: str) -> str:
+    """Minuscules, sans accents ni espaces ni ponctuation : « Insomni'hack 2027 » -> « insomnihack2027 »."""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def ctftime_events() -> list[dict]:
+    path = DATA / "ctftime.json"
+    return json.loads(path.read_text(encoding="utf-8")).get("events", []) if path.exists() else []
+
+
+def ctftime_matches(cur: list[dict], ctf: list[dict], window: int = 120) -> dict[str, dict]:
+    """Pour chaque fiche avec un champ ctftime_keyword : l'événement CTFtime dont le titre contient ce mot
+    et dont la date tombe à moins de `window` jours des quals ou de la finale de la fiche.
+    Sert à ne pas afficher deux fois le même CTF et à signaler une date annoncée sur CTFtime."""
+    out = {}
+    for e in cur:
+        kw = norm(e.get("ctftime_keyword") or "")
+        if not kw:
+            continue
+        refs = [date.fromisoformat(x) for x in (e.get("quals_start"), e.get("start")) if x]
+        best = None
+        for c in ctf:
+            start = as_date(c.get("start"))
+            if not start or kw not in norm(c.get("title", "")):
+                continue
+            gap = min(abs((date.fromisoformat(start) - r).days) for r in refs) if refs else 0
+            if gap <= window and (best is None or gap < best[0]):
+                best = (gap, c)
+        if best:
+            out[e["id"]] = best[1]
+    return out
+
+
 # Restrictions CTFtime -> éligibilité du site. None = on ignore l'événement.
 RESTRICTIONS = {
     "open": "open",
@@ -167,6 +202,13 @@ def fold(line: str) -> str:
 def main() -> None:
     cur = curated()
     skip = {e["ctftime_id"] for e in cur if e.get("ctftime_id")}
+    for eid, c in ctftime_matches(cur, ctftime_events()).items():
+        skip.add(c.get("id"))
+        e = next(x for x in cur if x["id"] == eid)
+        if not e.get("confirmed"):
+            # Date estimée dans la liste, mais CTFtime a une annonce : le site la montre à côté.
+            e["ctftime_hint"] = {"title": c.get("title", "").strip(), "start": as_date(c.get("start")),
+                                 "end": as_date(c.get("finish")), "url": c.get("ctftime_url")}
     events = sorted(cur + from_ctftime(skip), key=lambda e: (e["start"] or "9999", e["name"]))
     SITE.mkdir(exist_ok=True)
     (SITE / "events.json").write_text(json.dumps({"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

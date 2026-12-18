@@ -196,6 +196,11 @@
       "ctftime_id": {
         "type": "integer",
         "description": "Id de l'événement sur CTFtime, pour ne pas l'afficher deux fois."
+      },
+      "ctftime_keyword": {
+        "type": "string",
+        "minLength": 3,
+        "description": "Mot du titre CTFtime (ex. hackday) : l'annonce CTFtime proche des dates de la fiche est fusionnée avec elle, et sa date est montrée si la fiche est estimée."
       }
     },
     "additionalProperties": false

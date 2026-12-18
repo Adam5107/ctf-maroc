@@ -230,3 +230,16 @@ test('résumé chiffré : sur place à venir, Maroc, étranger sans visa', () =>
   ]), "3 CTF sur place à venir : 1 au Maroc, 2 à l'étranger (dont 1 sans visa).");
   assert.equal(summaryLine([]), '');
 });
+
+test('annonce CTFtime sur une fiche estimée', () => {
+  const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('let all'));
+  const escSrc = src.slice(src.indexOf("const esc"), src.indexOf("\n", src.indexOf("const esc")));
+  const ctftimeHint = new Function(escSrc + ";" + s + ";return ctftimeHint;")();
+  const h = {title: 'HackDay 2027 <Quals>', start: '2027-01-23', end: '2027-01-25', url: 'https://ctftime.org/event/9/'};
+  const out = ctftimeHint({confirmed: false, ctftime_hint: h});
+  assert.match(out, /« HackDay 2027 &lt;Quals&gt; », 23 janvier 2027 au 25 janvier 2027/);
+  assert.match(out, /href="https:\/\/ctftime\.org\/event\/9\/"/);
+  assert.equal(ctftimeHint({confirmed: true, ctftime_hint: h}), '');
+  assert.equal(ctftimeHint({confirmed: false}), '');
+  assert.doesNotMatch(ctftimeHint({confirmed: false, ctftime_hint: {...h, url: 'javascript:x'}}), /href/);
+});

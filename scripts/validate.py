@@ -41,6 +41,9 @@ def check(events: list[dict]) -> list[str]:
             if k in e and e[k] not in ok:
                 hint = ' (mets "yes"/"no" entre guillemets, YAML lit yes/no comme booléen)' if isinstance(e[k], bool) else ""
                 errors.append(f"{tag}: '{k}' = {e[k]!r} n'est pas permis{hint}")
+        kw = e.get("ctftime_keyword")
+        if kw is not None and (not isinstance(kw, str) or len(kw) < 3):
+            errors.append(f"{tag}: 'ctftime_keyword' doit être un mot d'au moins 3 lettres")
         try:
             s, f = as_date(e.get("start")), as_date(e.get("end"))
             qs, qe, dl = as_date(e.get("quals_start")), as_date(e.get("quals_end")), as_date(e.get("reg_deadline"))
