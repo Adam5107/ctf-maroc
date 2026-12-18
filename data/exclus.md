@@ -20,6 +20,8 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | PolyPwnCTF (Polytechnique Montréal) | CTF débutant d'une journée, loin et visa pour le Canada : le voyage ne vaut pas le coup. | 2026-12-18 |
 | HackOn (URJC, Madrid) | Le CTF est online, seules les conférences sont sur place. | 2026-12-18 |
 | SANS CTF European Championship | Réservé aux joueurs de 45 pays européens, en solo et en ligne. | 2026-12-18 |
+| YU Cryptera CTF (Irbid, Jordanie) | Compétition nationale pour les élèves des écoles de Jordanie. | 2026-12-18 |
+| AfricaHackon (Nairobi) | Conférence et ateliers, pas de CTF annoncé en 2026. | 2026-12-18 |
 
 ## À surveiller
 
@@ -33,3 +35,4 @@ Pas dans le calendrier pour l'instant, mais ça peut changer. Regarde de nouveau
 | CyberSphere CTF (Securinets, Hammamet) | CTF sur place de 12 h en avril 2024 ; aucune édition plus récente trouvée. | 2026-12-18 |
 | I-PROTECT (IEEE Tunisie, Hammamet) | Formation de 3 jours avec des défis et un CTF (22-24 mars 2026) ; le site ne dit pas si les étrangers peuvent venir. | 2026-12-18 |
 | DaVinciCTF (Pôle Léonard de Vinci, Paris) | CTF sur place d'une journée (18 équipes en 2026) ; pas de règles d'inscription publiées pour les autres écoles. | 2026-12-18 |
+| FDC CTF (CyberTalents, Égypte) | Quals online, finale sur place au FDC Summit (septembre 2026). Annoncé pour les talents « de toute l'Égypte » mais sans condition de nationalité : demander à CyberTalents si une équipe venue du Maroc peut aller en finale. | 2026-12-18 |
