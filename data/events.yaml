@@ -844,8 +844,8 @@
 - id: aitu-ctf-2027
   name: AITU CTF (finale à Astana)
   organizer: Astana IT University
-  url: https://ctftime.org/event/3204/
-  source: https://ctftime.org/event/3204/
+  url: https://astanait.edu.kz/en/aitu-ctf
+  source: https://astanait.edu.kz/en/aitu-ctf
   ctftime_keyword: aitu
   format: hybrid
   city: Astana
@@ -856,7 +856,7 @@
   start: 2027-04-23
   end: 2027-04-24
   confirmed: false
-  checked: 2026-12-17
+  checked: 2026-12-18
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -866,7 +866,7 @@
   fees: gratuit
   travel_covered: unknown
   visa: none
-  notes: "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 5 international vont en finale sur place : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril, 2 000 $ de prix. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan, mais une autorisation électronique (eTA) à demander en ligne avant le départ (d'après passportindex.org, décembre 2026). Dates 2027 estimées."
+  notes: "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 10 international vont en finale sur place (d'après le site de l'université ; CTFtime disait top 5) : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril à Astana IT University, avec des équipes d'Ouzbékistan, du Japon, de Corée du Sud, du Viêt Nam et d'Égypte. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan, mais une autorisation électronique (eTA) à demander en ligne avant le départ (d'après passportindex.org, décembre 2026). Dates 2027 estimées."
 
 - id: cyberlympics-africa-2027
   name: Cyberlympics Africa (finale sur place)
