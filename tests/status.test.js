@@ -183,3 +183,16 @@ test('impression : la liste reste, les filtres et les boutons partent', () => {
   for (const sel of ['.filters', '.star', '.cal', '.guide']) assert.ok(print.includes(sel), sel);
   assert.ok(!/\.ev\{[^}]*display:none/.test(print));
 });
+
+test('rappel quals : finale sur place, quals online dans 14 jours au plus', () => {
+  const qualsSoon = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return qualsSoon;')();
+  const got = qualsSoon([
+    {id: 'a', format: 'hybrid', quals_start: day(10), start: day(60)},
+    {id: 'b', format: 'hybrid', quals_start: day(20), start: day(60)},
+    {id: 'c', format: 'hybrid', quals_start: day(0), start: day(30)},
+    {id: 'd', format: 'hybrid', quals_start: day(-1), start: day(30)},
+    {id: 'e', format: 'online', quals_start: day(5), start: day(30)},
+    {id: 'f', format: 'hybrid', quals_start: day(5), start: day(30), origin: 'ctftime', country: 'France'},
+  ]).map(e => e.id);
+  assert.deepEqual(got, ['c', 'a']);
+});

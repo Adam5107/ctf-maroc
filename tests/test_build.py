@@ -207,3 +207,17 @@ def test_stale_review():
     ]
     rows = stale.review(evs, date(2026, 12, 17))
     assert [(a, b) for a, b, _ in rows] == [("terminé", "fini"), ("date estimée", "bientot"), ("ancienne", "vieux")]
+
+
+def test_digest_marks_ctftime_onsite_abroad():
+    import digest
+    from datetime import date
+    ev = [
+        {"name": "Meetup", "format": "onsite", "city": "Dubai", "country": "Émirats arabes unis", "confirmed": True,
+         "origin": "ctftime", "start": "2027-01-10", "end": "2027-01-10"},
+        {"name": "Rabat CTF", "format": "onsite", "city": "Rabat", "country": "Maroc", "confirmed": True,
+         "origin": "ctftime", "start": "2027-01-12", "end": "2027-01-12"},
+    ]
+    text = digest.digest(ev, date(2027, 1, 1))
+    assert "Meetup · Sur place · Dubai, Émirats arabes unis · vu sur CTFtime, à vérifier" in text
+    assert "Rabat CTF · Sur place · Rabat, Maroc\n" in text

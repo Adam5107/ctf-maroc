@@ -58,6 +58,13 @@ function visaSoon(list) {
     .sort((a, b) => a.start.localeCompare(b.start));
 }
 
+// Quals online d'un CTF à finale sur place dans 14 jours ou moins : c'est l'étape à ne pas rater.
+function qualsSoon(list) {
+  return list.filter(e => e.format === 'hybrid' && e.quals_start && vetted(e))
+    .filter(e => { const n = days(today, parse(e.quals_start)); return n >= 0 && n <= 14; })
+    .sort((a, b) => a.quals_start.localeCompare(b.quals_start));
+}
+
 let all = [], cityPick = '';
 
 // « Mes CTF » : les CTF suivis, gardés dans ce navigateur seulement.
@@ -205,9 +212,10 @@ function renderCities() {
 }
 
 function renderAlerts() {
-  const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all);
-  if (!soon.length && !visa.length) return;
+  const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all), quals = qualsSoon(all);
+  if (!soon.length && !visa.length && !quals.length) return;
   $('alerts-in').innerHTML = soon.map(e => `<p><b>${esc(e.name)}</b> : ${esc(e._st.label)}${e.confirmed ? '' : ' (date estimée)'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</p>`).join('')
+    + quals.map(e => { const n = days(today, parse(e.quals_start)); return `<p><b>Quals</b> : ${esc(e.name)} ${n === 0 ? "aujourd'hui" : n === 1 ? 'demain' : `dans ${n} jours`} (${esc(fmt(e.quals_start))}${e.confirmed ? '' : ', date estimée'}), online. Les meilleures équipes vont en finale à ${esc(e.city)}.</p>`; }).join('')
     + visa.map(e => `<p><b>Visa</b> : ${esc(e.name)} à ${esc(e.city)} le ${esc(fmt(e.start))}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}${e.confirmed ? '' : ' (date estimée)'}. Demande le visa maintenant : les rendez-vous peuvent prendre plusieurs semaines.</p>`).join('');
   $('alerts').hidden = false;
 }

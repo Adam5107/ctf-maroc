@@ -40,6 +40,11 @@ def aide(e) -> str:
     return {"yes": " · voyage payé", "partial": " · aide au voyage"}.get(e.get("travel_covered"), "")
 
 
+def non_verifie(e) -> str:
+    """CTF sur place à l'étranger venu seulement de CTFtime : souvent une rencontre locale, pas vérifié à la main."""
+    return " · vu sur CTFtime, à vérifier" if e.get("origin") == "ctftime" and (e.get("country") or "").lower() != "maroc" else ""
+
+
 def digest(events: list[dict], today: date) -> str:
     """Résumé en texte : dates limites (21 j), visas (75 j), CTF sur place (60 j), online (14 j, 5 max)."""
     lines = [f"CTF de la semaine — {jour(today)} {today.year}", ""]
@@ -67,7 +72,7 @@ def digest(events: list[dict], today: date) -> str:
         steps = [("Quals online", d(e.get("quals_start"))), (main, d(e["start"]))]
         for what, x in steps:
             if x and today <= x <= today + timedelta(days=60):
-                onsite.append((x, f"- {jour(x)} · {e['name']} · {what} · {lieu(e)}{aide(e)}{est(e)}"))
+                onsite.append((x, f"- {jour(x)} · {e['name']} · {what} · {lieu(e)}{aide(e)}{est(e)}{non_verifie(e)}"))
         start, end = d(e["start"]), d(e.get("end")) or d(e["start"])
         if start < today <= end:
             onsite.append((today, f"- En cours jusqu'au {jour(end)} · {e['name']} · {lieu(e)}{est(e)}"))

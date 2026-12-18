@@ -17,6 +17,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 - Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
 - Un rappel visa en haut de la page quand un CTF sur place dans un pays à visa (France, Suisse…) commence dans 15 à 75 jours.
+- Un rappel quand les quals online d'un CTF à finale sur place commencent dans 14 jours ou moins : c'est l'étape qui donne accès à la finale.
 - Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place). Les événements ont des rappels (Apple Agenda, Thunderbird ; Google Agenda ignore les rappels d'un agenda abonné).
 - Un flux RSS (`feed.xml`) des CTF à venir, sur place d'abord : un lecteur RSS signale chaque nouveau CTF ajouté.
 - S'installe sur l'écran d'accueil du téléphone et s'ouvre sans réseau, avec la dernière version vue.
@@ -49,7 +50,7 @@ Pour garder la liste à jour : `scripts/stale.py` liste chaque jour les CTF term
 
 ## Résumé de la semaine (Telegram)
 
-`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les visas à demander, les CTF sur place des 2 prochains mois (avec l'aide au voyage quand il y en a) et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
+`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les visas à demander, les CTF sur place des 2 prochains mois (avec l'aide au voyage quand il y en a, et « à vérifier » pour ceux vus seulement sur CTFtime) et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
 
 Pour le recevoir chaque lundi sur Telegram :
 
