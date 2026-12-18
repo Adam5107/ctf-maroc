@@ -71,6 +71,15 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def has_keyword(title: str, kw: str) -> bool:
+    """Vrai si le mot-clé (déjà passé par norm) correspond à des mots entiers qui se suivent dans le titre :
+    « ectf » trouve « MITRE eCTF 2027 » mais pas « pothloe CTF 2026 », « blackhatmea » trouve « BlackHat MEA CTF »."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", title or "").encode("ascii", "ignore").decode().lower()
+    words = re.findall(r"[a-z0-9]+", t)
+    return any("".join(words[i:j]) == kw for i in range(len(words)) for j in range(i + 1, len(words) + 1))
+
+
 def ctftime_events() -> list[dict]:
     path = DATA / "ctftime.json"
     return json.loads(path.read_text(encoding="utf-8")).get("events", []) if path.exists() else []
@@ -89,7 +98,7 @@ def ctftime_matches(cur: list[dict], ctf: list[dict], window: int = 120) -> dict
         best = None
         for c in ctf:
             start = as_date(c.get("start"))
-            if not start or kw not in norm(c.get("title", "")):
+            if not start or not has_keyword(c.get("title", ""), kw):
                 continue
             gap = min(abs((date.fromisoformat(start) - r).days) for r in refs) if refs else 0
             if gap <= window and (best is None or gap < best[0]):

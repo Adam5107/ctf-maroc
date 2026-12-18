@@ -4,10 +4,10 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:mitre-ectf-2027@ctf-calendar-maroc
-DTSTAMP:20261218T162832Z
+DTSTAMP:20261218T163413Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270424
-SUMMARY:MITRE eCTF (CTF embarqué) (date estimée)
+SUMMARY:MITRE eCTF (CTF embarqué)
 LOCATION:Online
 DESCRIPTION:CTF sur tout un semestre : l'équipe conçoit un système embar
  qué sécurisé\, puis attaque ceux des autres équipes. MITRE envoie les 
@@ -21,12 +21,12 @@ DESCRIPTION:CTF sur tout un semestre : l'équipe conçoit un système embar
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:MITRE eCTF (CTF embarqué) (date estimée) dans 7 jours
+DESCRIPTION:MITRE eCTF (CTF embarqué) dans 7 jours
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mitre-ectf-2027-deadline@ctf-calendar-maroc
-DTSTAMP:20261218T162832Z
+DTSTAMP:20261218T163413Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Date limite d'inscription : MITRE eCTF (CTF embarqué)

@@ -259,6 +259,8 @@ def test_ctftime_keyword_merges_and_hints(tmp_path, monkeypatch):
     m = build.ctftime_matches(cur, ctf)
     assert set(m) == {"hackday"} and m["hackday"]["id"] == 1  # Securinets 2026 est trop loin de la fiche 2027
     assert build.norm("Insomni'hack 2027") == "insomnihack2027"
+    assert build.has_keyword("MITRE eCTF 2027", "ectf") and not build.has_keyword("pothloe CTF 2026", "ectf")
+    assert build.has_keyword("BlackHat MEA CTF Final", "blackhatmea") and build.has_keyword("404CTF 2027", "404ctf")
     assert validate.check([{"id": "x", "ctftime_keyword": "ab"}]) and any("ctftime_keyword" in x for x in validate.check([{"id": "x", "ctftime_keyword": "ab"}]))
     import stale
     rows = stale.announced(cur, ctf)

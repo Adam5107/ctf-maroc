@@ -336,7 +336,7 @@
   venue: ""
   start: 2027-01-20
   end: 2027-04-23
-  confirmed: false
+  confirmed: true
   checked: 2026-12-18
   reg_deadline: 2027-01-13
   reg_url: https://ectf.mitre.org/
