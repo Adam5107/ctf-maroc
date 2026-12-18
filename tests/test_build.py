@@ -221,3 +221,12 @@ def test_digest_marks_ctftime_onsite_abroad():
     text = digest.digest(ev, date(2027, 1, 1))
     assert "Meetup · Sur place · Dubai, Émirats arabes unis · vu sur CTFtime, à vérifier" in text
     assert "Rabat CTF · Sur place · Rabat, Maroc\n" in text
+
+
+def test_every_ctftime_country_has_a_region_on_the_site():
+    """Un pays traduit pour CTFtime doit tomber dans une région du filtre « Où » du site."""
+    import build
+    app = (Path(__file__).resolve().parent.parent / "site" / "app.js").read_text(encoding="utf-8")
+    region = app[app.index("const REGION"):app.index("const region")].lower()
+    for fr in set(build.COUNTRY_FR.values()) - {"Maroc"}:
+        assert f"'{fr.lower()}'" in region or f'"{fr.lower()}"' in region, fr

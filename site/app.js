@@ -17,10 +17,10 @@ const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMont
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 // Région d'un pays (noms en français, comme dans les données).
 const REGION = {
-  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', "côte d'ivoire", 'rwanda', 'kenya', 'nigeria'],
-  europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal'],
+  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', "côte d'ivoire", 'rwanda', 'kenya', 'nigeria', 'ghana', 'afrique du sud'],
+  europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal', 'pologne', 'autriche', 'république tchèque', 'grèce', 'suède', 'norvège', 'danemark', 'finlande', 'hongrie', 'bulgarie', 'croatie', 'luxembourg'],
   americas: ['états-unis', 'canada', 'brésil', 'mexique'],
-  asia: ['kazakhstan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan'],
+  asia: ['kazakhstan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan', 'malaisie', 'viêt nam', 'australie'],
 };
 const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';

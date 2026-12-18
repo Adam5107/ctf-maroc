@@ -22,7 +22,10 @@ VISA_NEEDED = {"france", "suisse", "switzerland", "roumanie", "romania", "allema
                "espagne", "spain", "pays-bas", "netherlands", "belgique", "belgium", "pologne", "poland",
                "japon", "japan", "égypte", "egypt", "états-unis", "usa", "united states", "royaume-uni", "uk",
                "united kingdom", "canada", "arabie saoudite", "saudi arabia", "émirats arabes unis", "uae",
-               "united arab emirates", "qatar", "jordanie", "jordan", "indonésie", "indonesia", "singapour", "singapore", "inde", "india", "chine", "china", "australie", "australia"}
+               "united arab emirates", "qatar", "jordanie", "jordan", "indonésie", "indonesia", "singapour", "singapore", "inde", "india", "chine", "china", "australie", "australia",
+               # Le reste de l'espace Schengen.
+               "portugal", "autriche", "république tchèque", "grèce", "suède", "norvège", "danemark",
+               "finlande", "hongrie", "bulgarie", "croatie", "luxembourg"}
 COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "egypt": "Égypte",
               "uae": "Émirats arabes unis", "united arab emirates": "Émirats arabes unis",
               "saudi arabia": "Arabie saoudite", "qatar": "Qatar", "jordan": "Jordanie",
@@ -32,7 +35,14 @@ COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "
               "usa": "États-Unis", "united states": "États-Unis", "india": "Inde",
               "south korea": "Corée du Sud", "korea": "Corée du Sud", "japan": "Japon",
               "singapore": "Singapour", "indonesia": "Indonésie", "turkey": "Turquie",
-              "senegal": "Sénégal", "ivory coast": "Côte d'Ivoire", "kenya": "Kenya", "kazakhstan": "Kazakhstan"}
+              "senegal": "Sénégal", "ivory coast": "Côte d'Ivoire", "kenya": "Kenya", "kazakhstan": "Kazakhstan",
+              "canada": "Canada", "poland": "Pologne", "portugal": "Portugal", "austria": "Autriche",
+              "czech republic": "République tchèque", "czechia": "République tchèque", "greece": "Grèce",
+              "sweden": "Suède", "norway": "Norvège", "denmark": "Danemark", "finland": "Finlande",
+              "hungary": "Hongrie", "bulgaria": "Bulgarie", "croatia": "Croatie", "luxembourg": "Luxembourg",
+              "brazil": "Brésil", "mexico": "Mexique", "china": "Chine", "taiwan": "Taïwan",
+              "malaysia": "Malaisie", "vietnam": "Viêt Nam", "australia": "Australie",
+              "nigeria": "Nigeria", "rwanda": "Rwanda", "ghana": "Ghana", "south africa": "Afrique du Sud"}
 
 
 def as_date(v) -> str | None:
