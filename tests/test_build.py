@@ -177,7 +177,7 @@ def test_digest_visa_and_place():
     text = digest.digest(ev, date(2027, 1, 1))
     assert "Visa à demander maintenant :\n- Lausanne CTF · Lausanne, Suisse · 5 févr. (date estimée)" in text
     assert "Tunis CTF ·" not in text.split("Visa à demander")[1].split("Sur place")[0]
-    assert "À confirmer, À confirmer" not in text and "Quals online · À confirmer (date estimée)" in text
+    assert "À confirmer, À confirmer" not in text and "Quals online · finale : lieu à confirmer (date estimée)" in text
     assert "- 20 janv. · Tunis CTF · Sur place · Tunis, Tunisie · aide au voyage" in text
 
 

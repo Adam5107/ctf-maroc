@@ -72,7 +72,8 @@ def digest(events: list[dict], today: date) -> str:
         steps = [("Quals online", d(e.get("quals_start"))), (main, d(e["start"]))]
         for what, x in steps:
             if x and today <= x <= today + timedelta(days=60):
-                onsite.append((x, f"- {jour(x)} · {e['name']} · {what} · {lieu(e)}{aide(e)}{est(e)}{non_verifie(e)}"))
+                ou = lieu(e) if what != "Quals online" else ("finale : lieu à confirmer" if lieu(e) in ("À confirmer", "lieu à confirmer") else f"finale à {lieu(e)}")
+                onsite.append((x, f"- {jour(x)} · {e['name']} · {what} · {ou}{aide(e)}{est(e)}{non_verifie(e)}"))
         start, end = d(e["start"]), d(e.get("end")) or d(e["start"])
         if start < today <= end:
             onsite.append((today, f"- En cours jusqu'au {jour(end)} · {e['name']} · {lieu(e)}{est(e)}"))
