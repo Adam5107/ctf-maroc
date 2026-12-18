@@ -65,6 +65,13 @@ function qualsSoon(list) {
     .sort((a, b) => a.quals_start.localeCompare(b.quals_start));
 }
 
+// « Mes CTF » en un seul fichier .ics : les fiches .ics des CTF suivis, fusionnées (quals, finale et date limite comprises).
+function mergeIcs(texts) {
+  const ev = texts.flatMap(t => String(t).replace(/\r\n/g, '\n').match(/BEGIN:VEVENT\n[\s\S]*?\nEND:VEVENT/g) || []);
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ctf-calendar-maroc//mes-ctf//FR', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Mes CTF',
+    ...ev.map(v => v.replace(/\n/g, '\r\n')), 'END:VCALENDAR', ''].join('\r\n');
+}
+
 let all = [], cityPick = '';
 
 // « Mes CTF » : les CTF suivis, gardés dans ce navigateur seulement.
@@ -73,6 +80,23 @@ const favs = new Set((() => { try { return JSON.parse(localStorage.getItem(FAV_K
 function toggleFav(id) {
   favs.has(id) ? favs.delete(id) : favs.add(id);
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch {}
+}
+
+function renderFavIcs() {
+  const b = $('fav-ics'), n = all.filter(e => favs.has(e.id)).length;
+  b.hidden = !n;
+  b.textContent = `Mes CTF (${n}) dans mon agenda (.ics)`;
+}
+async function downloadFavIcs() {
+  const ids = all.filter(e => favs.has(e.id)).map(e => e.id);
+  const texts = await Promise.all(ids.map(id => fetch(`ics/${encodeURIComponent(id)}.ics`).then(r => r.ok ? r.text() : '').catch(() => '')));
+  const ics = mergeIcs(texts);
+  if (!ics.includes('BEGIN:VEVENT')) return;
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics], {type: 'text/calendar'}));
+  a.download = 'mes-ctf.ics';
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
 function filtered() {
@@ -281,13 +305,15 @@ fetch('events.json').then(r => r.json()).then(d => {
   // Un lien #id vers un CTF terminé ou en ligne doit quand même l'afficher.
   const hash = decodeURIComponent(location.hash.slice(1)), target = all.find(e => e.id === hash);
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
-  render();
+  render(); renderFavIcs();
+  $('fav-ics').addEventListener('click', () => downloadFavIcs().catch(() => {}));
   if (target) document.getElementById(hash)?.scrollIntoView();
   for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('list').addEventListener('click', ev => {
     const b = ev.target.closest('[data-fav]'); if (!b) return;
     toggleFav(b.dataset.fav);
+    renderFavIcs();
     if ($('f-fav').checked) return render();
     const on = favs.has(b.dataset.fav);
     b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★ Suivi' : '☆ Suivre';

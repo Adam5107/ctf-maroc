@@ -196,3 +196,14 @@ test('rappel quals : finale sur place, quals online dans 14 jours au plus', () =
   ]).map(e => e.id);
   assert.deepEqual(got, ['c', 'a']);
 });
+
+test('« Mes CTF » en .ics : les VEVENT des fiches fusionnés dans un seul agenda', () => {
+  const mergeIcs = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return mergeIcs;')();
+  const one = id => `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nUID:${id}\r\nBEGIN:VALARM\r\nTRIGGER:-P3D\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n`;
+  const out = mergeIcs([one('a'), '', one('b')]);
+  assert.equal((out.match(/BEGIN:VEVENT/g) || []).length, 2);
+  assert.equal((out.match(/BEGIN:VCALENDAR/g) || []).length, 1);
+  assert.ok(out.includes('UID:a\r\nBEGIN:VALARM') && out.includes('UID:b'));
+  assert.ok(!/[^\r]\n/.test(out));
+  assert.ok(out.endsWith('END:VCALENDAR\r\n'));
+});
