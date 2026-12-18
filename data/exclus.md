@@ -19,6 +19,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | Hacklantique (IMT Atlantique, Rennes) | Réservé aux écoles de Bretagne et des régions voisines (règlement 2026). | 2026-12-17 |
 | CySec Qatar CTF (Doha) | Ouvert aux talents « de tout le Qatar » : quals online fin août, finale sur place en septembre. | 2026-12-17 |
 | School of Cyber Defense (GISEC, Dubaï) | Pour les étudiants des universités des Émirats, et c'est une étude de cas à présenter, pas un CTF. | 2026-12-18 |
+| Nullcon HackIM (Goa, Inde) | Le CTF est online (il apparaît via CTFtime) ; le prix est un billet pour la conférence à Goa, sans voyage payé, et l'Inde demande un visa. | 2026-12-18 |
 | PolyPwnCTF (Polytechnique Montréal) | CTF débutant d'une journée, loin et visa pour le Canada : le voyage ne vaut pas le coup. | 2026-12-18 |
 | CISPA Hackathon Championship (Europe, finale à Sarrebruck) | Hackathon IA et sécurité, pas un CTF, et réservé aux étudiants inscrits dans une université de l'UE. | 2026-12-18 |
 | Cyber Security Challenge Belgium (Bruxelles) | Pour les étudiants et jeunes de Belgique ; le règlement ne parle pas d'équipes étrangères. | 2026-12-18 |
