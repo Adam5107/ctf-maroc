@@ -29,3 +29,6 @@ Pas dans le calendrier pour l'instant, mais ça peut changer. Regarde de nouveau
 | Hackfest (SUP'COM, Tunis) | Pas d'édition annoncée depuis 2024 (quals online, puis 12 h sur place). À ajouter si une date sort. | 2026-12-17 |
 | CYTaC, Cyber Young Talents Africa Contest (Abidjan) | En 2026, tous les finalistes étaient en Côte d'Ivoire. Les organisateurs veulent l'ouvrir à toute l'Afrique francophone en 2027. | 2026-12-17 |
 | VianuCTF (Bucarest) | Organisé par un lycée, avec une catégorie Seniors (19 ans et plus). Finale le 23 janvier 2027 : vérifier si une équipe étrangère peut venir sur place. | 2026-12-18 |
+| CyberSphere CTF (Securinets, Hammamet) | CTF sur place de 12 h en avril 2024 ; aucune édition plus récente trouvée. | 2026-12-18 |
+| I-PROTECT (IEEE Tunisie, Hammamet) | Formation de 3 jours avec des défis et un CTF (22-24 mars 2026) ; le site ne dit pas si les étrangers peuvent venir. | 2026-12-18 |
+| DaVinciCTF (Pôle Léonard de Vinci, Paris) | CTF sur place d'une journée (18 équipes en 2026) ; pas de règles d'inscription publiées pour les autres écoles. | 2026-12-18 |
