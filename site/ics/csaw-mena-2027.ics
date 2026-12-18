@@ -4,14 +4,18 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:csaw-mena-2027@ctf-calendar-maroc
-DTSTAMP:20261218T002915Z
+DTSTAMP:20261218T003151Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
 SUMMARY:CSAW MENA (finale) (date estimée)
 LOCATION:Abu Dhabi\, Émirats arabes unis
 DESCRIPTION:Pour étudiants universitaires de la région MENA\, finale sur 
- place à NYU Abu Dhabi. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estim
- ée.\nhttps://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
+ place à NYU Abu Dhabi. Plusieurs épreuves au choix : CTF\, LLM CTF\, Hac
+ k My Robot (sécurité de robots\, 2e place 2026 pour une équipe tunisien
+ ne de l'INSAT)\, Cyber Reasoning\, sécurité quantique\, recherche appliq
+ uée. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée. La liste exact
+ e des pays éligibles est sur csaw.io.\nhttps://nyuad.nyu.edu/en/events/20
+ 26/november/csaw-2026.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D

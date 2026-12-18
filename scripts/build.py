@@ -202,7 +202,10 @@ def fold(line: str) -> str:
 def main() -> None:
     cur = curated()
     skip = {e["ctftime_id"] for e in cur if e.get("ctftime_id")}
-    for eid, c in ctftime_matches(cur, ctftime_events()).items():
+    matched = ctftime_matches(cur, ctftime_events())
+    if matched:
+        print("Annonces CTFtime fusionnées : " + ", ".join(f"{k} <- {v.get('title', '').strip()}" for k, v in matched.items()))
+    for eid, c in matched.items():
         skip.add(c.get("id"))
         e = next(x for x in cur if x["id"] == eid)
         if not e.get("confirmed"):

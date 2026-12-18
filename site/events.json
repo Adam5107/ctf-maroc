@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T00:29:15+00:00",
+ "built_at": "2026-12-18T00:31:51+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1282,8 +1282,8 @@
    "fees": "gratuit",
    "travel_covered": "unknown",
    "visa": "required",
-   "checked": "2026-12-17",
-   "notes": "Pour étudiants universitaires de la région MENA, finale sur place à NYU Abu Dhabi. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée.",
+   "checked": "2026-12-18",
+   "notes": "Pour étudiants universitaires de la région MENA, finale sur place à NYU Abu Dhabi. Plusieurs épreuves au choix : CTF, LLM CTF, Hack My Robot (sécurité de robots, 2e place 2026 pour une équipe tunisienne de l'INSAT), Cyber Reasoning, sécurité quantique, recherche appliquée. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée. La liste exacte des pays éligibles est sur csaw.io.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
