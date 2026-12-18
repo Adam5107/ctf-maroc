@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T18:40:47+00:00",
+ "built_at": "2026-12-18T19:10:20+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -929,6 +929,9 @@
   },
   {
    "id": "aisec-2027",
+   "style": [
+    "jeopardy"
+   ],
    "name": "AISEC CTF 2027: Secure the Dune",
    "organizer": "Club GCDSTE, ENSA Marrakech (AISEC, UCA)",
    "url": "https://aisec.uca.ma/ctf/index.html",
@@ -940,7 +943,7 @@
    "start": "2027-05-09",
    "end": "2027-05-09",
    "confirmed": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "reg_deadline": null,
    "reg_url": "https://discord.gg/swFVcu2Shx",
    "years": [
@@ -956,7 +959,7 @@
    "fees": "unknown",
    "travel_covered": "unknown",
    "visa": "none",
-   "notes": "20 hours on site, teams of up to 4. National competition; registration rules are not published yet. Registration will be announced on the AISEC Discord.",
+   "notes": "Jeopardy style. The main page says May 9, but the instructions page says Thursday May 6; check before you book travel. 20 hours on site, teams of up to 4. National competition; registration rules are not published yet. Registration will be announced on the AISEC Discord.",
    "quals_start": null,
    "quals_end": null,
    "origin": "list"
