@@ -4,46 +4,66 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:hackday-2027@ctf-calendar-maroc
-DTSTAMP:20261218T003151Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270328
-SUMMARY:Finale : HackDay (ESIEE Paris) (date estimée)
+DTSTAMP:20261218T153619Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+SUMMARY:Finale : HackDay (ESIEE Paris)
 LOCATION:Paris\, France
-DESCRIPTION:Réservé aux équipes d'étudiants. Dates estimées d'après 2
- 026 : quals online du 23 au 25 janvier\, 25 équipes en finale sur place 
- à ESIEE Paris les 27-28 mars. Jeopardy : crypto\, forensic\, hardware\, w
- eb\, stégano\, reverse. France : visa Schengen pour un Marocain.\nhttps:/
- /ctftime.org/ctf/1060
+DESCRIPTION:Dates 2027 annoncées sur le site : quals online du 29 au 31 ja
+ nvier (48 h\, départ 20 h)\, puis les 25 meilleures équipes en finale de
+  24 h sur place à ESIEE Paris les 12 et 13 mars\, avec conférences et st
+ ands le 12. Ouvert aux étudiants du supérieur (et aux lycéens)\, avec u
+ n justificatif de scolarité à envoyer avant le dimanche 24 janvier\, 23 
+ h 59. Le site ne dit pas si les équipes étrangères peuvent aller en fin
+ ale : demande aux organisateurs avant de t'inscrire. France : visa Schenge
+ n pour un Marocain.\nhttps://hackday.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : HackDay (ESIEE Paris) (date estimée) dans 14 jours
+DESCRIPTION:Finale : HackDay (ESIEE Paris) dans 14 jours
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : HackDay (ESIEE Paris) (date estimée) dans 3 jours
+DESCRIPTION:Finale : HackDay (ESIEE Paris) dans 3 jours
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hackday-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T003151Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270125
-SUMMARY:Quals online : HackDay (ESIEE Paris) (date estimée)
+DTSTAMP:20261218T153619Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Quals online : HackDay (ESIEE Paris)
 LOCATION:Online
-DESCRIPTION:https://ctftime.org/ctf/1060
+DESCRIPTION:https://hackday.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : HackDay (ESIEE Paris) (date estimée) dans 7 jou
- rs
+DESCRIPTION:Quals online : HackDay (ESIEE Paris) dans 7 jours
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : HackDay (ESIEE Paris) (date estimée) dans 1 jou
- r
+DESCRIPTION:Quals online : HackDay (ESIEE Paris) dans 1 jour
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackday-2027-deadline@ctf-calendar-maroc
+DTSTAMP:20261218T153619Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Date limite d'inscription : HackDay (ESIEE Paris)
+LOCATION:Paris\, France
+DESCRIPTION:https://hackday.fr/challenge/inscription/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Date limite d'inscription : HackDay (ESIEE Paris) dans 7 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Date limite d'inscription : HackDay (ESIEE Paris) dans 1 jour
 END:VALARM
 END:VEVENT
 END:VCALENDAR

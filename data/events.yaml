@@ -586,29 +586,29 @@
 - id: hackday-2027
   name: HackDay (ESIEE Paris)
   organizer: Étudiants d'ESIEE Paris
-  url: https://ctftime.org/ctf/1060
-  source: https://ctftime.org/event/3039
+  url: https://hackday.fr/
+  source: https://hackday.fr/
   ctftime_keyword: hackday
   format: hybrid
   city: Paris
   country: France
   venue: ESIEE Paris
-  quals_start: 2027-01-22
-  quals_end: 2027-01-24
-  start: 2027-03-26
-  end: 2027-03-27
-  confirmed: false
-  checked: 2026-12-17
-  reg_deadline: null
-  reg_url: null
+  quals_start: 2027-01-29
+  quals_end: 2027-01-31
+  start: 2027-03-12
+  end: 2027-03-13
+  confirmed: true
+  checked: 2026-12-18
+  reg_deadline: 2027-01-24
+  reg_url: https://hackday.fr/challenge/inscription/
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: intermediate
-  team: "équipe"
+  team: "4 à 6, plusieurs écoles possibles"
   fees: inconnu
   travel_covered: unknown
   visa: required
-  notes: "Réservé aux équipes d'étudiants. Dates estimées d'après 2026 : quals online du 23 au 25 janvier, 25 équipes en finale sur place à ESIEE Paris les 27-28 mars. Jeopardy : crypto, forensic, hardware, web, stégano, reverse. France : visa Schengen pour un Marocain."
+  notes: "Dates 2027 annoncées sur le site : quals online du 29 au 31 janvier (48 h, départ 20 h), puis les 25 meilleures équipes en finale de 24 h sur place à ESIEE Paris les 12 et 13 mars, avec conférences et stands le 12. Ouvert aux étudiants du supérieur (et aux lycéens), avec un justificatif de scolarité à envoyer avant le dimanche 24 janvier, 23 h 59. Le site ne dit pas si les équipes étrangères peuvent aller en finale : demande aux organisateurs avant de t'inscrire. France : visa Schengen pour un Marocain."
 
 - id: greyctf-2027
   name: Grey Cat The Flag (NUS Greyhats)
