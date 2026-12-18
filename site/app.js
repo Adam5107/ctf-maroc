@@ -219,7 +219,10 @@ function share(e) {
 
 function where(e) {
   if (e.format === 'online') return 'Online';
-  return [...new Set([e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(x => x && !tba(x)))].map(esc).join(' · ') || 'Place to be announced';
+  const lc = x => String(x || '').toLowerCase();
+  // CTFtime venues often repeat the city ("Bucharest, Romania"): keep only a real venue name.
+  const venue = e.venue && ![e.city, e.country].some(x => x && lc(e.venue).includes(lc(x))) && !/^(uae|usa|uk)\b/i.test(e.venue) ? e.venue : '';
+  return [...new Set([venue, e.city, e.country].filter(x => x && !tba(x)))].map(esc).join(' · ') || 'Place to be announced';
 }
 
 function card(e) {

@@ -295,4 +295,7 @@ test('place names: TBA is hidden', () => {
   assert.equal(where({format: 'onsite', city: 'TBA', country: 'TBA', venue: 'Venue to be announced'}), 'Place to be announced');
   assert.equal(where({format: 'onsite', city: 'Dakhla', country: 'Morocco', venue: 'Venue to be announced'}), 'Dakhla · Morocco');
   assert.equal(where({format: 'online'}), 'Online');
+  assert.equal(where({format: 'onsite', city: 'Bucharest', country: 'Romania', venue: 'Bucharest, Romania'}), 'Bucharest · Romania');
+  assert.equal(where({format: 'onsite', city: 'Dubai', country: 'United Arab Emirates', venue: 'UAE, Dubai'}), 'Dubai · United Arab Emirates');
+  assert.equal(where({format: 'onsite', city: 'Rabat', country: 'Morocco', venue: 'ENSIAS'}), 'ENSIAS · Rabat · Morocco');
 });
