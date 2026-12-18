@@ -1,4 +1,4 @@
-CTF de la semaine — 17 déc. 2026
+CTF de la semaine — 18 déc. 2026
 
 Visa à demander maintenant :
 - Insomni'hack CTF · Lausanne, Suisse · 5 févr. (date estimée)
@@ -12,10 +12,10 @@ Sur place, dans les 2 mois :
 - 13 févr. · C2C CTF (Country-to-Country, INCS-CoE) · Quals online · À confirmer · aide au voyage (date estimée)
 
 Online, dans les 2 semaines :
-- 17 déc. · BSides Algiers 2026
 - 19 déc. · BackdoorCTF 2026
 - 19 déc. · Cyber Ninja CTF 2026 - BLACKOUT
 - 20 déc. · Sherlock'd CTF 2026 Qualifiers
 - 26 déc. · idktheCTF 2026
+- 27 déc. · ASIS CTF Finals 2026
 
 Tout le calendrier : https://adam5107.github.io/ctf-maroc/

@@ -175,3 +175,11 @@ test('hors ligne : les fichiers du service worker et les icônes du manifeste ex
   const man = JSON.parse(fs.readFileSync(path.join(site, 'manifest.webmanifest'), 'utf8'));
   for (const i of man.icons) assert.ok(fs.existsSync(path.join(site, i.src)), i.src);
 });
+
+test('impression : la liste reste, les filtres et les boutons partent', () => {
+  const css = fs.readFileSync(path.join(__dirname, '..', 'site', 'style.css'), 'utf8');
+  const print = css.slice(css.indexOf('@media print'));
+  assert.ok(print.length > 20);
+  for (const sel of ['.filters', '.star', '.cal', '.guide']) assert.ok(print.includes(sel), sel);
+  assert.ok(!/\.ev\{[^}]*display:none/.test(print));
+});
