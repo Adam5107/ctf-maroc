@@ -364,7 +364,7 @@ function eventsLd(list) {
   return {'@context': 'https://schema.org', '@graph': graph};
 }
 
-fetch('events.json').then(r => r.json()).then(d => {
+fetch('events.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Data updated ${new Date(d.built_at).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'})}.`;
   renderNext(); renderStats(); fillCities();
