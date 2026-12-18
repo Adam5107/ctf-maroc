@@ -8,6 +8,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | GITEX Africa HackMasters (Marrakech) | Pour les professionnels ; le CTF de 2023 était online. | 2026-12-17 |
 | Cyber Games Marrakech | Pour la police et les professionnels. | 2026-12-17 |
 | Standoff Cyberbattle (Rabat) | Équipes sélectionnées (DGSSI, universités choisies), pas d'inscription ouverte. | 2026-12-17 |
+| Morocco Cybersecurity Week (DGSSI, Rabat) | Semaine pour décideurs et professionnels (octobre 2026) : exercice ITU entre pays, pas de CTF étudiant annoncé. | 2026-12-18 |
 | Olympiade marocaine de cybersécurité (Maroc Cyber) | Pour les lycéens, pas les étudiants. | 2026-12-17 |
 | ICO Tunisie | Pour les lycéens. | 2026-12-17 |
 | MCTF (Alger) | Équipes sélectionnées seulement, et visa pour l'Algérie. | 2026-12-17 |
