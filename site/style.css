@@ -83,10 +83,10 @@ code{font:500 .9em var(--mono);background:var(--surface-2);border:1px solid var(
 /* Hero */
 .hero{padding:40px 0 28px;background:radial-gradient(900px 380px at 12% -10%,var(--accent-soft),transparent 70%)}
 .hero-grid{display:grid;gap:28px}
-.hero h1{font-size:clamp(32px,6.2vw,54px);font-weight:800;letter-spacing:-.035em;max-width:14ch}
+.hero h1{font-size:clamp(32px,6vw,46px);font-weight:800;letter-spacing:-.035em;max-width:14ch}
 .hl{color:var(--accent)}
 .lead{margin:14px 0 0;color:var(--muted);font-size:17px;max-width:54ch}
-@media (min-width:960px){.hero{padding:64px 0 44px}.hero-grid{grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}}
+@media (min-width:960px){.hero{padding:40px 0 24px}.hero-grid{grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}}
 
 /* Next on-site CTF */
 .next{padding:22px;box-shadow:var(--shadow-lg)}
