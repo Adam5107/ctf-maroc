@@ -247,3 +247,10 @@ test('annonce CTFtime sur une fiche estimée', () => {
   assert.equal(ctftimeHint({confirmed: false}), '');
   assert.doesNotMatch(ctftimeHint({confirmed: false, ctftime_hint: {...h, url: 'javascript:x'}}), /href/);
 });
+
+test('liste des dates limites : à venir seulement, la plus proche d\'abord', () => {
+  const fn = src.slice(src.indexOf('function deadlines'), src.indexOf('function renderAlerts'));
+  const deadlines = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + fn + ';return deadlines;')();
+  const ev = [{id: 'a', reg_deadline: day(30)}, {id: 'b', reg_deadline: day(-2)}, {id: 'c', reg_deadline: day(3)}, {id: 'd'}];
+  assert.deepEqual(deadlines(ev).map(e => e.id), ['c', 'a']);
+});

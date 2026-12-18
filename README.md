@@ -18,6 +18,7 @@ Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF o
 - Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
 - Un rappel visa en haut de la page quand un CTF sur place dans un pays à visa (France, Suisse…) commence dans 15 à 75 jours.
 - Sur chaque CTF dans l'espace Schengen, les dates entre lesquelles déposer la demande de visa (de 6 mois à 15 jours avant).
+- En haut de la page, la liste de toutes les dates limites d'inscription à venir, la plus proche d'abord, avec le lien pour s'inscrire.
 - Un rappel quand les quals online d'un CTF à finale sur place commencent dans 14 jours ou moins : c'est l'étape qui donne accès à la finale.
 - Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place). Les événements ont des rappels (Apple Agenda, Thunderbird ; Google Agenda ignore les rappels d'un agenda abonné).
 - Un flux RSS (`feed.xml`) des CTF à venir, sur place d'abord : un lecteur RSS signale chaque nouveau CTF ajouté.
