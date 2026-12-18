@@ -4,7 +4,7 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027@ctf-calendar-maroc
-DTSTAMP:20261218T162059Z
+DTSTAMP:20261218T162307Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270710
 SUMMARY:Finale : HackTheon Sejong (universitaires) (date estimée)
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T162059Z
+DTSTAMP:20261218T162307Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Quals online : HackTheon Sejong (universitaires) (date estimée)
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027-deadline@ctf-calendar-maroc
-DTSTAMP:20261218T162059Z
+DTSTAMP:20261218T162307Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Date limite d'inscription : HackTheon Sejong (universitaires)
