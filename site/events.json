@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:19:01+00:00",
+ "built_at": "2026-12-18T16:20:22+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1293,6 +1293,40 @@
    "travel_covered": "partial",
    "visa": "unknown",
    "notes": "Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026).",
+   "origin": "liste"
+  },
+  {
+   "id": "teknofest-hackmasters-2027",
+   "name": "TEKNOFEST HackMasters",
+   "organizer": "TEKNOFEST (Turquie)",
+   "url": "https://teknofest.org/en/competitions/hackmasters/",
+   "source": "https://teknofest.org/en/competitions/hackmasters/",
+   "format": "hybrid",
+   "city": "À confirmer",
+   "country": "Turquie",
+   "venue": "Finale pendant TEKNOFEST (ville selon l'année)",
+   "quals_start": "2027-08-01",
+   "quals_end": "2027-08-31",
+   "start": "2027-09-15",
+   "end": "2027-09-19",
+   "confirmed": false,
+   "checked": "2026-12-18",
+   "reg_deadline": "2027-05-31",
+   "reg_url": null,
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "students_any",
+   "level": "intermediate",
+   "team": "2 à 4",
+   "fees": "gratuit",
+   "travel_covered": "partial",
+   "visa": "unknown",
+   "notes": "Ouvert aux lycéens, étudiants et jeunes diplômés de Turquie et de l'étranger. Demi-finale online (CTF Jeopardy), puis finale sur place avec des scénarios d'incident. Les finalistes ont une aide pour le transport et le logement. Attention : les épreuves se font en turc. 2025 : candidatures jusqu'au 31 mai, demi-finale en août, finale en septembre à TEKNOFEST Istanbul. Dates 2027 estimées. Visa pour la Turquie : les sources ne sont pas d'accord (e-visa ou sans visa), vérifie sur le site officiel turc avant de partir.",
    "origin": "liste"
   },
   {

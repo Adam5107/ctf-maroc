@@ -687,6 +687,32 @@
   visa: required
   notes: "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Singapour : e-visa à demander avant le départ (d'après passportindex.org, décembre 2026)."
 
+- id: teknofest-hackmasters-2027
+  name: TEKNOFEST HackMasters
+  organizer: TEKNOFEST (Turquie)
+  url: https://teknofest.org/en/competitions/hackmasters/
+  source: https://teknofest.org/en/competitions/hackmasters/
+  format: hybrid
+  city: À confirmer
+  country: Turquie
+  venue: Finale pendant TEKNOFEST (ville selon l'année)
+  quals_start: 2027-08-01
+  quals_end: 2027-08-31
+  start: 2027-09-15
+  end: 2027-09-19
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: 2027-05-31
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: students_any
+  level: intermediate
+  team: "2 à 4"
+  fees: gratuit
+  travel_covered: partial
+  visa: unknown
+  notes: "Ouvert aux lycéens, étudiants et jeunes diplômés de Turquie et de l'étranger. Demi-finale online (CTF Jeopardy), puis finale sur place avec des scénarios d'incident. Les finalistes ont une aide pour le transport et le logement. Attention : les épreuves se font en turc. 2025 : candidatures jusqu'au 31 mai, demi-finale en août, finale en septembre à TEKNOFEST Istanbul. Dates 2027 estimées. Visa pour la Turquie : les sources ne sont pas d'accord (e-visa ou sans visa), vérifie sur le site officiel turc avant de partir."
+
 - id: cptc-13
   name: CPTC (Collegiate Penetration Testing Competition)
   organizer: RIT (Rochester Institute of Technology)
