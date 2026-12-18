@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 FONTS = Path("/usr/share/fonts/opentype/inter")
 OUT = Path(__file__).resolve().parent.parent / "site" / "og.png"
-BG, CARD, INK, ACCENT, MUTED, TEAL = "#0b0f19", "#121826", "#e7eaf3", "#818cf8", "#9aa4ba", "#5eead4"
+BG, CARD, INK, ACCENT, MUTED, TEAL = "#03071e", "#0b0f2a", "#f4f1ea", "#f48c06", "#a7a9c3", "#ffba08"
 
 
 def font(name, size):
@@ -19,7 +19,7 @@ def main():
     img = Image.new("RGB", (1200, 630), BG)
     d = ImageDraw.Draw(img)
     # Logo: rounded square with a flag, as in favicon.svg.
-    d.rounded_rectangle([80, 80, 160, 160], radius=18, fill="#4f46e5")
+    d.rounded_rectangle([80, 80, 160, 160], radius=18, fill="#e85d04")
     d.line([(107, 100), (107, 140)], fill="white", width=7)
     d.polygon([(110, 102), (138, 102), (131, 112), (138, 122), (110, 122)], fill="white")
     d.text((184, 92), "FlagMap", font=font("Inter-Bold.otf", 46), fill=INK)
@@ -29,7 +29,7 @@ def main():
     x = 84
     for label in ("Qualifiers", "Deadlines", "Visa notes", "Calendar feed"):
         w = d.textlength(label, font=font("Inter-SemiBold.otf", 26)) + 36
-        d.rounded_rectangle([x, 516, x + w, 562], radius=12, fill=CARD, outline="#232d43", width=2)
+        d.rounded_rectangle([x, 516, x + w, 562], radius=12, fill=CARD, outline="#1f2548", width=2)
         d.text((x + 18, 524), label, font=font("Inter-SemiBold.otf", 26), fill=TEAL)
         x += w + 14
     img.save(OUT, optimize=True)

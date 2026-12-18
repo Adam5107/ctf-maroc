@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-BG, FG = "#4f46e5", "#ffffff"
+BG, FG = "#e85d04", "#ffffff"
 
 
 def icon(size: int, maskable: bool) -> Image.Image:
