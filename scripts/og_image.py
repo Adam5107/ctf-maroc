@@ -1,11 +1,11 @@
-"""Image d'aperçu (1200x630) affichée quand on partage le site sur WhatsApp, LinkedIn…
-Usage : python3 scripts/og_image.py  (nécessite Pillow : pip install pillow)"""
+"""Preview image (1200x630) shown when the site is shared on WhatsApp, LinkedIn...
+Usage: python3 scripts/og_image.py  (needs Pillow: pip install pillow)"""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 FONTS = Path("/usr/share/fonts/opentype/inter")
 OUT = Path(__file__).resolve().parent.parent / "site" / "og.png"
-SAND, INK, RED, MUTED = "#f4ead8", "#1b1410", "#b3202a", "#6b5a4a"
+BG, CARD, INK, ACCENT, MUTED, TEAL = "#0b0f19", "#121826", "#e7eaf3", "#818cf8", "#9aa4ba", "#5eead4"
 
 
 def font(name, size):
@@ -16,16 +16,24 @@ def font(name, size):
 
 
 def main():
-    img = Image.new("RGB", (1200, 630), SAND)
+    img = Image.new("RGB", (1200, 630), BG)
     d = ImageDraw.Draw(img)
-    for i in range(3):  # bandes rouges
-        d.rectangle([0, 60 + i * 34, 1200, 72 + i * 34], fill=RED)
-    d.text((80, 210), "CTF Maroc", font=font("InterDisplay-Black.otf", 132), fill=INK)
-    d.text((84, 370), "Les CTF où tu peux aller, au Maroc et ailleurs", font=font("Inter-SemiBold.otf", 44), fill=INK)
-    d.text((84, 440), "Sur place et online · étudiants de la 1re à la 5e année", font=font("Inter-Medium.otf", 34), fill=MUTED)
-    d.text((84, 520), "Dates, quals, inscriptions, visa · flux Google Agenda", font=font("Inter-Medium.otf", 30), fill=MUTED)
+    # Logo: rounded square with a flag, as in favicon.svg.
+    d.rounded_rectangle([80, 80, 160, 160], radius=18, fill="#4f46e5")
+    d.line([(107, 100), (107, 140)], fill="white", width=7)
+    d.polygon([(110, 102), (138, 102), (131, 112), (138, 122), (110, 122)], fill="white")
+    d.text((184, 92), "CTF Morocco", font=font("Inter-Bold.otf", 46), fill=INK)
+    d.text((80, 220), "Find CTFs you can", font=font("InterDisplay-Black.otf", 84), fill=INK)
+    d.text((80, 318), "actually attend.", font=font("InterDisplay-Black.otf", 84), fill=ACCENT)
+    d.text((84, 450), "On-site in Morocco and abroad, plus online · for university students", font=font("Inter-Medium.otf", 30), fill=MUTED)
+    x = 84
+    for label in ("Qualifiers", "Deadlines", "Visa notes", "Calendar feed"):
+        w = d.textlength(label, font=font("Inter-SemiBold.otf", 26)) + 36
+        d.rounded_rectangle([x, 516, x + w, 562], radius=12, fill=CARD, outline="#232d43", width=2)
+        d.text((x + 18, 524), label, font=font("Inter-SemiBold.otf", 26), fill=TEAL)
+        x += w + 14
     img.save(OUT, optimize=True)
-    print(f"{OUT} ({OUT.stat().st_size // 1024} Ko)")
+    print(f"{OUT} ({OUT.stat().st_size // 1024} KB)")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
-"""Récupère les CTF à venir sur l'API CTFtime et les écrit dans data/ctftime.json.
+"""Fetches upcoming CTFs from the CTFtime API and writes them to data/ctftime.json.
 
-Usage : python scripts/fetch_ctftime.py [--days 180]
-En cas d'erreur réseau, le fichier existant est gardé tel quel.
+Usage: python scripts/fetch_ctftime.py [--days 180]
+On a network error, the existing file is kept as is.
 """
 import argparse
 import json
@@ -31,12 +31,12 @@ def main() -> int:
     args = ap.parse_args()
     try:
         events = fetch(args.days)
-    except Exception as exc:  # garde l'ancien fichier
-        print(f"CTFtime indisponible, fichier gardé : {exc}", file=sys.stderr)
+    except Exception as exc:  # keep the old file
+        print(f"CTFtime unavailable, file kept: {exc}", file=sys.stderr)
         return 0
     payload = {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(events)} events CTFtime écrits dans {OUT.name}")
+    print(f"{len(events)} CTFtime events written to {OUT.name}")
     return 0
 
 

@@ -1,32 +1,31 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:teknofest-hackmasters-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270920
-SUMMARY:Finale : TEKNOFEST HackMasters (date estimée)
-LOCATION:À confirmer\, Turquie
-DESCRIPTION:Ouvert aux lycéens\, étudiants et jeunes diplômés de Turqui
- e et de l'étranger. Demi-finale online (CTF Jeopardy)\, puis finale sur p
- lace avec des scénarios d'incident. Les finalistes ont une aide pour le t
- ransport et le logement. Attention : les épreuves se font en turc. 2025 :
-  candidatures jusqu'au 31 mai\, demi-finale en août\, finale en septembre
-  à TEKNOFEST Istanbul. Dates 2027 estimées. Pas de visa pour un Marocain
-  jusqu'à 90 jours (ministère turc des Affaires étrangères\, décembre 
- 2026) \; passeport valide au moins 6 mois conseillé.\nhttps://teknofest.o
- rg/en/competitions/hackmasters/
+SUMMARY:Final: TEKNOFEST HackMasters (estimated date)
+LOCATION:TBA\, Turkey
+DESCRIPTION:Open to high school students\, university students and recent g
+ raduates from Turkey and abroad. Online semi-final (Jeopardy CTF)\, then a
+ n on-site final with incident scenarios. Finalists get help with travel an
+ d accommodation. Note: the challenges are in Turkish. 2025: applications u
+ ntil May 31\, semi-final in August\, final in September at TEKNOFEST Istan
+ bul. 2027 dates estimated. No visa for Moroccans up to 90 days (Turkish Mi
+ nistry of Foreign Affairs\, December 2026)\; a passport valid for at least
+  6 months is advised.\nhttps://teknofest.org/en/competitions/hackmasters/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : TEKNOFEST HackMasters (date estimée) dans 14 jours
+DESCRIPTION:Final: TEKNOFEST HackMasters (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : TEKNOFEST HackMasters (date estimée) dans 3 jours
+DESCRIPTION:Final: TEKNOFEST HackMasters (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -34,20 +33,18 @@ UID:teknofest-hackmasters-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270901
-SUMMARY:Quals online : TEKNOFEST HackMasters (date estimée)
+SUMMARY:Online quals: TEKNOFEST HackMasters (estimated date)
 LOCATION:Online
 DESCRIPTION:https://teknofest.org/en/competitions/hackmasters/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : TEKNOFEST HackMasters (date estimée) dans 7 jou
- rs
+DESCRIPTION:Online quals: TEKNOFEST HackMasters (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : TEKNOFEST HackMasters (date estimée) dans 1 jou
- r
+DESCRIPTION:Online quals: TEKNOFEST HackMasters (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -55,18 +52,18 @@ UID:teknofest-hackmasters-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-SUMMARY:Date limite d'inscription : TEKNOFEST HackMasters
-LOCATION:À confirmer\, Turquie
+SUMMARY:Registration deadline: TEKNOFEST HackMasters
+LOCATION:TBA\, Turkey
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : TEKNOFEST HackMasters dans 7 jours
+DESCRIPTION:Registration deadline: TEKNOFEST HackMasters in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : TEKNOFEST HackMasters dans 1 jour
+DESCRIPTION:Registration deadline: TEKNOFEST HackMasters in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

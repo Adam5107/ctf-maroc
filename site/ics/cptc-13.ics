@@ -1,32 +1,32 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cptc-13@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20280113
 DTEND;VALUE=DATE:20280116
-SUMMARY:Finale : CPTC (Collegiate Penetration Testing Competition) (date es
- timée)
-LOCATION:Rochester\, États-Unis
-DESCRIPTION:Pas un CTF classique : un vrai test d'intrusion avec rapport et
-  présentation devant un jury. L'université inscrit une équipe de 3 à 6
-  étudiants avec au moins un coach. Qualif en ligne dès septembre\, puis 
- régionale Moyen-Orient\, Afrique et Europe (25 oct. 2025\, organisée par
-  RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT
-  en janvier. Dates estimées. États-Unis : visa requis.\nhttps://cp.tc/
+SUMMARY:Final: CPTC (Collegiate Penetration Testing Competition) (estimated
+  date)
+LOCATION:Rochester\, United States
+DESCRIPTION:Not a classic CTF: a real penetration test with a report and a 
+ presentation to a jury. Your university registers a team of 3 to 6 student
+ s with at least one coach. Online qualifier from September\, then the Midd
+ le East\, Africa and Europe regional (Oct 25\, 2025\, run by RIT Dubai and
+  the University of Jordan). The winner goes to the final at RIT in January
+ . Dates estimated. United States: visa required.\nhttps://cp.tc/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
- e estimée) dans 14 jours
+DESCRIPTION:Final: CPTC (Collegiate Penetration Testing Competition) (estim
+ ated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
- e estimée) dans 3 jours
+DESCRIPTION:Final: CPTC (Collegiate Penetration Testing Competition) (estim
+ ated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -34,21 +34,21 @@ UID:cptc-13-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271025
-SUMMARY:Quals online : CPTC (Collegiate Penetration Testing Competition) (d
- ate estimée)
+SUMMARY:Online quals: CPTC (Collegiate Penetration Testing Competition) (es
+ timated date)
 LOCATION:Online
 DESCRIPTION:https://cp.tc/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
- ) (date estimée) dans 7 jours
+DESCRIPTION:Online quals: CPTC (Collegiate Penetration Testing Competition)
+  (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
- ) (date estimée) dans 1 jour
+DESCRIPTION:Online quals: CPTC (Collegiate Penetration Testing Competition)
+  (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,22 +1,22 @@
-CTF de la semaine — 18 déc. 2026
+CTFs this week, Dec 18, 2026
 
-Visa à demander maintenant :
-- Insomni'hack CTF · Lausanne, Suisse · 5 févr. (date estimée)
-- SECCON CTF 15 (finale internationale) · Tokyo, Japon · 20 févr., si ton équipe se qualifie (date estimée)
+Apply for your visa now:
+- Insomni'hack CTF · Lausanne, Switzerland · Feb 5 (estimated date)
+- SECCON CTF 15 (international final) · Tokyo, Japan · Feb 20, if your team qualifies (estimated date)
 
-Sur place, dans les 2 mois :
-- 18 déc. · Root the Night: OffSec Dubai Chapter CTF 2026 · Sur place · Dubai, Émirats arabes unis · vu sur CTFtime, à vérifier
-- 19 déc. · Securinets CTF Finals 2026 · Finale · Tunis, Tunisie · aide au voyage
-- 29 janv. · HackDay (ESIEE Paris) · Quals online · finale à Paris, France
-- 5 févr. · Insomni'hack CTF · Sur place · Lausanne, Suisse (date estimée)
-- 11 févr. · CAU CTF (Central Asian University) · Quals online · finale à Tachkent, Ouzbékistan (date estimée)
-- 13 févr. · C2C CTF (Country-to-Country, INCS-CoE) · Quals online · finale : lieu à confirmer · aide au voyage (date estimée)
+On-site, next 2 months:
+- Dec 18 · Root the Night: OffSec Dubai Chapter CTF 2026 · On-site · Dubai, United Arab Emirates · seen on CTFtime, check it
+- Dec 19 · Securinets CTF Finals 2026 · Final · Tunis, Tunisia · travel help
+- Jan 29 · HackDay (ESIEE Paris) · Online quals · final in Paris, France
+- Feb 5 · Insomni'hack CTF · On-site · Lausanne, Switzerland (estimated date)
+- Feb 11 · CAU CTF (Central Asian University) · Online quals · final in Tashkent, Uzbekistan (estimated date)
+- Feb 13 · C2C CTF (Country-to-Country, INCS-CoE) · Online quals · final: place TBA · travel help (estimated date)
 
-Online, dans les 2 semaines :
-- 19 déc. · BackdoorCTF 2026
-- 19 déc. · Cyber Ninja CTF 2026 - BLACKOUT
-- 20 déc. · Sherlock'd CTF 2026 Qualifiers
-- 26 déc. · idktheCTF 2026
-- 27 déc. · ASIS CTF Finals 2026
+Online, next 2 weeks:
+- Dec 19 · BackdoorCTF 2026
+- Dec 19 · Cyber Ninja CTF 2026 - BLACKOUT
+- Dec 20 · Sherlock'd CTF 2026 Qualifiers
+- Dec 26 · idktheCTF 2026
+- Dec 27 · ASIS CTF Finals 2026
 
-Tout le calendrier : https://adam5107.github.io/ctf-maroc/
+Full calendar: https://adam5107.github.io/ctf-maroc/

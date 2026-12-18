@@ -1,105 +1,118 @@
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-const LEVEL = {beginner:'Débutant', intermediate:'Intermédiaire', advanced:'Avancé'};
-const ELIG = {open:'Ouvert à tous', students_morocco:'Étudiants au Maroc', academic_email:'Email universitaire', students_any:'Étudiants (toutes nationalités)', uni_registered:'Université inscrite', qualified:'Sur qualification'};
-const FORMAT = {onsite:'Sur place', hybrid:'Quals online + finale sur place', online:'Online'};
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const LEVEL = {beginner:'Beginner', intermediate:'Intermediate', advanced:'Advanced'};
+const ELIG = {open:'Open to all', students_morocco:'Students in Morocco', academic_email:'University email', students_any:'Students, any country', uni_registered:'Registered universities', qualified:'By qualification'};
+const FORMAT = {onsite:'On-site', hybrid:'Online quals + on-site final', online:'Online'};
 const DAY = 86400000;
 
-// Aujourd'hui en date locale (pas toISOString).
+// Today as a local date (not toISOString).
 const now = new Date();
 const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const parse = s => { if (!s) return null; const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const days = (a, b) => Math.round((b - a) / DAY);
-const fmt = d => { const x = parse(d); return `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`; };
-// Minuscules sans accents, pour la recherche.
+const fmt = d => { const x = parse(d); return `${MONTHS[x.getMonth()]} ${x.getDate()}, ${x.getFullYear()}`; };
+const short = d => `${MONTHS[d.getMonth()].slice(0, 3)} ${d.getDate()}`;
+const inDays = n => n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`;
+// Lowercase without accents, for search.
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-// Région d'un pays (noms en français, comme dans les données).
+// Region of a country (English names, as in the data).
 const REGION = {
-  mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', "côte d'ivoire", 'rwanda', 'kenya', 'nigeria', 'ghana', 'afrique du sud'],
-  europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal', 'pologne', 'autriche', 'république tchèque', 'grèce', 'suède', 'norvège', 'danemark', 'finlande', 'hongrie', 'bulgarie', 'croatie', 'luxembourg'],
-  americas: ['états-unis', 'canada', 'brésil', 'mexique'],
-  asia: ['kazakhstan', 'ouzbékistan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan', 'malaisie', 'viêt nam', 'australie'],
+  mena: ['tunisia', 'algeria', 'egypt', 'united arab emirates', 'saudi arabia', 'qatar', 'jordan', 'senegal', "côte d'ivoire", 'ivory coast', 'rwanda', 'kenya', 'nigeria', 'ghana', 'south africa', 'oman', 'bahrain', 'kuwait', 'lebanon'],
+  europe: ['france', 'spain', 'germany', 'italy', 'romania', 'netherlands', 'belgium', 'switzerland', 'united kingdom', 'portugal', 'poland', 'austria', 'czech republic', 'czechia', 'greece', 'sweden', 'norway', 'denmark', 'finland', 'hungary', 'bulgaria', 'croatia', 'luxembourg', 'malta', 'ireland', 'estonia', 'latvia', 'lithuania', 'slovenia', 'slovakia', 'serbia'],
+  americas: ['united states', 'canada', 'brazil', 'mexico', 'argentina', 'chile'],
+  asia: ['kazakhstan', 'uzbekistan', 'south korea', 'japan', 'singapore', 'india', 'indonesia', 'turkey', 'china', 'taiwan', 'malaysia', 'vietnam', 'australia', 'hong kong', 'thailand', 'philippines'],
 };
 const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
-const isMa = e => (e.country || '').toLowerCase() === 'maroc';
-// Espace Schengen : la demande de visa se dépose au plus tôt 6 mois et au plus tard 15 jours avant le départ.
-const SCHENGEN = ['france', 'suisse', 'roumanie', 'allemagne', 'italie', 'espagne', 'pays-bas', 'belgique', 'portugal', 'pologne', 'autriche', 'grèce', 'suède', 'norvège', 'danemark', 'finlande', 'république tchèque', 'hongrie', 'bulgarie', 'croatie', 'luxembourg'];
+const isMa = e => (e.country || '').toLowerCase() === 'morocco';
+const tba = s => /\b(tba|to be announced)\b/i.test(String(s || ''));
+// Schengen area: apply no earlier than 6 months and no later than 15 days before you leave.
+const SCHENGEN = ['france', 'switzerland', 'romania', 'germany', 'italy', 'spain', 'netherlands', 'belgium', 'portugal', 'poland', 'austria', 'greece', 'sweden', 'norway', 'denmark', 'finland', 'czech republic', 'czechia', 'hungary', 'bulgaria', 'croatia', 'luxembourg', 'malta', 'estonia', 'latvia', 'lithuania', 'slovenia', 'slovakia'];
 function schengenWindow(e) {
   if (e.format === 'online' || e.final_tbd || e.visa !== 'required' || !SCHENGEN.includes((e.country || '').toLowerCase())) return null;
   const s = parse(e.start), from = new Date(s.getFullYear(), s.getMonth() - 6, s.getDate()), to = new Date(s.getFullYear(), s.getMonth(), s.getDate() - 15);
-  const f = d => `${d.getDate()} ${MONTHS[d.getMonth()]}${d.getFullYear() !== s.getFullYear() ? ' ' + d.getFullYear() : ''}`;
-  return {from, to, text: `Visa Schengen : dépose la demande entre le ${f(from)} et le ${f(to)}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}.`};
+  const f = d => `${MONTHS[d.getMonth()]} ${d.getDate()}${d.getFullYear() !== s.getFullYear() ? ', ' + d.getFullYear() : ''}`;
+  return {from, to, text: `Schengen visa: apply between ${f(from)} and ${f(to)}${e.quals_start || e.eligibility === 'qualified' ? ', if your team qualifies' : ''}.`};
 }
 
-// Date estimée dans la liste mais CTFtime a déjà une annonce qui ressemble (ajoutée par build.py).
+// Estimated dates, but CTFtime already lists something that looks like it (added by build.py).
 function ctftimeHint(e) {
   const h = e.ctftime_hint;
   if (!h || !h.start || e.confirmed) return '';
-  const span = h.end && h.end !== h.start ? `${fmt(h.start)} au ${fmt(h.end)}` : fmt(h.start);
-  const link = /^https:\/\//.test(h.url || '') ? ` <a href="${esc(h.url)}" rel="noopener">voir sur CTFtime</a>` : '';
-  return `<p class="meta hint">Annonce sur CTFtime : « ${esc(h.title)} », ${esc(span)}. Les dates ci-dessus sont estimées, celle-ci est sans doute la bonne.${link}</p>`;
+  const span = h.end && h.end !== h.start ? `${fmt(h.start)} to ${fmt(h.end)}` : fmt(h.start);
+  const link = /^https:\/\//.test(h.url || '') ? ` <a href="${esc(h.url)}" rel="noopener">See it on CTFtime</a>` : '';
+  return `<p class="hint">CTFtime lists “${esc(h.title)}”, ${esc(span)}. The dates above are estimated, this one is probably right.${link}</p>`;
 }
 
-// Statut d'un CTF, calculé à l'ouverture de la page :
-//  terminé            fin de la finale passée
-//  en cours           aujourd'hui pendant la finale (ou pendant les quals online)
-//  inscriptions       date limite connue et pas encore passée (urgent si 14 jours ou moins)
-//  bientôt            prochaine étape (quals ou finale) dans 30 jours ou moins
-//  à venir            le reste
+// Status of a CTF, worked out when the page opens:
+//  done       the final is over
+//  live       the final is on today (or the online quals are)
+//  reg / deadline  a registration deadline is known and not past (deadline if 14 days or less)
+//  soon       next step (quals or final) within 30 days
+//  later      everything else
 function status(e) {
   const s = parse(e.start), f = parse(e.end) || s, dl = parse(e.reg_deadline);
   const qs = parse(e.quals_start), qe = parse(e.quals_end) || qs;
-  if (f < today) return {key:'done', label:'Terminé'};
-  if (s <= today) return {key:'live', label: qs ? 'Finale en cours' : 'En cours'};
-  if (qs && qs <= today && qe >= today) return {key:'live', label:'Quals en cours'};
+  if (f < today) return {key:'done', label:'Finished'};
+  if (s <= today) return {key:'live', label: qs ? 'Final on now' : 'On now'};
+  if (qs && qs <= today && qe >= today) return {key:'live', label:'Quals on now'};
   if (dl && dl >= today) {
     const n = days(today, dl);
-    return {key: n <= 14 ? 'deadline' : 'reg', label: n === 0 ? "Inscription : dernier jour" : `Inscription : encore ${n} j`};
+    return {key: n <= 14 ? 'deadline' : 'reg', label: n === 0 ? 'Registration: last day' : `Registration: ${n} day${n === 1 ? '' : 's'} left`};
   }
-  const next = qs && qe >= today ? qs : s, what = qs && qe >= today ? 'Quals' : (qs ? 'Finale' : '');
+  const next = qs && qe >= today ? qs : s, what = qs && qe >= today ? 'Quals' : (qs ? 'Final' : '');
   const n = days(today, next);
-  const when = n === 1 ? 'demain' : `dans ${n} j`;
-  if (n <= 30) return {key:'soon', label: what ? `${what} ${when}` : when[0].toUpperCase() + when.slice(1)};
-  return {key:'later', label:'À venir'};
+  if (n <= 30) return {key:'soon', label: what ? `${what} ${inDays(n)}` : inDays(n)[0].toUpperCase() + inDays(n).slice(1)};
+  return {key:'later', label:'Upcoming'};
 }
 
-// CTF sur place dans un pays qui demande un visa, dans 15 à 75 jours : le visa prend du temps (Schengen : au plus tard 15 jours avant).
-// Les CTF sur place venus seulement de CTFtime (souvent des rencontres locales) restent dans la liste, mais pas dans les rappels.
+// On-site CTFs that only came from CTFtime (often local meetups) stay in the list, but not in the reminders.
 const vetted = e => e.origin !== 'ctftime' || isMa(e);
 
+// On-site CTF in a country that needs a visa, 15 to 75 days away: visas take time (Schengen: 15 days before at the latest).
 function visaSoon(list) {
   return list.filter(e => e.visa === 'required' && e.format !== 'online' && !e.final_tbd && e.start && vetted(e))
     .filter(e => { const n = days(today, parse(e.start)); return n >= 15 && n <= 75; })
     .sort((a, b) => a.start.localeCompare(b.start));
 }
 
-// Quals online d'un CTF à finale sur place dans 14 jours ou moins : c'est l'étape à ne pas rater.
+// Online quals of a CTF with an on-site final, 14 days away or less: the step not to miss.
 function qualsSoon(list) {
   return list.filter(e => e.format === 'hybrid' && e.quals_start && vetted(e))
     .filter(e => { const n = days(today, parse(e.quals_start)); return n >= 0 && n <= 14; })
     .sort((a, b) => a.quals_start.localeCompare(b.quals_start));
 }
 
-// « Mes CTF » en un seul fichier .ics : les fiches .ics des CTF suivis, fusionnées (quals, finale et date limite comprises).
+// "My CTFs" as one .ics file: the .ics files of the followed CTFs, merged (quals, final and deadline included).
 function mergeIcs(texts) {
   const ev = texts.flatMap(t => String(t).replace(/\r\n/g, '\n').match(/BEGIN:VEVENT\n[\s\S]*?\nEND:VEVENT/g) || []);
-  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ctf-calendar-maroc//mes-ctf//FR', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Mes CTF',
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ctf-calendar-maroc//my-ctfs//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:My CTFs',
     ...ev.map(v => v.replace(/\n/g, '\r\n')), 'END:VCALENDAR', ''].join('\r\n');
 }
 
-// Petit résumé chiffré sous le titre : CTF sur place à venir, au Maroc, sans visa.
-function summaryLine(list) {
-  const up = list.filter(e => e.format !== 'online' && e._st.key !== 'done');
-  if (!up.length) return '';
+// Headline numbers: upcoming on-site CTFs, in Morocco, abroad with no visa, online.
+function stats(list) {
+  const live = list.filter(e => e._st.key !== 'done');
+  const up = live.filter(e => e.format !== 'online');
   const ma = up.filter(isMa).length, free = up.filter(e => !isMa(e) && e.visa === 'none').length;
-  return `${up.length} CTF sur place à venir : ${ma} au Maroc, ${up.length - ma} à l'étranger${free ? ` (dont ${free} sans visa)` : ''}.`;
+  return {onsite: up.length, morocco: ma, abroad: up.length - ma, novisa: free, online: live.length - up.length};
+}
+function summaryLine(list) {
+  const s = stats(list);
+  if (!s.onsite) return '';
+  return `${s.onsite} upcoming on-site CTFs: ${s.morocco} in Morocco, ${s.abroad} abroad${s.novisa ? ` (${s.novisa} with no visa)` : ''}.`;
+}
+
+// Short list of unpicked filters: count of what's on besides the type tabs and search.
+function activeFilters(v) {
+  return ['where', 'city', 'year', 'level'].filter(k => v[k] && v[k] !== 'all').length
+    + ['novisa', 'travel', 'free', 'fav', 'past'].filter(k => v[k]).length;
 }
 
 let all = [], cityPick = '';
 
-// « Mes CTF » : les CTF suivis, gardés dans ce navigateur seulement.
+// "My CTFs": followed CTFs, kept in this browser only.
 const FAV_KEY = 'ctf-maroc-favoris';
 const favs = new Set((() => { try { return JSON.parse(localStorage.getItem(FAV_KEY)) || []; } catch { return []; } })());
 function toggleFav(id) {
@@ -110,7 +123,7 @@ function toggleFav(id) {
 function renderFavIcs() {
   const b = $('fav-ics'), n = all.filter(e => favs.has(e.id)).length;
   b.hidden = !n;
-  b.textContent = `Mes CTF (${n}) dans mon agenda (.ics)`;
+  b.textContent = `Export my ${n} CTF${n === 1 ? '' : 's'} (.ics)`;
 }
 async function downloadFavIcs() {
   const ids = all.filter(e => favs.has(e.id)).map(e => e.id);
@@ -119,7 +132,7 @@ async function downloadFavIcs() {
   if (!ics.includes('BEGIN:VEVENT')) return;
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([ics], {type: 'text/calendar'}));
-  a.download = 'mes-ctf.ics';
+  a.download = 'my-ctfs.ics';
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -133,7 +146,7 @@ function filtered() {
     if (q && !norm([e.name, e.organizer, e.city, e.country, e.venue, e.notes].join(' ')).includes(q)) return false;
     if (t === 'place' && e.format === 'online') return false;
     if (t === 'online' && e.format !== 'online') return false;
-    // « Sans quals » : on vient jouer directement sur place, sans passer par une sélection online.
+    // "No qualifier": you play on-site directly, with no online selection first.
     if (t === 'direct' && (e.format !== 'onsite' || e.quals_start || e.eligibility === 'qualified')) return false;
     if (w === 'ma' && !isMa(e)) return false;
     if (w === 'abroad' && (isMa(e) || e.format === 'online')) return false;
@@ -143,120 +156,156 @@ function filtered() {
     if (l && e.level && e.level !== l) return false;
     if (nv && e.visa !== 'none') return false;
     if (tr && !['yes', 'partial'].includes(e.travel_covered)) return false;
-    if (free && e.fees !== 'gratuit') return false;
+    if (free && e.fees !== 'free') return false;
     if (!past && e._st.key === 'done') return false;
     return true;
   });
 }
 
-// Voyage pour une épreuve à l'étranger (« partial » : logement payé, ou voyage payé pour une partie des équipes).
-const TRAVEL = {yes: 'Voyage payé', partial: 'Aide au voyage', no: 'Voyage à ta charge'};
+// Travel for a CTF abroad ("partial": lodging paid, or travel paid for some of the teams).
+const TRAVEL = {yes: 'Travel paid', partial: 'Travel help', no: 'You pay travel'};
+const VISA = {none: 'No visa', required: 'Visa needed', unknown: 'Check visa'};
 
 function tags(e) {
-  const st = e._st, cls = {live:'on', deadline:'hot', soon:'on', done:'done'}[st.key] || '';
-  const t = [`<span class="tag ${cls}">${esc(st.label)}</span>`, `<span class="tag">${esc(FORMAT[e.format] || e.format)}</span>`];
-  if (!e.confirmed) t.push('<span class="tag est">Date estimée</span>');
-  if (e.level) t.push(`<span class="tag">${esc(LEVEL[e.level] || e.level)}</span>`);
-  if (e.eligibility) t.push(`<span class="tag">${esc(ELIG[e.eligibility] || e.eligibility)}</span>`);
-  if (e.format !== 'online' && !isMa(e)) t.push(`<span class="tag">${e.visa === 'none' ? 'Sans visa' : e.visa === 'required' ? 'Visa requis' : 'Visa à vérifier'}</span>`);
-  if (e.format !== 'online' && !isMa(e) && TRAVEL[e.travel_covered]) t.push(`<span class="tag">${TRAVEL[e.travel_covered]}</span>`);
-  if (e.team) t.push(`<span class="tag">Équipe ${esc(e.team)}</span>`);
+  const st = e._st;
+  const t = [`<span class="badge st-${st.key}">${esc(st.label)}</span>`, `<span class="badge fmt-${esc(e.format)}">${esc(e.format === 'hybrid' ? 'Quals online, final on-site' : FORMAT[e.format] || e.format)}</span>`];
+  if (!e.confirmed) t.push('<span class="badge est" title="Based on the previous edition">Estimated date</span>');
+  if (e.format !== 'online' && !isMa(e)) t.push(`<span class="badge visa-${esc(e.visa || 'unknown')}">${VISA[e.visa] || VISA.unknown}</span>`);
+  if (e.format !== 'online' && !isMa(e) && TRAVEL[e.travel_covered]) t.push(`<span class="badge${e.travel_covered === 'no' ? '' : ' good'}">${TRAVEL[e.travel_covered]}</span>`);
+  if (e.fees === 'free') t.push('<span class="badge">Free</span>');
   return t.join('');
 }
 
-// Lien « Ajouter à Google Agenda » pour une période (journées entières, fin exclusive).
+function facts(e) {
+  const f = [];
+  if (e.quals_start) f.push(['Online quals', `${fmt(e.quals_start)}${e.quals_end && e.quals_end !== e.quals_start ? ' to ' + fmt(e.quals_end) : ''}`]);
+  if (e.reg_deadline && parse(e.reg_deadline) >= today) f.push(['Register by', fmt(e.reg_deadline)]);
+  if (e.eligibility) f.push(['Who', ELIG[e.eligibility] || e.eligibility]);
+  if (e.level) f.push(['Level', LEVEL[e.level] || e.level]);
+  if (e.team) f.push(['Team', e.team]);
+  if (e.fees && e.fees !== 'free' && e.fees !== 'unknown') f.push(['Cost', e.fees]);
+  return f.length ? `<dl class="facts">${f.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : '';
+}
+
+// "Add to Google Calendar" link for a period (all-day, end exclusive).
 function gcal(title, start, end, e) {
   const d = s => s.replace(/-/g, '');
   const f = parse(end || start); f.setDate(f.getDate() + 1);
   const endX = `${f.getFullYear()}${String(f.getMonth() + 1).padStart(2, '0')}${String(f.getDate()).padStart(2, '0')}`;
   const p = new URLSearchParams({action: 'TEMPLATE', text: title, dates: `${d(start)}/${endX}`,
     location: e.format === 'online' ? 'Online' : [e.city, e.country].filter(Boolean).join(', '),
-    details: [e.url, e.confirmed ? '' : 'Date estimée, à vérifier.'].filter(Boolean).join('\n')});
+    details: [e.url, e.confirmed ? '' : 'Estimated date, check before you plan.'].filter(Boolean).join('\n')});
   return `https://calendar.google.com/calendar/render?${p}`;
 }
 
 function calLinks(e) {
   if (e._st.key === 'done') return '';
   const l = [];
-  if (e.quals_start && parse(e.quals_end || e.quals_start) >= today) l.push(['Quals', gcal(`Quals online : ${e.name}`, e.quals_start, e.quals_end, e)]);
-  l.push(e.final_tbd ? ['Quals', gcal(`Quals online : ${e.name}`, e.start, e.end, e)]
-    : [e.quals_start ? 'Finale' : 'CTF', gcal(e.quals_start ? `Finale : ${e.name}` : e.name, e.start, e.end, e)]);
-  if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Date limite', gcal(`Inscription : ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
-  return `<p class="cal">Google Agenda : ${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">+ ${esc(t)}</a>`).join(' ')} · <a href="ics/${encodeURIComponent(e.id)}.ics" download>Apple ou Outlook (.ics)</a> · <a href="${esc(share(e))}" target="_blank" rel="noopener">Partager sur WhatsApp</a></p>`;
+  if (e.quals_start && parse(e.quals_end || e.quals_start) >= today) l.push(['Quals', gcal(`Online quals: ${e.name}`, e.quals_start, e.quals_end, e)]);
+  l.push(e.final_tbd ? ['Quals', gcal(`Online quals: ${e.name}`, e.start, e.end, e)]
+    : [e.quals_start ? 'Final' : 'CTF dates', gcal(e.quals_start ? `Final: ${e.name}` : e.name, e.start, e.end, e)]);
+  if (e.reg_deadline && parse(e.reg_deadline) >= today) l.push(['Deadline', gcal(`Registration: ${e.name}`, e.reg_deadline, e.reg_deadline, e)]);
+  return `<details class="cal"><summary>Add to calendar</summary><div class="menu">${l.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">Google: ${esc(t)}</a>`).join('')}<a href="ics/${encodeURIComponent(e.id)}.ics" download>Apple or Outlook (.ics)</a></div></details>`;
 }
 
-// Message prêt à envoyer dans le groupe du club.
+// Ready-made message for the club group chat.
 function share(e) {
   const page = new URL('#' + e.id, location.href).href;
   const when = e.quals_start && parse(e.quals_end || e.quals_start) >= today
-    ? `quals online le ${fmt(e.quals_start)}, finale le ${fmt(e.start)}` : `le ${fmt(e.start)}`;
-  const place = e.format === 'online' ? 'online' : `à ${e.city}`;
-  return 'https://wa.me/?text=' + encodeURIComponent(`${e.name} : ${when}, ${place}.\n${page}`);
+    ? `online quals on ${fmt(e.quals_start)}, final on ${fmt(e.start)}` : `on ${fmt(e.start)}`;
+  const place = e.format === 'online' ? 'online' : `in ${e.city}`;
+  return 'https://wa.me/?text=' + encodeURIComponent(`${e.name}: ${when}, ${place}.\n${page}`);
 }
 
 function where(e) {
   if (e.format === 'online') return 'Online';
-  return [...new Set([e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(Boolean))].map(esc).join(' · ');
+  return [...new Set([e.venue && e.venue !== e.city ? e.venue : '', e.city, e.country].filter(x => x && !tba(x)))].map(esc).join(' · ') || 'Place to be announced';
+}
+
+function card(e) {
+  const s = parse(e.start), f = parse(e.end) || s;
+  const span = f > s ? `– ${f.getMonth() === s.getMonth() ? f.getDate() : short(f)}` : '';
+  const url = /^https:\/\//.test(e.url || '') ? e.url : null;
+  const sw = schengenWindow(e);
+  const more = [
+    e.final_tbd ? `<p>The date shown is the online quals. The on-site final in ${esc(e.city)} has no date yet.</p>` : '',
+    ctftimeHint(e),
+    sw && sw.to >= today ? `<p>${esc(sw.text)}</p>` : '',
+    e.notes ? `<p>${esc(e.notes)}</p>` : '',
+    e.checked ? `<p class="checked">Checked on ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : '',
+  ].join('');
+  return `<article class="ev${e.format === 'online' ? ' is-online' : ''}${e._st.key === 'done' ? ' is-done' : ''}" id="${esc(e.id)}">
+    <div class="date" aria-hidden="true"><span class="mo">${esc(MONTHS[s.getMonth()].slice(0, 3))}</span><span class="d">${s.getDate()}</span><span class="to">${esc(span)}</span></div>
+    <div class="body">
+      <div class="badges">${tags(e)}</div>
+      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
+      <p class="where">${where(e)}${e.organizer ? `<span class="org"> · ${esc(e.organizer)}</span>` : ''}</p>
+      ${facts(e)}
+      ${more ? `<details class="notes"><summary>Details</summary>${more}</details>` : ''}
+      <div class="actions">
+        <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}">${favs.has(e.id) ? '★ Following' : '☆ Follow'}</button>
+        ${calLinks(e)}
+        <a class="act" href="${esc(share(e))}" target="_blank" rel="noopener">Share</a>
+        <a class="act anchor" href="#${esc(e.id)}" title="Link to this CTF" aria-label="Link to this CTF">#</a>
+      </div>
+    </div></article>`;
 }
 
 function render() {
   const list = filtered();
-  $('count').textContent = `${list.length} CTF`;
+  $('count').textContent = `${list.length} CTF${list.length === 1 ? '' : 's'}`;
   let html = '', month = '';
   for (const e of list) {
-    const s = parse(e.start), f = parse(e.end) || s;
-    const m = `${MONTHS[s.getMonth()]} ${s.getFullYear()}`;
-    if (m !== month) { html += `<h2 class="month">${esc(m[0].toUpperCase() + m.slice(1))}</h2>`; month = m; }
-    const span = f > s ? `au ${f.getDate()} ${MONTHS[f.getMonth()].slice(0, 4)}.` : '';
-    const url = /^https:\/\//.test(e.url || '') ? e.url : null;
-    html += `<article class="ev" id="${esc(e.id)}"><div class="day">${s.getDate()}<small>${esc(span)}</small></div><div>
-      <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)} <a class="anchor" href="#${esc(e.id)}" title="Lien vers ce CTF" aria-label="Lien vers ce CTF">#</a>
-        <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}" title="Ajouter à mes CTF">${favs.has(e.id) ? '★ Suivi' : '☆ Suivre'}</button></h3>
-      <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
-      ${e.final_tbd ? `<p class="meta">Date ci-dessus : quals online. Finale sur place à ${esc(e.city)} : date pas encore annoncée.</p>` : ''}
-      ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
-      ${ctftimeHint(e)}
-      ${(w => w && w.to >= today ? `<p class="meta">${esc(w.text)}</p>` : '')(schengenWindow(e))}
-      <div class="tags">${tags(e)}</div>
-      ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}
-      ${e.checked ? `<p class="checked">Infos vérifiées le ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : ''}
-      ${calLinks(e)}</div></article>`;
+    const s = parse(e.start), m = `${MONTHS[s.getMonth()]} ${s.getFullYear()}`;
+    if (m !== month) { html += `${month ? '</div>' : ''}<h3 class="month">${esc(m)}</h3><div class="grid">`; month = m; }
+    html += card(e);
   }
+  if (month) html += '</div>';
   $('list').innerHTML = html || ($('f-fav').checked && !favs.size
-    ? '<p class="muted">Tu ne suis aucun CTF. Clique sur « ☆ Suivre » sur un CTF pour le garder ici.</p>'
-    : '<p class="muted">Aucun CTF pour ces filtres.</p>');
+    ? '<div class="empty card"><p>You aren\'t following any CTF yet. Press “☆ Follow” on a CTF to keep it here.</p></div>'
+    : '<div class="empty card"><p>No CTF matches these filters.</p><button type="button" class="btn small" data-reset>Reset filters</button></div>');
+  syncControls();
+}
+
+function syncControls() {
+  const t = $('f-type').value;
+  for (const b of $('type-tabs').children) b.setAttribute('aria-pressed', String(b.dataset.type === t));
+  const n = activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value,
+    novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, fav: $('f-fav').checked, past: $('f-past').checked});
+  $('active-n').hidden = !n; $('active-n').textContent = n;
 }
 
 function renderNext() {
   const up = all.filter(e => e.format !== 'online' && !e.final_tbd && e._st.key !== 'done' && vetted(e));
   const e = up[0];
-  if (!e) { $('next').innerHTML = '<p>Aucun CTF sur place annoncé.</p>'; return; }
+  if (!e) { $('next').innerHTML = '<p class="muted">No on-site CTF announced yet.</p>'; return; }
   const n = Math.max(0, days(today, parse(e.start)));
   const url = /^https:\/\//.test(e.url || '') ? e.url : null;
   const ma = isMa(e) ? null : up.find(isMa);
-  const later = up.slice(1, 4).filter(x => x !== ma).map(x => `${esc(x.name)} (${esc(x.city)})`).join(', ');
+  const later = up.slice(1, 4).filter(x => x !== ma);
+  const maDate = ma && (ma.quals_start && parse(ma.quals_start) >= today ? ma.quals_start : ma.start);
   $('next').innerHTML = `
-    <p class="kicker">Prochain CTF sur place</p>
-    <h2>${esc(e.name)}</h2>
+    <p class="kicker">Next on-site CTF</p>
+    <h2><a href="#${esc(e.id)}">${esc(e.name)}</a></h2>
     <p class="where">${where(e)}</p>
-    <div class="count-big"><div><b>${n}</b><span>jours</span></div><div><b>${parse(e.start).getDate()}</b><span>${esc(MONTHS[parse(e.start).getMonth()])}</span></div></div>
-    <dl class="facts">
-      <div><dt>Format</dt><dd>${esc(FORMAT[e.format])}</dd></div>
-      ${e.quals_start ? `<div><dt>Quals online</dt><dd>${esc(fmt(e.quals_start))}</dd></div>` : ''}
-      <div><dt>Qui</dt><dd>${esc(ELIG[e.eligibility] || 'À vérifier')}</dd></div>
-      <div><dt>Visa</dt><dd>${isMa(e) || e.visa === 'none' ? 'Pas besoin' : e.visa === 'required' ? 'Requis' : 'À vérifier'}</dd></div>
-    </dl>
-    ${url ? `<a class="btn" href="${esc(url)}" rel="noopener">Voir le CTF</a>` : ''}
-    ${ma ? `<p style="margin:14px 0 0;font-size:15px"><b>Au Maroc :</b> <a href="#${esc(ma.id)}">${esc(ma.name)}</a>, ${esc(ma.city)}, ${esc(fmt(ma.quals_start && parse(ma.quals_start) >= today ? ma.quals_start : ma.start))}${ma.quals_start && parse(ma.quals_start) >= today ? ' (quals online)' : ''}${ma.confirmed ? '' : ' (date estimée)'}</p>` : ''}
-    ${later ? `<p class="muted" style="margin:10px 0 0;font-size:14px">Ensuite : ${later}</p>` : ''}`;
+    <div class="countdown"><div><b>${n}</b><span>day${n === 1 ? '' : 's'} to go</span></div><div><b>${esc(short(parse(e.start)))}</b><span>${parse(e.start).getFullYear()}${e.confirmed ? '' : ' · estimated'}</span></div></div>
+    <div class="badges">${tags(e)}</div>
+    ${url ? `<a class="btn primary block" href="${esc(url)}" rel="noopener">Official site</a>` : ''}
+    ${ma ? `<p class="next-ma"><span>In Morocco</span><a href="#${esc(ma.id)}">${esc(ma.name)}</a> · ${esc(ma.city)} · ${esc(fmt(maDate))}${maDate === ma.quals_start ? ' (online quals)' : ''}${ma.confirmed ? '' : ' (estimated)'}</p>` : ''}
+    ${later.length ? `<p class="next-later">After that: ${later.map(x => `<a href="#${esc(x.id)}">${esc(x.name)}</a>`).join(', ')}</p>` : ''}`;
+}
+
+function renderStats() {
+  const s = stats(all);
+  $('stats').innerHTML = [[s.onsite, 'on-site CTFs ahead'], [s.morocco, 'in Morocco'], [s.novisa, 'abroad, no visa'], [s.online, 'online']]
+    .map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
 }
 
 function renderCities() {
-  $('summary').textContent = summaryLine(all);
   const counts = {};
-  for (const e of all) if (e.format !== 'online' && e._st.key !== 'done' && e.city && e.city !== 'À confirmer') counts[e.city] = (counts[e.city] || 0) + 1;
-  const cities = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'fr'));
-  $('cities').innerHTML = cities.map(c => `<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)} · ${counts[c]}</button>`).join('');
+  for (const e of all) if (e.format !== 'online' && e._st.key !== 'done' && e.city && !tba(e.city)) counts[e.city] = (counts[e.city] || 0) + 1;
+  const cities = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'en'));
+  $('cities').innerHTML = cities.map(c => `<button type="button" class="chip" data-city="${esc(c)}" aria-pressed="false">${esc(c)} <span>${counts[c]}</span></button>`).join('');
   $('f-city').insertAdjacentHTML('beforeend', cities.map(c => `<option>${esc(c)}</option>`).join(''));
   $('cities').addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
@@ -264,11 +313,10 @@ function renderCities() {
     $('f-city').value = cityPick;
     for (const x of $('cities').children) x.setAttribute('aria-pressed', String(x.dataset.city === cityPick));
     render(); writeUrlFilters();
-    $('liste').scrollIntoView({behavior: 'smooth'});
   });
 }
 
-// Les dates limites d'inscription à venir, la plus proche d'abord : pour ne rater aucune inscription.
+// Upcoming registration deadlines, nearest first: so no registration gets missed.
 function deadlines(list) {
   return list.filter(e => e.reg_deadline && parse(e.reg_deadline) >= today)
     .sort((a, b) => parse(a.reg_deadline) - parse(b.reg_deadline));
@@ -276,37 +324,52 @@ function deadlines(list) {
 
 function renderWatch(list) {
   if (!Array.isArray(list) || !list.length) return;
-  $('watch-in').innerHTML = list.map(w => `<li><b>${esc(w.name)}</b> : ${esc(w.what)}${w.checked ? ` <span class="muted">(vérifié le ${esc(fmt(w.checked))})</span>` : ''}</li>`).join('');
+  $('watch-in').innerHTML = list.map(w => `<li><b>${esc(w.name)}</b>: ${esc(w.what)}${w.checked ? ` <span class="muted">(checked ${esc(fmt(w.checked))})</span>` : ''}</li>`).join('');
   $('watch').hidden = false;
 }
 
 function renderAlerts() {
   const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all), quals = qualsSoon(all), regs = deadlines(all);
   if (!soon.length && !visa.length && !quals.length && !regs.length) return;
-  $('alerts-in').innerHTML = soon.map(e => `<p><b>${esc(e.name)}</b> : ${esc(e._st.label)}${e.confirmed ? '' : ' (date estimée)'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</p>`).join('')
-    + quals.map(e => { const n = days(today, parse(e.quals_start)); return `<p><b>Quals</b> : ${esc(e.name)} ${n === 0 ? "aujourd'hui" : n === 1 ? 'demain' : `dans ${n} jours`} (${esc(fmt(e.quals_start))}${e.confirmed ? '' : ', date estimée'}), online. Les meilleures équipes vont en finale à ${esc(e.city)}.</p>`; }).join('')
-    + visa.map(e => `<p><b>Visa</b> : ${esc(e.name)} à ${esc(e.city)} le ${esc(fmt(e.start))}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}${e.confirmed ? '' : ' (date estimée)'}. Demande le visa maintenant : les rendez-vous peuvent prendre plusieurs semaines.</p>`).join('')
-    + (regs.length ? `<details class="regs"><summary>Toutes les dates limites d'inscription (${regs.length})</summary><ul>${regs.map(e => `<li><b>${esc(fmt(e.reg_deadline))}</b> : ${esc(e.name)}${e.format === 'online' ? ' (online)' : ` (${esc(e.city)})`}${e.confirmed ? '' : ', date estimée'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">s'inscrire</a>` : ''}</li>`).join('')}</ul></details>` : '');
+  const est = e => e.confirmed ? '' : ' Estimated date.';
+  const reg = e => /^https:\/\//.test(e.reg_url || '') ? `<a href="${esc(e.reg_url)}" rel="noopener">Register</a>` : `<a href="#${esc(e.id)}">See the CTF</a>`;
+  const box = (k, label, e, text, link) => `<div class="alert k-${k}"><span class="kind">${label}</span><b>${esc(e.name)}</b><p>${text}</p>${link}</div>`;
+  $('alerts-in').innerHTML = soon.map(e => box('deadline', 'Registration closing', e, `${esc(e._st.label)}.${est(e)}`, reg(e))).join('')
+    + quals.map(e => { const n = days(today, parse(e.quals_start)); return box('quals', 'Online quals', e, `Starts ${inDays(n)} (${esc(fmt(e.quals_start))}).${est(e)} Top teams go to the final in ${esc(e.city)}.`, `<a href="#${esc(e.id)}">See the CTF</a>`); }).join('')
+    + visa.map(e => box('visa', 'Apply for your visa', e, `${esc(e.city)}, ${esc(fmt(e.start))}${e.quals_start || e.eligibility === 'qualified' ? ', if your team qualifies' : ''}.${est(e)} Visa appointments can take weeks.`, `<a href="#${esc(e.id)}">See the CTF</a>`)).join('')
+    + (regs.length ? `<details class="regs card"><summary>All registration deadlines (${regs.length})</summary><ul>${regs.map(e => `<li><b>${esc(fmt(e.reg_deadline))}</b> · ${esc(e.name)}${e.format === 'online' ? ' (online)' : ` (${esc(e.city)})`}${e.confirmed ? '' : ', estimated'}${/^https:\/\//.test(e.reg_url || '') ? ` · <a href="${esc(e.reg_url)}" rel="noopener">register</a>` : ''}</li>`).join('')}</ul></details>` : '');
   $('alerts').hidden = false;
 }
 
-// Lien absolu du flux .ics, à coller dans Google Agenda.
+// Absolute link of the .ics feed, to paste in Google Calendar.
 (() => {
   const pick = () => document.querySelector('input[name=feed]:checked')?.value || 'calendar.ics';
-  const set = () => { $('feed').value = new URL(pick(), location.href).href; $('copy').textContent = 'Copier'; };
+  const set = () => { $('feed').value = new URL(pick(), location.href).href; $('copy').textContent = 'Copy'; };
   set();
   for (const r of document.querySelectorAll('input[name=feed]')) r.addEventListener('change', set);
   $('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText($('feed').value); $('copy').textContent = 'Copié'; }
-    catch { $('feed').select(); $('copy').textContent = 'Sélectionné'; }
+    try { await navigator.clipboard.writeText($('feed').value); $('copy').textContent = 'Copied'; }
+    catch { $('feed').select(); $('copy').textContent = 'Selected'; }
   });
 })();
 
-// Les filtres sont gardés dans l'adresse (?type=onsite&ou=maroc...), pour partager une recherche avec ton club.
-const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', voyage: 'f-travel', gratuit: 'f-free', passes: 'f-past'};
+// Light or dark theme, remembered in this browser.
+(() => {
+  $('theme').addEventListener('click', () => {
+    const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('ctf-maroc-theme', document.documentElement.dataset.theme); } catch {}
+  });
+})();
+
+// Filters live in the address (?type=online&where=ma...), to share a search with your club.
+const URL_FILTERS = {q: 'f-q', type: 'f-type', where: 'f-where', city: 'f-city', year: 'f-year', level: 'f-level', novisa: 'f-novisa', travel: 'f-travel', free: 'f-free', past: 'f-past'};
+// Older French links keep working.
+const URL_OLD = {ou: 'where', ville: 'city', annee: 'year', niveau: 'level', sansvisa: 'novisa', voyage: 'travel', gratuit: 'free', passes: 'past'};
 const FILTER_DEFAULTS = {};
 function readUrlFilters() {
   const p = new URLSearchParams(location.search);
+  for (const [old, k] of Object.entries(URL_OLD)) if (p.has(old) && !p.has(k)) p.set(k, p.get(old));
   for (const [k, id] of Object.entries(URL_FILTERS)) {
     const el = $(id);
     FILTER_DEFAULTS[id] = el.type === 'checkbox' ? el.checked : el.value;
@@ -323,13 +386,19 @@ function writeUrlFilters() {
     if (v !== FILTER_DEFAULTS[id] && v !== '') p.set(k, v === true ? '1' : v === false ? '0' : v);
   }
   const qs = p.toString();
-  try { history.replaceState(null, '', (qs ? '?' + qs : location.pathname) + location.hash); } catch { /* aperçu sans history */ }
+  try { history.replaceState(null, '', (qs ? '?' + qs : location.pathname) + location.hash); } catch { /* preview without history */ }
+}
+function resetFilters() {
+  for (const id of Object.values(URL_FILTERS)) { const el = $(id); if (id in FILTER_DEFAULTS) el.type === 'checkbox' ? el.checked = FILTER_DEFAULTS[id] : el.value = FILTER_DEFAULTS[id]; }
+  $('f-fav').checked = false; cityPick = '';
+  for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false');
+  render(); writeUrlFilters();
 }
 
-// Données structurées schema.org (Event) pour que les moteurs de recherche affichent les CTF à venir.
+// schema.org structured data (Event) so search engines show upcoming CTFs.
 const MODE = {onsite: 'Offline', hybrid: 'Mixed', online: 'Online'};
 function eventsLd(list) {
-  const graph = list.filter(e => e._st.key !== 'done' && !(e.format !== 'online' && /confirmer/i.test(e.city || ''))).slice(0, 60).map(e => ({
+  const graph = list.filter(e => e._st.key !== 'done' && !(e.format !== 'online' && tba(e.city))).slice(0, 60).map(e => ({
     '@type': 'Event', name: e.name, startDate: e.start, endDate: e.end || e.start, url: e.url || undefined,
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: `https://schema.org/${MODE[e.format] || 'Offline'}EventAttendanceMode`,
@@ -343,30 +412,37 @@ function eventsLd(list) {
 
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
-  if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
-  renderNext(); renderCities(); renderAlerts(); renderWatch(d.watch);
-  try { const ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.textContent = JSON.stringify(eventsLd(all)); document.head.append(ld); } catch { /* sans effet sur la page */ }
+  if (d.built_at) $('built').textContent = `Data updated ${new Date(d.built_at).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'})}.`;
+  renderStats(); renderNext(); renderCities(); renderAlerts(); renderWatch(d.watch);
+  try { const ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.textContent = JSON.stringify(eventsLd(all)); document.head.append(ld); } catch { /* no effect on the page */ }
   readUrlFilters();
   for (const x of $('cities').children) x.setAttribute('aria-pressed', String(!!$('f-city').value && x.dataset.city === $('f-city').value));
-  // Un lien #id vers un CTF terminé ou en ligne doit quand même l'afficher.
+  // A #id link to a finished or online CTF still shows it.
   const hash = decodeURIComponent(location.hash.slice(1)), target = all.find(e => e.id === hash);
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
+  if (activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value, novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, past: $('f-past').checked})) { $('filter-more').hidden = false; $('more').setAttribute('aria-expanded', 'true'); }
   render(); renderFavIcs();
   $('fav-ics').addEventListener('click', () => downloadFavIcs().catch(() => {}));
   if (target) document.getElementById(hash)?.scrollIntoView();
   for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-free','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
+  $('type-tabs').addEventListener('click', ev => { const b = ev.target.closest('[data-type]'); if (!b) return; $('f-type').value = b.dataset.type; render(); writeUrlFilters(); });
+  $('more').addEventListener('click', () => { const open = $('filter-more').hidden; $('filter-more').hidden = !open; $('more').setAttribute('aria-expanded', String(open)); });
+  $('reset').addEventListener('click', resetFilters);
   $('list').addEventListener('click', ev => {
+    if (ev.target.closest('[data-reset]')) return resetFilters();
     const b = ev.target.closest('[data-fav]'); if (!b) return;
     toggleFav(b.dataset.fav);
     renderFavIcs();
     if ($('f-fav').checked) return render();
     const on = favs.has(b.dataset.fav);
-    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★ Suivi' : '☆ Suivre';
+    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★ Following' : '☆ Follow';
   });
-  addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Début: e.start, Fin: e.end, Lieu: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Statut: e._st.label, Lien: e.url || ''}))));
-}).catch(() => { $('next').innerHTML = '<p>Impossible de charger les CTF.</p>'; });
+  // Close an open "Add to calendar" menu when clicking elsewhere.
+  document.addEventListener('click', ev => { for (const m of document.querySelectorAll('details.cal[open]')) if (!m.contains(ev.target)) m.open = false; });
+  addEventListener('claude:export', ev => ev.detail?.setRows?.('#list', filtered().map(e => ({CTF: e.name, Start: e.start, End: e.end, Place: e.format === 'online' ? 'Online' : `${e.city}, ${e.country}`, Format: FORMAT[e.format], Status: e._st.label, Link: e.url || ''}))));
+}).catch(() => { $('next').innerHTML = '<p class="muted">Couldn\'t load the CTFs. Try reloading the page.</p>'; });
 
-// Hors ligne : garde la dernière version vue (pas dans un aperçu intégré dans une autre page).
+// Offline: keep the last version seen (not inside a preview embedded in another page).
 if ('serviceWorker' in navigator && location.protocol === 'https:' && self === top) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

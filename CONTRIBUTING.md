@@ -1,35 +1,36 @@
-# Ajouter ou corriger un CTF
+# Add or fix a CTF
 
-Merci ! Le calendrier vit grâce aux clubs et aux étudiants qui signalent leurs CTF.
+Thanks! The calendar lives on clubs and students who report their CTFs.
 
-## Le plus simple
+## The easy way
 
-Ouvre une issue « Ajouter un CTF » sur GitHub et remplis le formulaire. Quelqu'un l'ajoutera.
+Open an “Add a CTF” issue on GitHub and fill in the form. Someone will add it.
 
-## Par pull request
+## With a pull request
 
-Avant tout, regarde `data/exclus.md` : les CTF déjà vérifiés et laissés de côté y sont, avec la raison.
+First, check `data/excluded.md`: CTFs already checked and left out are there, with the reason.
 
-Pour savoir quoi mettre à jour : `python3 scripts/stale.py` liste les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent dans moins de 45 jours et les fiches pas vérifiées depuis 3 mois. La CI l'écrit aussi chaque jour dans le résumé du run.
+To see what needs updating: `python3 scripts/stale.py` lists finished CTFs (move to the next edition), estimated dates less than 45 days away and entries not checked for 3 months. CI also writes it to the run summary every day.
 
-1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier. Avec VS Code et l'extension YAML de Red Hat, `data/events.schema.json` propose les champs et les valeurs permises pendant que tu écris.
-2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
-3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
-4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`. Si la date de la finale n'est pas encore annoncée, mets les quals dans `start` / `end` et ajoute `final_tbd: true`.
-5. Si le CTF est aussi sur CTFtime, ajoute `ctftime_id` : on évite ainsi les doublons. Pour une édition pas encore annoncée, mets plutôt `ctftime_keyword` (un mot du titre CTFtime, ex. `hackday`) : quand l'annonce sort, elle est fusionnée avec la fiche, le site montre sa date à côté de la date estimée, et `scripts/stale.py` te dit de mettre la fiche à jour.
-6. Quand tu vérifies les infos à la source, mets la date du jour dans `checked`. Le site l'affiche avec le lien vers la source.
-7. Vérifie avant d'envoyer :
+1. Add a block to `data/events.yaml`. Fields are described at the top of the file. With VS Code and Red Hat's YAML extension, `data/events.schema.json` suggests fields and allowed values as you type.
+2. Always add a `source`: the organizer's page, an official post or the CTFtime page.
+3. If the dates come from the previous edition, set `confirmed: false`. The site then shows “Estimated date”.
+4. For a CTF with online quals and an on-site final, set `format: hybrid`, the quals dates in `quals_start` / `quals_end`, and the final in `start` / `end`. If the final date isn't announced yet, put the quals in `start` / `end` and add `final_tbd: true`.
+5. If the CTF is also on CTFtime, add `ctftime_id` to avoid duplicates. For an edition not announced yet, use `ctftime_keyword` instead (a word of the CTFtime title, e.g. `hackday`): when the listing comes out, it's merged with the entry, the site shows its date next to the estimated one, and `scripts/stale.py` tells you to update the entry.
+6. When you check the info at the source, put today's date in `checked`. The site shows it with the source link.
+7. Write `country` in English (Morocco, France, Tunisia...), and `TBA` for a city or country not announced yet.
+8. Check before you send:
 
 ```
 bash scripts/check_all.sh
 ```
 
-Le script lance `validate.py`, `build.py`, `digest.py`, les tests Python et les tests JavaScript (Node 18 ou plus), et s'arrête à la première erreur.
+The script runs `validate.py`, `build.py`, `digest.py`, the Python tests and the JavaScript tests (Node 18 or later), and stops at the first error.
 
-`validate.py` refuse les erreurs (dates à l'envers, champ manquant, lien sans https) et liste les dates estimées à confirmer dans les 60 jours.
+`validate.py` rejects errors (dates backwards, missing field, link without https) and lists estimated dates to confirm within 60 days.
 
-## Ce qu'on garde
+## What we keep
 
-- Les CTF où un étudiant marocain, de la 1re à la 5e année, peut participer.
-- Surtout les CTF sur place, au Maroc et à l'étranger. Les CTF online sont aussi les bienvenus.
-- Pas les compétitions réservées aux professionnels ou aux lycéens.
+- CTFs a university student in Morocco, year 1 to 5, can join.
+- On-site CTFs first, in Morocco and abroad. Online CTFs are welcome too.
+- Not competitions only for professionals or high school students.

@@ -1,30 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cyber-odyssey-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271208
-SUMMARY:Cyber Odyssey (date estimée)
-LOCATION:Khouribga\, Maroc
-DESCRIPTION:2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant 
- de 8 h pour clubs et écoles (25 équipes de 18 établissements)\, CTF pri
- ncipal de 24 h avec une division étudiants (10 équipes présélectionné
- es en octobre) et une division open. Aucune annonce d'une édition 2026 tr
- ouvée (recherche du 18 déc. 2026) : dates 2027 très incertaines.\nhttps
- ://fr.hespress.com/452460-cyber-odyssey-2025-un-rendez-vous-strategique-po
- ur-le-maroc-numerique.html
+SUMMARY:Cyber Odyssey (estimated date)
+LOCATION:Khouribga\, Morocco
+DESCRIPTION:2025: Dec 3-7 at the 1337 Khouribga campus. 8-hour beginner CTF
+  for clubs and schools (25 teams from 18 schools)\, plus a 24-hour main CT
+ F with a student division (10 teams pre-selected in October) and an open d
+ ivision. No 2026 edition found (searched Dec 18\, 2026)\, so 2027 dates ar
+ e very uncertain.\nhttps://fr.hespress.com/452460-cyber-odyssey-2025-un-re
+ ndez-vous-strategique-pour-le-maroc-numerique.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Cyber Odyssey (date estimée) dans 14 jours
+DESCRIPTION:Cyber Odyssey (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Cyber Odyssey (date estimée) dans 3 jours
+DESCRIPTION:Cyber Odyssey (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

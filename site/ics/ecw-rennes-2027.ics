@@ -1,27 +1,27 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ecw-rennes-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-SUMMARY:Finale : European Cyber Week CTF (date estimée)
+SUMMARY:Final: European Cyber Week CTF (estimated date)
 LOCATION:Rennes\, France
-DESCRIPTION:Le format change selon les années : en 2025\, quals online du 
- 8 au 22 octobre puis finale à Rennes \; en 2026\, « CTF All Stars » ent
- re 14 équipes d'écoles de cybersécurité d'Europe (16-19 nov.). France 
- : visa Schengen pour un Marocain.\nhttps://ctftime.org/ctf/1420
+DESCRIPTION:The format changes from year to year: in 2025\, online quals Oc
+ t 8-22 then a final in Rennes\; in 2026\, a "CTF All Stars" between 14 Eur
+ opean cybersecurity school teams (Nov 16-19). France: Schengen visa for Mo
+ roccans.\nhttps://ctftime.org/ctf/1420
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : European Cyber Week CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: European Cyber Week CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : European Cyber Week CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: European Cyber Week CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -29,20 +29,19 @@ UID:ecw-rennes-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271023
-SUMMARY:Quals online : European Cyber Week CTF (date estimée)
+SUMMARY:Online quals: European Cyber Week CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/ctf/1420
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : European Cyber Week CTF (date estimée) dans 7 j
- ours
+DESCRIPTION:Online quals: European Cyber Week CTF (estimated date) in 7 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : European Cyber Week CTF (date estimée) dans 1 j
- our
+DESCRIPTION:Online quals: European Cyber Week CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

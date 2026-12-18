@@ -1,69 +1,70 @@
-# CTF Maroc
+# CTF Morocco
 
-[![Mise à jour et déploiement](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml/badge.svg)](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml)
+[![Update and deploy](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml/badge.svg)](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml)
 
-![CTF Maroc : les CTF où tu peux aller, au Maroc et ailleurs](site/og.png)
+![CTF Morocco: find CTFs you can actually attend](site/og.png)
 
-Calendrier des CTF ouverts aux étudiants marocains, de la 1re à la 5e année.
-Priorité aux compétitions **sur place**, au Maroc et à l'étranger. Les CTF online sont dans un filtre à part.
+A calendar of cybersecurity CTFs that university students in Morocco (year 1 to 5) can actually join.
+**On-site** competitions come first, in Morocco and abroad. Online CTFs have their own tab.
 
-## Ce que fait le site
+Live site: https://adam5107.github.io/ctf-maroc/
 
-- Le prochain CTF sur place, avec le compte à rebours.
-- Une liste par mois, avec une recherche (nom, ville, club) et des filtres : sur place (avec ou sans quals) ou online, Maroc, étranger ou région (Afrique et Moyen-Orient, Europe, Asie, Amériques), ville, année d'études, niveau, sans visa, aide au voyage (logement ou voyage payé pour les finalistes), gratuit.
-- Par CTF : des liens « + Google Agenda » (quals, finale, date limite), un fichier .ics pour Apple Agenda ou Outlook, et un message prêt à partager sur WhatsApp.
-- « ☆ Suivre » sur un CTF pour le garder dans « Mes CTF » (enregistré dans ton navigateur, sans compte), puis un bouton pour mettre tous tes CTF suivis dans ton agenda en un seul fichier `.ics`.
-- Les filtres restent dans l'adresse de la page : copie-la pour envoyer « CTF sur place au Maroc » à ton club.
-- Pour les CTF avec quals online puis finale sur place : les deux dates, et le statut suit la prochaine étape.
-- Un statut calculé à chaque ouverture de la page : en cours, quals en cours, inscription (alerte à 14 jours de la date limite), bientôt (30 jours), à venir, terminé.
-- Un rappel visa en haut de la page quand un CTF sur place dans un pays à visa (France, Suisse…) commence dans 15 à 75 jours.
-- Sur chaque CTF dans l'espace Schengen, les dates entre lesquelles déposer la demande de visa (de 6 mois à 15 jours avant).
-- En haut de la page, la liste de toutes les dates limites d'inscription à venir, la plus proche d'abord, avec le lien pour s'inscrire.
-- En bas de la page, les CTF « à surveiller » : sans date annoncée ou aux règles floues pour un étudiant marocain (tableau tiré de `data/exclus.md`).
-- Un rappel quand les quals online d'un CTF à finale sur place commencent dans 14 jours ou moins : c'est l'étape qui donne accès à la finale.
-- Deux flux à ajouter dans Google Agenda, avec les quals, les finales et les dates limites d'inscription : `calendar.ics` (tout) et `calendar-sur-place.ics` (seulement les CTF avec une épreuve sur place). Les événements ont des rappels (Apple Agenda, Thunderbird ; Google Agenda ignore les rappels d'un agenda abonné).
-- Un flux RSS (`feed.xml`) des CTF à venir, sur place d'abord : un lecteur RSS signale chaque nouveau CTF ajouté.
-- S'installe sur l'écran d'accueil du téléphone et s'ouvre sans réseau, avec la dernière version vue.
-- Des données schema.org (Event) dans la page, pour que Google puisse afficher les CTF à venir dans ses résultats.
+## What the site does
 
-## D'où viennent les données
+- The next on-site CTF, with a countdown, and the next one in Morocco.
+- A list grouped by month, with search (name, city, club) and filters: on-site (with or without an online qualifier) or online, Morocco, abroad or a region (Africa & Middle East, Europe, Asia, Americas), city, study year, level, no visa, travel help, free.
+- On each CTF card: status, format, visa and travel badges, the key facts (quals, deadline, who can play, team size), notes, and buttons to follow it, add it to Google Calendar (quals, final, deadline) or Apple/Outlook (.ics), and share it on WhatsApp.
+- “☆ Follow” keeps a CTF in “My CTFs” (saved in your browser, no account), and one button exports all followed CTFs as a single `.ics` file.
+- Filters live in the page address: copy it to send “on-site CTFs in Morocco” to your club.
+- For CTFs with online quals and an on-site final: both dates, and the status follows the next step.
+- A status worked out each time the page opens: on now, quals on now, registration (flagged 14 days before the deadline), soon (30 days), upcoming, finished.
+- A “Don't miss” section: registration deadlines closing, online quals starting within 14 days, and visa reminders when an on-site CTF in a visa country starts in 15 to 75 days.
+- On each CTF in the Schengen area, the dates between which to apply for the visa (6 months to 15 days before).
+- A watchlist at the bottom: CTFs with no date yet or unclear rules for a student from Morocco (table from `data/excluded.md`).
+- Two feeds for Google Calendar, with quals, finals and registration deadlines: `calendar.ics` (everything) and `calendar-onsite.ics` (only CTFs with an on-site round). Events carry reminders (Apple Calendar, Thunderbird; Google Calendar ignores reminders on subscribed calendars).
+- An RSS feed (`feed.xml`) of upcoming CTFs, on-site first.
+- Light and dark themes (follows your system, with a toggle), mobile first.
+- Installs on a phone home screen and opens offline with the last version seen.
+- schema.org Event data in the page, so search engines can show upcoming CTFs.
 
-| Source | Comment |
+## Where the data comes from
+
+| Source | How |
 |---|---|
-| `data/events.yaml` | Liste tenue à la main : CTF marocains qui reviennent chaque année et CTF étudiants à l'étranger. Les dates non annoncées sont marquées `confirmed: false`. |
-| API CTFtime | `scripts/fetch_ctftime.py` récupère les 180 prochains jours, chaque jour. Les CTF réservés aux lycéens sont ignorés ; « Academic » devient « Étudiants », « Prequalified » devient « Sur qualification ». Une annonce qui correspond à une fiche estimée (champ `ctftime_keyword`) n'est pas affichée deux fois : sa date apparaît sur la fiche. |
-| Issues et pull requests | Les clubs ajoutent leurs events avec le formulaire « Ajouter un CTF ». |
+| `data/events.yaml` | Hand-checked list: Moroccan CTFs that come back every year and student CTFs abroad. Dates not announced yet are marked `confirmed: false`. |
+| CTFtime API | `scripts/fetch_ctftime.py` fetches the next 180 days, every day. High-school-only CTFs are skipped; “Academic” becomes “Students, any country”, “Prequalified” becomes “By qualification”. A listing that matches an estimated entry (`ctftime_keyword` field) isn't shown twice: its date shows on the entry. |
+| Issues and pull requests | Clubs add their events with the “Add a CTF” form. |
 
-`scripts/build.py` fusionne les deux sources, enlève les doublons et écrit `site/events.json`, `site/calendar.ics`, `site/calendar-sur-place.ics`, un `.ics` par CTF dans `site/ics/`, le flux RSS `site/feed.xml` et `site/sitemap.xml`.
+`scripts/build.py` merges both sources, removes duplicates and writes `site/events.json`, `site/calendar.ics`, `site/calendar-onsite.ics`, one `.ics` per CTF in `site/ics/`, the RSS feed `site/feed.xml` and `site/sitemap.xml`.
 
-Les CTF vérifiés et laissés de côté (réservés aux lycéens, aux pros ou à des équipes choisies) sont dans [`data/exclus.md`](data/exclus.md), avec la raison.
+CTFs we checked and left out (high school only, professionals only, or invite only) are in [`data/excluded.md`](data/excluded.md), with the reason.
 
 ```mermaid
 flowchart LR
   A[data/events.yaml] --> C[scripts/build.py]
-  B[API CTFtime] --> F[scripts/fetch_ctftime.py] --> C
+  B[CTFtime API] --> F[scripts/fetch_ctftime.py] --> C
   C --> D[site/events.json]
-  C --> E[calendar.ics, calendar-sur-place.ics, ics/]
+  C --> E[calendar.ics, calendar-onsite.ics, ics/]
   C --> R[feed.xml]
-  D --> G[Site GitHub Pages]
+  D --> G[GitHub Pages site]
   D --> H[scripts/digest.py] --> I[Telegram]
 ```
 
-Pour garder la liste à jour : `scripts/stale.py` liste chaque jour les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent et les fiches anciennes, et `scripts/check_links.py` liste chaque lundi les liens morts (404 d'abord, puis les sites qui ne répondent pas aux serveurs de GitHub : à ouvrir à la main avant de changer le lien). Les deux écrivent dans le résumé de l'Action.
+To keep the list fresh: `scripts/stale.py` lists every day the finished CTFs (move to the next edition), estimated dates coming up and old entries, and `scripts/check_links.py` lists dead links every Monday. Both write to the Action's run summary.
 
-## Résumé de la semaine (Telegram)
+## Weekly digest (Telegram)
 
-`scripts/digest.py` écrit `site/digest.txt` : les inscriptions qui ferment dans 3 semaines, les visas à demander, les CTF sur place des 2 prochains mois (avec l'aide au voyage quand il y en a, et « à vérifier » pour ceux vus seulement sur CTFtime) et les CTF online des 2 prochaines semaines. Le site le publie à `/digest.txt`.
+`scripts/digest.py` writes `site/digest.txt`: registrations closing within 3 weeks, visas to apply for, on-site CTFs in the next 2 months and online CTFs in the next 2 weeks. The site serves it at `/digest.txt`.
 
-Pour le recevoir chaque lundi sur Telegram :
+To get it every Monday on Telegram:
 
-1. Crée un bot avec @BotFather et garde son token.
-2. Ajoute le bot à ton groupe ou ta chaîne, et récupère l'id du chat.
-3. Dans le dépôt : Settings > Secrets and variables > Actions, ajoute `TELEGRAM_BOT_TOKEN` et `TELEGRAM_CHAT_ID`.
+1. Create a bot with @BotFather and keep its token.
+2. Add the bot to your group or channel, and get the chat id.
+3. In the repo: Settings > Secrets and variables > Actions, add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 
-Sans ces secrets, l'Action n'envoie rien.
+Without these secrets, the Action sends nothing.
 
-## Lancer en local
+## Run it locally
 
 ```bash
 pip install -r requirements.txt
@@ -76,21 +77,15 @@ python -m http.server -d site 8000
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-bash scripts/check_all.sh           # tout, et s'arrête à la première erreur
+bash scripts/check_all.sh           # everything, stops at the first error
 ```
 
-Ou une par une : `python scripts/validate.py` (données), `python -m pytest -q tests` (build, .ics, CTFtime, liens), `node --test tests/status.test.js` (statuts, filtres et favoris du site).
+Or one at a time: `python scripts/validate.py` (data), `python -m pytest -q tests` (build, .ics, CTFtime, links), `node --test tests/status.test.js` (site statuses, filters and follows).
 
-## Déploiement
+## Deploy
 
-La GitHub Action `.github/workflows/update.yml` lance les tests, puis chaque jour refait les données et publie `site/` sur GitHub Pages (seulement quand le repo est public).
+The GitHub Action `.github/workflows/update.yml` runs the tests, then rebuilds the data every day and publishes `site/` to GitHub Pages.
 
-## Contribuer
+## Contribute
 
-Ajoute ou corrige un CTF dans `data/events.yaml` (les champs sont décrits en haut du fichier), ou ouvre une issue « Ajouter un CTF ». Le détail est dans [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## In English
-
-CTF Maroc is a calendar of Capture The Flag competitions that Moroccan university students (1st to 5th year) can actually join, with on-site events first: national CTFs in Morocco and international ones abroad. For each CTF it shows who can play, the qualifier and final dates, whether a Moroccan needs a visa and when to apply, and whether travel is covered.
-
-How it works: a hand-checked YAML list (`data/events.yaml`, validated by `scripts/validate.py`) is merged every day by a GitHub Action with upcoming events from the CTFtime API. `scripts/build.py` writes a static site (vanilla JS, no framework), two iCalendar feeds with reminders, one `.ics` per event, an RSS feed and a weekly digest that can be posted to Telegram. The site works offline as an installable web app. Python and Node tests run in CI before every deploy to GitHub Pages.
+Add or fix a CTF in `data/events.yaml` (fields are described at the top of the file), or open an “Add a CTF” issue. Details in [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,23 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:connected-africa-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
-SUMMARY:Connected Africa Summit CTF (date estimée)
+SUMMARY:Connected Africa Summit CTF (estimated date)
 LOCATION:Online
-DESCRIPTION:CTF online de 24 h pour étudiants en licence ou master (web\, 
- systèmes). Un enseignant doit inscrire l'équipe. Les meilleures équipes
-  présentent leurs solutions au sommet\, au Kenya. 2026 : inscriptions jus
- qu'au 17 avril\, CTF le 27 avril. Pays acceptés non précisés : vérifie
-  avant de t'inscrire. Dates 2027 estimées.\nhttps://connected.go.ke/ctf
+DESCRIPTION:24-hour online CTF for bachelor's or master's students (web\, s
+ ystems). A teacher must register the team. The best teams present their so
+ lutions at the summit in Kenya. 2026: registration until Apr 17\, CTF on A
+ pr 27. Eligible countries not stated: check before signing up. 2027 dates 
+ estimated.\nhttps://connected.go.ke/ctf
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Connected Africa Summit CTF (date estimée) dans 7 jours
+DESCRIPTION:Connected Africa Summit CTF (estimated date) in 7 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -25,20 +25,18 @@ UID:connected-africa-ctf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
-SUMMARY:Date limite d'inscription : Connected Africa Summit CTF
+SUMMARY:Registration deadline: Connected Africa Summit CTF
 LOCATION:Online
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : Connected Africa Summit CTF dans 7 
- jours
+DESCRIPTION:Registration deadline: Connected Africa Summit CTF in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : Connected Africa Summit CTF dans 1 
- jour
+DESCRIPTION:Registration deadline: Connected Africa Summit CTF in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

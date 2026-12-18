@@ -1,9 +1,9 @@
-"""Liste les fiches de data/events.yaml à revoir à la main :
-- CTF terminés : ajouter l'édition suivante (dates estimées) ;
-- dates estimées à moins de 45 jours : chercher l'annonce officielle ;
-- fiches pas vérifiées depuis 90 jours ;
-- dates estimées alors que CTFtime a une annonce qui ressemble (champ ctftime_keyword).
-Usage : python3 scripts/stale.py   (ne bloque jamais la CI : code de sortie 0)"""
+"""Lists the entries of data/events.yaml to review by hand:
+- finished CTFs: add the next edition (estimated dates);
+- estimated dates less than 45 days away: look for the official announcement;
+- entries not checked for 90 days;
+- estimated dates while CTFtime has a listing that looks like it (ctftime_keyword field).
+Usage: python3 scripts/stale.py   (never fails CI: exit code 0)"""
 import os
 import sys
 from datetime import date, timedelta
@@ -23,12 +23,12 @@ def review(events: list[dict], today: date) -> list[tuple[str, str, str]]:
     for e in events:
         start, end, checked = d(e.get("start")), d(e.get("end") or e.get("start")), d(e.get("checked"))
         if end and end < today:
-            rows.append(("terminé", e["id"], f"fini le {end} : ajoute l'édition suivante"))
+            rows.append(("finished", e["id"], f"ended {end}: add the next edition"))
             continue
         if start and not e.get("confirmed") and start <= today + timedelta(days=45):
-            rows.append(("date estimée", e["id"], f"commence le {start} : cherche l'annonce officielle"))
+            rows.append(("estimated date", e["id"], f"starts {start}: look for the official announcement"))
         if checked and checked < today - timedelta(days=90):
-            rows.append(("ancienne", e["id"], f"vérifiée le {checked}"))
+            rows.append(("old check", e["id"], f"checked {checked}"))
     return rows
 
 
@@ -40,7 +40,7 @@ def announced(events: list[dict], ctf: list[dict]) -> list[tuple[str, str, str]]
     for eid, c in build.ctftime_matches(cur, ctf).items():
         e = next(x for x in cur if x["id"] == eid)
         if not e.get("confirmed"):
-            rows.append(("annonce CTFtime", eid, f"« {c.get('title', '').strip()} » le {build.as_date(c.get('start'))} : mets les dates à jour ({c.get('ctftime_url')})"))
+            rows.append(("CTFtime listing", eid, f"\"{c.get('title', '').strip()}\" on {build.as_date(c.get('start'))}: update the dates ({c.get('ctftime_url')})"))
     return rows
 
 
@@ -51,8 +51,8 @@ def main(today: date | None = None) -> int:
     if path.exists():
         import json
         rows += announced(events, json.loads(path.read_text(encoding="utf-8")).get("events", []))
-    text = "\n".join(["## Fiches à revoir", "", "| Pourquoi | CTF | Détail |", "|---|---|---|",
-                      *(f"| {a} | {b} | {c} |" for a, b, c in rows)]) if rows else "Aucune fiche à revoir."
+    text = "\n".join(["## Entries to review", "", "| Why | CTF | Detail |", "|---|---|---|",
+                      *(f"| {a} | {b} | {c} |" for a, b, c in rows)]) if rows else "No entry to review."
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:

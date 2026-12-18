@@ -1,29 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:midnightsun-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270605
-SUMMARY:Finale : Midnight Sun CTF (date estimée)
-LOCATION:Stockholm\, Suède
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h les 11-12 
- avril\, finale sur place à Stockholm pendant la conférence Midnight Sun 
- (4-5 juin 2026\, Posthuset). Le site confirme l'édition 2027 mais pas enc
- ore ses dates. Les meilleures équipes des quals vont en finale. Ouvert à
-  tous\, pas réservé aux étudiants : niveau très élevé. Visa Schengen
-  nécessaire.\nhttps://conf.midnightsunctf.com/
+SUMMARY:Final: Midnight Sun CTF (estimated date)
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Estimated from 2026: 24-hour online quals Apr 11-12\, on-site f
+ inal in Stockholm during the Midnight Sun conference (Jun 4-5\, 2026\, Pos
+ thuset). The site confirms a 2027 edition but not its dates yet. Top quals
+  teams go to the final. Open to everyone\, not just students: very high le
+ vel. Schengen visa needed.\nhttps://conf.midnightsunctf.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Midnight Sun CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: Midnight Sun CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Midnight Sun CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: Midnight Sun CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -31,18 +30,18 @@ UID:midnightsun-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
-SUMMARY:Quals online : Midnight Sun CTF (date estimée)
+SUMMARY:Online quals: Midnight Sun CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://conf.midnightsunctf.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Midnight Sun CTF (date estimée) dans 7 jours
+DESCRIPTION:Online quals: Midnight Sun CTF (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Midnight Sun CTF (date estimée) dans 1 jour
+DESCRIPTION:Online quals: Midnight Sun CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

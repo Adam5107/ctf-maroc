@@ -1,23 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:arab-uni-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Arab Universities Cybersecurity CTF (date estimée)
+SUMMARY:Arab Universities Cybersecurity CTF (estimated date)
 LOCATION:Online
-DESCRIPTION:CTF online de 6 h (8 févr. 2025). Seuls les étudiants des uni
- versités inscrites peuvent jouer : demande à ton club ou à un prof d'in
- scrire l'université. Date 2027 estimée.\nhttps://cybertalents.com/compet
- itions/arab-universities-cybersecurity-ctf-competition-2025-1
+DESCRIPTION:6-hour online CTF (Feb 8\, 2025). Only students of registered u
+ niversities can play: ask your club or a professor to register your univer
+ sity. 2027 date estimated.\nhttps://cybertalents.com/competitions/arab-uni
+ versities-cybersecurity-ctf-competition-2025-1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Arab Universities Cybersecurity CTF (date estimée) dans 7 jour
- s
+DESCRIPTION:Arab Universities Cybersecurity CTF (estimated date) in 7 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

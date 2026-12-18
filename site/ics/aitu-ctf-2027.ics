@@ -1,35 +1,32 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aitu-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
-SUMMARY:Finale : AITU CTF (finale à Astana) (date estimée)
+SUMMARY:Final: AITU CTF (final in Astana) (estimated date)
 LOCATION:Astana\, Kazakhstan
-DESCRIPTION:Quals online de 12 h ouvertes au monde entier. Le top 10 du Kaz
- akhstan et le top 10 international vont en finale sur place (d'après le s
- ite de l'université \; CTFtime disait top 5) : un cyber range Red Team av
- ec Active Directory. 2026 : quals le 23 mars\, finale les 24-25 avril à A
- stana IT University\, avec des équipes d'Ouzbékistan\, du Japon\, de Cor
- ée du Sud\, du Viêt Nam et d'Égypte. Voyage et logement pas mentionnés
- . Pas de visa pour un Marocain au Kazakhstan\, mais une autorisation élec
- tronique (eTA) à demander en ligne avant le départ (d'après passportind
- ex.org\, décembre 2026). Dates 2027 estimées.\nhttps://astanait.edu.kz/e
- n/aitu-ctf
+DESCRIPTION:12-hour online quals open worldwide. The Kazakhstan top 10 and 
+ the international top 10 go to the on-site final (per the university's sit
+ e\; CTFtime said top 5): a Red Team cyber range with Active Directory. 202
+ 6: quals Mar 23\, final Apr 24-25 at Astana IT University\, with teams fro
+ m Uzbekistan\, Japan\, South Korea\, Vietnam and Egypt. Travel and accommo
+ dation not mentioned. No visa for Moroccans in Kazakhstan\, but an electro
+ nic travel authorization (eTA) to request online before you leave (passpor
+ tindex.org\, December 2026). 2027 dates estimated.\nhttps://astanait.edu.k
+ z/en/aitu-ctf
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : AITU CTF (finale à Astana) (date estimée) dans 14 jo
- urs
+DESCRIPTION:Final: AITU CTF (final in Astana) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : AITU CTF (finale à Astana) (date estimée) dans 3 jou
- rs
+DESCRIPTION:Final: AITU CTF (final in Astana) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -37,20 +34,20 @@ UID:aitu-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-SUMMARY:Quals online : AITU CTF (finale à Astana) (date estimée)
+SUMMARY:Online quals: AITU CTF (final in Astana) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://astanait.edu.kz/en/aitu-ctf
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : AITU CTF (finale à Astana) (date estimée) dans
-  7 jours
+DESCRIPTION:Online quals: AITU CTF (final in Astana) (estimated date) in 7 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : AITU CTF (finale à Astana) (date estimée) dans
-  1 jour
+DESCRIPTION:Online quals: AITU CTF (final in Astana) (estimated date) in 1 
+ day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

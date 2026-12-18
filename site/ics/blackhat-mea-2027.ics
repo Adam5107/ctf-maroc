@@ -1,29 +1,27 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:blackhat-mea-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270603
-SUMMARY:Finale : Black Hat MEA CTF — finale (date estimée)
-LOCATION:Riyad\, Arabie saoudite
-DESCRIPTION:Quals online (5 sept. 2026). Black Hat MEA reporté du 1-3 déc
- . 2026 au 31 mai-2 juin 2027 (annonce des organisateurs\, relayée par Int
- elligent CIO le 12 nov. 2026)\, dates de la finale à confirmer.\nhttps://
- blackhatmea.com/competition/capture-the-flag
+SUMMARY:Final: Black Hat MEA CTF final (estimated date)
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Online quals (Sep 5\, 2026). Black Hat MEA moved from Dec 1-3\,
+  2026 to May 31-Jun 2\, 2027 (organizers' announcement\, reported by Intel
+ ligent CIO on Nov 12\, 2026)\; final dates still to be confirmed.\nhttps:/
+ /blackhatmea.com/competition/capture-the-flag
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Black Hat MEA CTF — finale (date estimée) dans 14 j
- ours
+DESCRIPTION:Final: Black Hat MEA CTF final (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Black Hat MEA CTF — finale (date estimée) dans 3 jo
- urs
+DESCRIPTION:Final: Black Hat MEA CTF final (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -31,20 +29,19 @@ UID:blackhat-mea-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:Quals online : Black Hat MEA CTF — finale (date estimée)
+SUMMARY:Online quals: Black Hat MEA CTF final (estimated date)
 LOCATION:Online
 DESCRIPTION:https://blackhatmea.com/competition/capture-the-flag
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Black Hat MEA CTF — finale (date estimée) dan
- s 7 jours
+DESCRIPTION:Online quals: Black Hat MEA CTF final (estimated date) in 7 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Black Hat MEA CTF — finale (date estimée) dan
- s 1 jour
+DESCRIPTION:Online quals: Black Hat MEA CTF final (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

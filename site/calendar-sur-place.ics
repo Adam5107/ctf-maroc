@@ -1,8 +1,8 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:CTF Maroc — sur place
+X-WR-CALNAME:CTF Morocco: on-site CTFs
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
@@ -11,17 +11,17 @@ DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Root the Night: OffSec Dubai Chapter CTF 2026
-LOCATION:Dubai\, Émirats arabes unis
+LOCATION:Dubai\, United Arab Emirates
 DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3523/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Root the Night: OffSec Dubai Chapter CTF 2026 dans 14 jours
+DESCRIPTION:Root the Night: OffSec Dubai Chapter CTF 2026 in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Root the Night: OffSec Dubai Chapter CTF 2026 dans 3 jours
+DESCRIPTION:Root the Night: OffSec Dubai Chapter CTF 2026 in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -29,21 +29,21 @@ UID:securinets-finals-2026@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
-SUMMARY:Finale : Securinets CTF Finals 2026
-LOCATION:Tunis\, Tunisie
-DESCRIPTION:Quals online de 36 h (quals.securinets.tn). Top 10 internationa
- l + top 10 MENA vont en finale\, après un entretien technique. Vol et hô
- tel payés pour le top 2 international\, aide possible pour les autres. Pa
- s de visa pour un Marocain en Tunisie.\nhttps://ctftime.org/event/3520
+SUMMARY:Final: Securinets CTF Finals 2026
+LOCATION:Tunis\, Tunisia
+DESCRIPTION:36-hour online quals (quals.securinets.tn). The international t
+ op 10 and the MENA top 10 go to the final after a technical interview. Fli
+ ghts and hotel paid for the international top 2\, possible help for others
+ . No visa needed for Moroccans in Tunisia.\nhttps://ctftime.org/event/3520
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 14 jours
+DESCRIPTION:Final: Securinets CTF Finals 2026 in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 3 jours
+DESCRIPTION:Final: Securinets CTF Finals 2026 in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -51,18 +51,18 @@ UID:securinets-finals-2026-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261019
-SUMMARY:Quals online : Securinets CTF Finals 2026
+SUMMARY:Online quals: Securinets CTF Finals 2026
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3520
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 7 jours
+DESCRIPTION:Online quals: Securinets CTF Finals 2026 in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 1 jour
+DESCRIPTION:Online quals: Securinets CTF Finals 2026 in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -70,25 +70,24 @@ UID:insomnihack-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
-SUMMARY:Insomni'hack CTF (date estimée)
-LOCATION:Lausanne\, Suisse
-DESCRIPTION:Un des plus grands CTF sur place au monde\, gratuit mais sur in
- scription (environ 700 places)\, avec un classement séparé pour les équ
- ipes d'écoles et d'universités. Il se joue le vendredi soir\, dernier jo
- ur de la conférence (1er au 5 février 2027)\, jusqu'à 5 h. Un teaser on
- line a lieu environ 2 mois avant \; les meilleures équipes du teaser ont 
- l'hôtel payé. Un article dit que le CTF 2027 ne serait plus compétitif 
- : vérifie sur le site. Suisse : visa Schengen.\nhttps://insomnihack.ch/co
- ntests
+SUMMARY:Insomni'hack CTF (estimated date)
+LOCATION:Lausanne\, Switzerland
+DESCRIPTION:One of the world's biggest on-site CTFs\, free but with registr
+ ation (about 700 spots)\, with a separate ranking for school and universit
+ y teams. It runs on Friday evening\, the last day of the conference (Feb 1
+ -5\, 2027)\, until 5 am. An online teaser runs about 2 months before\; top
+  teaser teams get their hotel paid. One article says the 2027 CTF may no l
+ onger be competitive: check the site. Switzerland: Schengen visa.\nhttps:/
+ /insomnihack.ch/contests
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Insomni'hack CTF (date estimée) dans 14 jours
+DESCRIPTION:Insomni'hack CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Insomni'hack CTF (date estimée) dans 3 jours
+DESCRIPTION:Insomni'hack CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -96,26 +95,23 @@ UID:seccon-15@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
-SUMMARY:SECCON CTF 15 (finale internationale) (date estimée)
-LOCATION:Tokyo\, Japon
-DESCRIPTION:Les quals online de 24 h ne sont pas encore annoncées (13-14 d
- éc. en 2025). Les 8 meilleures équipes internationales vont en finale à
-  Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annon
- cée les 20 et 21 février 2027 à Tokyo (Asakusabashi). La finale a eu li
- eu pendant la conférence en 2026 : dates estimées. Visa requis pour le J
- apon (d'après passportindex.org\, décembre 2026).\nhttps://ctftime.org/e
- vent/3106
+SUMMARY:SECCON CTF 15 (international final) (estimated date)
+LOCATION:Tokyo\, Japan
+DESCRIPTION:The 24-hour online quals are not announced yet (Dec 13-14 in 20
+ 25). The top 8 international teams go to the final in Tokyo (Feb 28-Mar 1 
+ in 2026). The SECCON 15 Open Conference is announced for Feb 20-21\, 2027 
+ in Tokyo (Asakusabashi). The 2026 final ran during the conference\, so dat
+ es are estimated. Visa required for Japan (passportindex.org\, December 20
+ 26).\nhttps://ctftime.org/event/3106
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:SECCON CTF 15 (finale internationale) (date estimée) dans 14 j
- ours
+DESCRIPTION:SECCON CTF 15 (international final) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:SECCON CTF 15 (finale internationale) (date estimée) dans 3 jo
- urs
+DESCRIPTION:SECCON CTF 15 (international final) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -125,20 +121,20 @@ DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270311
 SUMMARY:European Cyber Cup (EC2)
 LOCATION:Lille\, France
-DESCRIPTION:Compétition par équipes d'écoles (catégorie étudiants) et 
- d'entreprises\, pendant le Forum INCYBER à Lille. Le site annonce les 9-1
- 0 mars 2027. Il ne dit pas si une école hors d'Europe peut inscrire une 
- équipe\, ni le prix : écrire aux organisateurs via le formulaire d'inscr
- iption. France : visa Schengen.\nhttps://european-cybercup.com/
+DESCRIPTION:Team competition for schools (student category) and companies d
+ uring the INCYBER Forum in Lille. The site announces Mar 9-10\, 2027. It d
+ oesn't say whether a school outside Europe can enter a team\, or the price
+ : contact the organizers through the sign-up form. France: Schengen visa.\
+ nhttps://european-cybercup.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:European Cyber Cup (EC2) dans 14 jours
+DESCRIPTION:European Cyber Cup (EC2) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:European Cyber Cup (EC2) dans 3 jours
+DESCRIPTION:European Cyber Cup (EC2) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -146,25 +142,24 @@ UID:hackday-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270314
-SUMMARY:Finale : HackDay (ESIEE Paris)
+SUMMARY:Final: HackDay (ESIEE Paris)
 LOCATION:Paris\, France
-DESCRIPTION:Dates 2027 annoncées sur le site : quals online du 29 au 31 ja
- nvier (48 h\, départ 20 h)\, puis les 25 meilleures équipes en finale de
-  24 h sur place à ESIEE Paris les 12 et 13 mars\, avec conférences et st
- ands le 12. Ouvert aux étudiants du supérieur (et aux lycéens)\, avec u
- n justificatif de scolarité à envoyer avant le dimanche 24 janvier\, 23 
- h 59. Le site ne dit pas si les équipes étrangères peuvent aller en fin
- ale : demande aux organisateurs avant de t'inscrire. France : visa Schenge
- n pour un Marocain.\nhttps://hackday.fr/
+DESCRIPTION:2027 dates on the site: online quals Jan 29-31 (48 h\, starting
+  8 pm)\, then the top 25 teams play a 24-hour on-site final at ESIEE Paris
+  on Mar 12-13\, with talks and stands on the 12th. Open to higher-educatio
+ n students (and high schoolers)\, with proof of enrollment due by Sunday J
+ an 24\, 11:59 pm. The site doesn't say whether foreign teams can go to the
+  final: ask the organizers before signing up. France: Schengen visa for Mo
+ roccans.\nhttps://hackday.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : HackDay (ESIEE Paris) dans 14 jours
+DESCRIPTION:Final: HackDay (ESIEE Paris) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : HackDay (ESIEE Paris) dans 3 jours
+DESCRIPTION:Final: HackDay (ESIEE Paris) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -172,18 +167,18 @@ UID:hackday-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
-SUMMARY:Quals online : HackDay (ESIEE Paris)
+SUMMARY:Online quals: HackDay (ESIEE Paris)
 LOCATION:Online
 DESCRIPTION:https://hackday.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : HackDay (ESIEE Paris) dans 7 jours
+DESCRIPTION:Online quals: HackDay (ESIEE Paris) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : HackDay (ESIEE Paris) dans 1 jour
+DESCRIPTION:Online quals: HackDay (ESIEE Paris) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -191,18 +186,18 @@ UID:hackday-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Date limite d'inscription : HackDay (ESIEE Paris)
+SUMMARY:Registration deadline: HackDay (ESIEE Paris)
 LOCATION:Paris\, France
 DESCRIPTION:https://hackday.fr/challenge/inscription/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : HackDay (ESIEE Paris) dans 7 jours
+DESCRIPTION:Registration deadline: HackDay (ESIEE Paris) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : HackDay (ESIEE Paris) dans 1 jour
+DESCRIPTION:Registration deadline: HackDay (ESIEE Paris) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -210,22 +205,21 @@ UID:ph0wn-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270314
-SUMMARY:Ph0wn CTF (objets connectés)
+SUMMARY:Ph0wn CTF (smart devices)
 LOCATION:Sophia Antipolis\, France
-DESCRIPTION:CTF sur place sur de vrais objets connectés (IoT\, matériel)\
- , avec des ateliers. Gratuit. Le site annonce les 12-13 mars 2027 et l'ouv
- erture des inscriptions en février 2027. Taille des équipes et nombre de
-  places : voir le site à l'ouverture. France : visa Schengen.\nhttps://ph
- 0wn.org/
+DESCRIPTION:On-site CTF on real smart devices (IoT\, hardware)\, with works
+ hops. Free. The site announces Mar 12-13\, 2027\, with registration openin
+ g in February 2027. Team size and number of spots: see the site when regis
+ tration opens. France: Schengen visa.\nhttps://ph0wn.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Ph0wn CTF (objets connectés) dans 14 jours
+DESCRIPTION:Ph0wn CTF (smart devices) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Ph0wn CTF (objets connectés) dans 3 jours
+DESCRIPTION:Ph0wn CTF (smart devices) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -233,27 +227,25 @@ UID:cau-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-SUMMARY:Finale : CAU CTF (Central Asian University) (date estimée)
-LOCATION:Tachkent\, Ouzbékistan
-DESCRIPTION:CTF sur place d'une journée\, ouvert aux étudiants de licence
-  (undergraduate) de toutes les universités du monde. 2026 : candidatures 
- jusqu'au 10 février\, quals online si besoin du 11 au 20 février\, équi
- pes retenues le 27 février\, finale le 26 mars. Repas et accès internet 
- offerts\, voyage non mentionné. Prix : 5 000\, 3 000 et 2 000 dollars. Da
- tes 2027 estimées. Ouzbékistan : e-visa pour un Marocain (site du minist
- ère des Affaires étrangères ouzbek).\nhttps://aihealth.centralasian.uz/
- ?p=305
+SUMMARY:Final: CAU CTF (Central Asian University) (estimated date)
+LOCATION:Tashkent\, Uzbekistan
+DESCRIPTION:One-day on-site CTF open to undergraduate students from any uni
+ versity in the world. 2026: applications until Feb 10\, online quals if ne
+ eded Feb 11-20\, teams selected Feb 27\, final Mar 26. Meals and internet 
+ provided\, travel not mentioned. Prizes: $5\,000\, $3\,000 and $2\,000. 20
+ 27 dates estimated. Uzbekistan: e-visa for Moroccans (Uzbek Ministry of Fo
+ reign Affairs website).\nhttps://aihealth.centralasian.uz/?p=305
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CAU CTF (Central Asian University) (date estimée) dan
- s 14 jours
+DESCRIPTION:Final: CAU CTF (Central Asian University) (estimated date) in 1
+ 4 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CAU CTF (Central Asian University) (date estimée) dan
- s 3 jours
+DESCRIPTION:Final: CAU CTF (Central Asian University) (estimated date) in 3
+  days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -261,20 +253,20 @@ UID:cau-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270221
-SUMMARY:Quals online : CAU CTF (Central Asian University) (date estimée)
+SUMMARY:Online quals: CAU CTF (Central Asian University) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://aihealth.centralasian.uz/?p=305
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CAU CTF (Central Asian University) (date estimé
- e) dans 7 jours
+DESCRIPTION:Online quals: CAU CTF (Central Asian University) (estimated dat
+ e) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CAU CTF (Central Asian University) (date estimé
- e) dans 1 jour
+DESCRIPTION:Online quals: CAU CTF (Central Asian University) (estimated dat
+ e) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -282,20 +274,20 @@ UID:cau-ctf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Date limite d'inscription : CAU CTF (Central Asian University)
-LOCATION:Tachkent\, Ouzbékistan
+SUMMARY:Registration deadline: CAU CTF (Central Asian University)
+LOCATION:Tashkent\, Uzbekistan
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : CAU CTF (Central Asian University) 
- dans 7 jours
+DESCRIPTION:Registration deadline: CAU CTF (Central Asian University) in 7 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : CAU CTF (Central Asian University) 
- dans 1 jour
+DESCRIPTION:Registration deadline: CAU CTF (Central Asian University) in 1 
+ day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -303,21 +295,21 @@ UID:citeflag-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
-SUMMARY:Quals online : CITEFLAG (date estimée)
-LOCATION:Online (finale à Tanger\, date pas annoncée)
-DESCRIPTION:Quals online de 24 h ouvertes à tous (3-4 avril en 2026\, de 2
- 3 h à 23 h heure du Maroc). Les 10 meilleures équipes de la division ét
- udiants marocains vont en finale sur place à Tanger. Organisé avec le CM
- C TTA de Tanger. Dates 2027 estimées.\nhttps://ctftime.org/event/3175
+SUMMARY:Online quals: CITEFLAG (estimated date)
+LOCATION:Online (final in Tangier\, date not announced)
+DESCRIPTION:24-hour online quals open to everyone (Apr 3-4 in 2026\, 11 pm 
+ to 11 pm Morocco time). The top 10 teams in the Moroccan student division 
+ go to the on-site final in Tangier. Run with CMC TTA Tangier. 2027 dates a
+ re estimated.\nhttps://ctftime.org/event/3175
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CITEFLAG (date estimée) dans 7 jours
+DESCRIPTION:Online quals: CITEFLAG (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CITEFLAG (date estimée) dans 1 jour
+DESCRIPTION:Online quals: CITEFLAG (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -325,22 +317,22 @@ UID:enset-challenge-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
-SUMMARY:ENSET Challenge CTF (date estimée)
-LOCATION:Mohammedia\, Maroc
-DESCRIPTION:Quals online\, puis les 10 meilleures équipes jouent la finale
-  de nuit sur place à l'ENSET (21 h - 9 h). En 2026 : finale du 16 au 17 a
- vril. Équipes de 3.\nhttps://gdg.community.dev/events/details/google-gdg-
- on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-moh
- ammedia-mohammedia-morocco-presents-enset-challenge-2026-ctf/
+SUMMARY:ENSET Challenge CTF (estimated date)
+LOCATION:Mohammedia\, Morocco
+DESCRIPTION:Online quals\, then the top 10 teams play an overnight on-site 
+ final at ENSET (9 pm to 9 am). In 2026: final on Apr 16-17. Teams of 3.\nh
+ ttps://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-n
+ ormale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-moro
+ cco-presents-enset-challenge-2026-ctf/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:ENSET Challenge CTF (date estimée) dans 14 jours
+DESCRIPTION:ENSET Challenge CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:ENSET Challenge CTF (date estimée) dans 3 jours
+DESCRIPTION:ENSET Challenge CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -348,21 +340,20 @@ UID:mcc-ensias-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
-SUMMARY:Moroccan Cybersecurity Camp (date estimée)
-LOCATION:Rabat\, Maroc
-DESCRIPTION:Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril\, CTF d
- e 12 h. 2026 : 17-19 avril (13e édition). Date 2027 estimée\, conditions
-  d'inscription pas encore publiées.\nhttps://www.infomediaire.net/?p=1943
- 52
+SUMMARY:Moroccan Cybersecurity Camp (estimated date)
+LOCATION:Rabat\, Morocco
+DESCRIPTION:3-day camp with an on-site CTF. 2025: Apr 4-6\, 12-hour CTF. 20
+ 26: Apr 17-19 (13th edition). 2027 date estimated\; registration rules not
+  published yet.\nhttps://www.infomediaire.net/?p=194352
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Moroccan Cybersecurity Camp (date estimée) dans 14 jours
+DESCRIPTION:Moroccan Cybersecurity Camp (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Moroccan Cybersecurity Camp (date estimée) dans 3 jours
+DESCRIPTION:Moroccan Cybersecurity Camp (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -370,29 +361,26 @@ UID:aitu-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
-SUMMARY:Finale : AITU CTF (finale à Astana) (date estimée)
+SUMMARY:Final: AITU CTF (final in Astana) (estimated date)
 LOCATION:Astana\, Kazakhstan
-DESCRIPTION:Quals online de 12 h ouvertes au monde entier. Le top 10 du Kaz
- akhstan et le top 10 international vont en finale sur place (d'après le s
- ite de l'université \; CTFtime disait top 5) : un cyber range Red Team av
- ec Active Directory. 2026 : quals le 23 mars\, finale les 24-25 avril à A
- stana IT University\, avec des équipes d'Ouzbékistan\, du Japon\, de Cor
- ée du Sud\, du Viêt Nam et d'Égypte. Voyage et logement pas mentionnés
- . Pas de visa pour un Marocain au Kazakhstan\, mais une autorisation élec
- tronique (eTA) à demander en ligne avant le départ (d'après passportind
- ex.org\, décembre 2026). Dates 2027 estimées.\nhttps://astanait.edu.kz/e
- n/aitu-ctf
+DESCRIPTION:12-hour online quals open worldwide. The Kazakhstan top 10 and 
+ the international top 10 go to the on-site final (per the university's sit
+ e\; CTFtime said top 5): a Red Team cyber range with Active Directory. 202
+ 6: quals Mar 23\, final Apr 24-25 at Astana IT University\, with teams fro
+ m Uzbekistan\, Japan\, South Korea\, Vietnam and Egypt. Travel and accommo
+ dation not mentioned. No visa for Moroccans in Kazakhstan\, but an electro
+ nic travel authorization (eTA) to request online before you leave (passpor
+ tindex.org\, December 2026). 2027 dates estimated.\nhttps://astanait.edu.k
+ z/en/aitu-ctf
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : AITU CTF (finale à Astana) (date estimée) dans 14 jo
- urs
+DESCRIPTION:Final: AITU CTF (final in Astana) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : AITU CTF (finale à Astana) (date estimée) dans 3 jou
- rs
+DESCRIPTION:Final: AITU CTF (final in Astana) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -400,20 +388,20 @@ UID:aitu-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-SUMMARY:Quals online : AITU CTF (finale à Astana) (date estimée)
+SUMMARY:Online quals: AITU CTF (final in Astana) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://astanait.edu.kz/en/aitu-ctf
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : AITU CTF (finale à Astana) (date estimée) dans
-  7 jours
+DESCRIPTION:Online quals: AITU CTF (final in Astana) (estimated date) in 7 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : AITU CTF (finale à Astana) (date estimée) dans
-  1 jour
+DESCRIPTION:Online quals: AITU CTF (final in Astana) (estimated date) in 1 
+ day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -421,23 +409,22 @@ UID:thcon-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:THCon CTF (date estimée)
+SUMMARY:THCon CTF (estimated date)
 LOCATION:Toulouse\, France
-DESCRIPTION:Conférences confirmées les 29 et 30 avril 2027 à l'universit
- é Paul Sabatier \; le CTF vient juste après\, d'où la date estimée. Su
- r place : sprint de 8 h\, avec un classement séparé du CTF à distance (
- 24 h\, ouvert à tous en ligne\, bon plan si tu n'as pas de visa). Web\, p
- wn\, reverse\, forensics\, crypto\, OSINT. France : visa Schengen.\nhttps:
- //thcon.party/
+DESCRIPTION:Talks confirmed for Apr 29-30\, 2027 at Université Paul Sabati
+ er\; the CTF comes right after\, hence the estimated date. On site: an 8-h
+ our sprint\, with a separate ranking from the remote CTF (24 h\, open to e
+ veryone online\, a good option if you have no visa). Web\, pwn\, reverse\,
+  forensics\, crypto\, OSINT. France: Schengen visa.\nhttps://thcon.party/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:THCon CTF (date estimée) dans 14 jours
+DESCRIPTION:THCon CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:THCon CTF (date estimée) dans 3 jours
+DESCRIPTION:THCon CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -445,20 +432,20 @@ UID:aisec-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:AISEC CTF 2027 — Secure the Dune
-LOCATION:Dakhla\, Maroc
-DESCRIPTION:20 h sur place\, équipes de 4 au plus. Compétition nationale 
- \; les conditions d'inscription ne sont pas encore publiées. Inscriptions
-  annoncées sur le Discord AISEC.\nhttps://aisec.uca.ma/ctf/index.html
+SUMMARY:AISEC CTF 2027: Secure the Dune
+LOCATION:Dakhla\, Morocco
+DESCRIPTION:20 hours on site\, teams of up to 4. National competition\; reg
+ istration rules are not published yet. Registration will be announced on t
+ he AISEC Discord.\nhttps://aisec.uca.ma/ctf/index.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:AISEC CTF 2027 — Secure the Dune dans 14 jours
+DESCRIPTION:AISEC CTF 2027: Secure the Dune in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:AISEC CTF 2027 — Secure the Dune dans 3 jours
+DESCRIPTION:AISEC CTF 2027: Secure the Dune in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -467,22 +454,21 @@ DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:NorthSec CTF 2027
-LOCATION:Montréal\, Canada
-DESCRIPTION:Un des plus grands CTF sur place d'Amérique du Nord : 48 h\, p
- lus de 90 équipes de 8\, pendant la conférence NorthSec (10 au 16 mai 20
- 27). Si ton équipe n'a pas 8 joueurs\, l'organisation la complète avec d
- 'autres. Billet étudiant bien moins cher que le billet normal. Canada : v
- isa de visiteur à demander tôt (plusieurs semaines).\nhttps://nsec.io/co
- mpetition/
+LOCATION:Montreal\, Canada
+DESCRIPTION:One of North America's biggest on-site CTFs: 48 hours\, 90+ tea
+ ms of 8\, during the NorthSec conference (May 10-16\, 2027). If your team 
+ has fewer than 8 players\, the organizers fill it with others. Student tic
+ kets cost much less than regular ones. Canada: visitor visa\, apply early 
+ (several weeks).\nhttps://nsec.io/competition/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:NorthSec CTF 2027 dans 14 jours
+DESCRIPTION:NorthSec CTF 2027 in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:NorthSec CTF 2027 dans 3 jours
+DESCRIPTION:NorthSec CTF 2027 in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -490,22 +476,22 @@ UID:breizhctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270523
-SUMMARY:BreizhCTF (date estimée)
+SUMMARY:BreizhCTF (estimated date)
 LOCATION:Rennes\, France
-DESCRIPTION:Grand CTF de nuit sur place à Rennes : 118 équipes d'écoles\
- , d'universités et d'entreprises en 2026\, 8 h de compétition\, avec un 
- salon emploi et formation le samedi. 2026 : vendredi 22 et samedi 23 mai. 
- Dates 2027 estimées. Prix du billet et taille des équipes : voir le site
- . France : visa Schengen.\nhttps://www.breizhctf.com/
+DESCRIPTION:Big overnight on-site CTF in Rennes: 118 teams from schools\, u
+ niversities and companies in 2026\, 8 hours of competition\, with a jobs a
+ nd training fair on Saturday. 2026: Friday May 22 and Saturday May 23. 202
+ 7 dates estimated. Ticket price and team size: see the site. France: Schen
+ gen visa.\nhttps://www.breizhctf.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:BreizhCTF (date estimée) dans 14 jours
+DESCRIPTION:BreizhCTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:BreizhCTF (date estimée) dans 3 jours
+DESCRIPTION:BreizhCTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -513,23 +499,21 @@ UID:blackhat-mea-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270603
-SUMMARY:Finale : Black Hat MEA CTF — finale (date estimée)
-LOCATION:Riyad\, Arabie saoudite
-DESCRIPTION:Quals online (5 sept. 2026). Black Hat MEA reporté du 1-3 déc
- . 2026 au 31 mai-2 juin 2027 (annonce des organisateurs\, relayée par Int
- elligent CIO le 12 nov. 2026)\, dates de la finale à confirmer.\nhttps://
- blackhatmea.com/competition/capture-the-flag
+SUMMARY:Final: Black Hat MEA CTF final (estimated date)
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Online quals (Sep 5\, 2026). Black Hat MEA moved from Dec 1-3\,
+  2026 to May 31-Jun 2\, 2027 (organizers' announcement\, reported by Intel
+ ligent CIO on Nov 12\, 2026)\; final dates still to be confirmed.\nhttps:/
+ /blackhatmea.com/competition/capture-the-flag
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Black Hat MEA CTF — finale (date estimée) dans 14 j
- ours
+DESCRIPTION:Final: Black Hat MEA CTF final (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Black Hat MEA CTF — finale (date estimée) dans 3 jo
- urs
+DESCRIPTION:Final: Black Hat MEA CTF final (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -537,20 +521,19 @@ UID:blackhat-mea-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:Quals online : Black Hat MEA CTF — finale (date estimée)
+SUMMARY:Online quals: Black Hat MEA CTF final (estimated date)
 LOCATION:Online
 DESCRIPTION:https://blackhatmea.com/competition/capture-the-flag
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Black Hat MEA CTF — finale (date estimée) dan
- s 7 jours
+DESCRIPTION:Online quals: Black Hat MEA CTF final (estimated date) in 7 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Black Hat MEA CTF — finale (date estimée) dan
- s 1 jour
+DESCRIPTION:Online quals: Black Hat MEA CTF final (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -558,23 +541,22 @@ UID:midnightsun-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270605
-SUMMARY:Finale : Midnight Sun CTF (date estimée)
-LOCATION:Stockholm\, Suède
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h les 11-12 
- avril\, finale sur place à Stockholm pendant la conférence Midnight Sun 
- (4-5 juin 2026\, Posthuset). Le site confirme l'édition 2027 mais pas enc
- ore ses dates. Les meilleures équipes des quals vont en finale. Ouvert à
-  tous\, pas réservé aux étudiants : niveau très élevé. Visa Schengen
-  nécessaire.\nhttps://conf.midnightsunctf.com/
+SUMMARY:Final: Midnight Sun CTF (estimated date)
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Estimated from 2026: 24-hour online quals Apr 11-12\, on-site f
+ inal in Stockholm during the Midnight Sun conference (Jun 4-5\, 2026\, Pos
+ thuset). The site confirms a 2027 edition but not its dates yet. Top quals
+  teams go to the final. Open to everyone\, not just students: very high le
+ vel. Schengen visa needed.\nhttps://conf.midnightsunctf.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Midnight Sun CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: Midnight Sun CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Midnight Sun CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: Midnight Sun CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -582,18 +564,18 @@ UID:midnightsun-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
-SUMMARY:Quals online : Midnight Sun CTF (date estimée)
+SUMMARY:Online quals: Midnight Sun CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://conf.midnightsunctf.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Midnight Sun CTF (date estimée) dans 7 jours
+DESCRIPTION:Online quals: Midnight Sun CTF (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Midnight Sun CTF (date estimée) dans 1 jour
+DESCRIPTION:Online quals: Midnight Sun CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -601,25 +583,25 @@ UID:midnight-flag-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:Finale : Midnight Flag CTF (ESNA\, Bretagne) (date estimée)
+SUMMARY:Final: Midnight Flag CTF (ESNA\, Brittany) (estimated date)
 LOCATION:Bruz (Rennes)\, France
-DESCRIPTION:Quals online ouvertes à tous les niveaux (13-15 mars 2026\, 75
- 6 équipes)\, puis finale sur place d'une journée à l'ESNA\, près de Re
- nnes\, en juin. En 2026\, 17 à 25 équipes en finale selon les sources\, 
- dont une dizaine d'étrangères (Corée\, Japon\, Jordanie\, Viêt Nam). V
- oyage et logement pas mentionnés. Dates 2027 estimées. France : visa Sch
- engen.\nhttps://ctf.midnightflag.fr/
+DESCRIPTION:Online quals open to all levels (Mar 13-15\, 2026\, 756 teams)\
+ , then a one-day on-site final at ESNA near Rennes in June. In 2026\, 17 t
+ o 25 teams reached the final depending on the source\, about ten of them f
+ rom abroad (Korea\, Japan\, Jordan\, Vietnam). Travel and accommodation no
+ t mentioned. 2027 dates estimated. France: Schengen visa.\nhttps://ctf.mid
+ nightflag.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Midnight Flag CTF (ESNA\, Bretagne) (date estimée) da
- ns 14 jours
+DESCRIPTION:Final: Midnight Flag CTF (ESNA\, Brittany) (estimated date) in 
+ 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Midnight Flag CTF (ESNA\, Bretagne) (date estimée) da
- ns 3 jours
+DESCRIPTION:Final: Midnight Flag CTF (ESNA\, Brittany) (estimated date) in 
+ 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -627,20 +609,20 @@ UID:midnight-flag-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
-SUMMARY:Quals online : Midnight Flag CTF (ESNA\, Bretagne) (date estimée)
+SUMMARY:Online quals: Midnight Flag CTF (ESNA\, Brittany) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctf.midnightflag.fr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Midnight Flag CTF (ESNA\, Bretagne) (date estim
- ée) dans 7 jours
+DESCRIPTION:Online quals: Midnight Flag CTF (ESNA\, Brittany) (estimated da
+ te) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Midnight Flag CTF (ESNA\, Bretagne) (date estim
- ée) dans 1 jour
+DESCRIPTION:Online quals: Midnight Flag CTF (ESNA\, Brittany) (estimated da
+ te) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -648,24 +630,24 @@ UID:greyctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
-SUMMARY:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée)
-LOCATION:Singapour
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h le 30 mai\
- , finale sur place à Singapour le 27 juin. Les meilleures équipes univer
- sitaires éligibles vont en finale : vérifier les règles d'éligibilité
-  sur le site. Singapour : e-visa à demander avant le départ (d'après pa
- ssportindex.org\, décembre 2026).\nhttps://ctf.nusgreyhats.org/
+SUMMARY:Final: Grey Cat The Flag (NUS Greyhats) (estimated date)
+LOCATION:Singapore
+DESCRIPTION:Estimated from 2026: 24-hour online quals on May 30\, on-site f
+ inal in Singapore on Jun 27. The best eligible university teams go to the 
+ final: check the eligibility rules on the site. Singapore: e-visa to reque
+ st before you travel (passportindex.org\, December 2026).\nhttps://ctf.nus
+ greyhats.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée) dans 
- 14 jours
+DESCRIPTION:Final: Grey Cat The Flag (NUS Greyhats) (estimated date) in 14 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée) dans 
- 3 jours
+DESCRIPTION:Final: Grey Cat The Flag (NUS Greyhats) (estimated date) in 3 d
+ ays
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -673,20 +655,20 @@ UID:greyctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
-SUMMARY:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
+SUMMARY:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctf.nusgreyhats.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
-  dans 7 jours
+DESCRIPTION:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
+  in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
-  dans 1 jour
+DESCRIPTION:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
+  in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -694,22 +676,22 @@ UID:lehack-wargame-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
-SUMMARY:leHACK\, CTF public (WarGame) (date estimée)
+SUMMARY:leHACK public CTF (WarGame) (estimated date)
 LOCATION:Paris\, France
-DESCRIPTION:CTF de nuit ouvert au public pendant la conférence leHACK\, un
- e des plus grandes en France. 2026 : conférence du 26 au 28 juin\, CTF du
-  samedi 20 h au dimanche 6 h. Apporte un câble réseau et ton chargeur. I
- l faut un billet pour la conférence. Dates 2027 estimées. France : visa 
- Schengen.\nhttps://lehack.org/challenges
+DESCRIPTION:Overnight CTF open to the public during leHACK\, one of France'
+ s biggest security conferences. 2026: conference Jun 26-28\, CTF from Satu
+ rday 8 pm to Sunday 6 am. Bring an Ethernet cable and your charger. You ne
+ ed a conference ticket. 2027 dates estimated. France: Schengen visa.\nhttp
+ s://lehack.org/challenges
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:leHACK\, CTF public (WarGame) (date estimée) dans 14 jours
+DESCRIPTION:leHACK public CTF (WarGame) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:leHACK\, CTF public (WarGame) (date estimée) dans 3 jours
+DESCRIPTION:leHACK public CTF (WarGame) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -717,26 +699,25 @@ UID:hacktheon-sejong-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270710
-SUMMARY:Finale : HackTheon Sejong (universitaires) (date estimée)
-LOCATION:Sejong\, Corée du Sud
-DESCRIPTION:Étudiants de licence ou cycle ingénieur\, pas de master. Divi
- sion Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avr
- il\, finale le 9 juillet\, inscriptions jusqu'au 22 avril. Pas de visa pou
- r la Corée\, mais une autorisation K-ETA à demander en ligne (d'après p
- assportindex.org\, décembre 2026).\nhttps://studentcompetitions.com/compe
- titions/2026-hacktheon-sejong-international-collegiate-cybersecurity-compe
- tition
+SUMMARY:Final: HackTheon Sejong (university division) (estimated date)
+LOCATION:Sejong\, South Korea
+DESCRIPTION:Undergraduate or engineering-cycle students\, no master's stude
+ nts. The Beginner B division is for non-Koreans only. 2026: online quals A
+ pr 25\, final Jul 9\, registration until Apr 22. No visa for Korea\, but a
+  K-ETA travel authorization to request online (passportindex.org\, Decembe
+ r 2026).\nhttps://studentcompetitions.com/competitions/2026-hacktheon-sejo
+ ng-international-collegiate-cybersecurity-competition
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : HackTheon Sejong (universitaires) (date estimée) dans
-  14 jours
+DESCRIPTION:Final: HackTheon Sejong (university division) (estimated date) 
+ in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : HackTheon Sejong (universitaires) (date estimée) dans
-  3 jours
+DESCRIPTION:Final: HackTheon Sejong (university division) (estimated date) 
+ in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -744,21 +725,22 @@ UID:hacktheon-sejong-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:Quals online : HackTheon Sejong (universitaires) (date estimée)
+SUMMARY:Online quals: HackTheon Sejong (university division) (estimated dat
+ e)
 LOCATION:Online
 DESCRIPTION:https://studentcompetitions.com/competitions/2026-hacktheon-sej
  ong-international-collegiate-cybersecurity-competition
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : HackTheon Sejong (universitaires) (date estimée
- ) dans 7 jours
+DESCRIPTION:Online quals: HackTheon Sejong (university division) (estimated
+  date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : HackTheon Sejong (universitaires) (date estimée
- ) dans 1 jour
+DESCRIPTION:Online quals: HackTheon Sejong (university division) (estimated
+  date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -766,20 +748,20 @@ UID:hacktheon-sejong-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:Date limite d'inscription : HackTheon Sejong (universitaires)
-LOCATION:Sejong\, Corée du Sud
+SUMMARY:Registration deadline: HackTheon Sejong (university division)
+LOCATION:Sejong\, South Korea
 DESCRIPTION:https://hacktheon.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : HackTheon Sejong (universitaires) d
- ans 7 jours
+DESCRIPTION:Registration deadline: HackTheon Sejong (university division) i
+ n 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : HackTheon Sejong (universitaires) d
- ans 1 jour
+DESCRIPTION:Registration deadline: HackTheon Sejong (university division) i
+ n 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -787,23 +769,22 @@ UID:codegate-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270724
-SUMMARY:Finale : CODEGATE CTF (date estimée)
-LOCATION:Séoul\, Corée du Sud
-DESCRIPTION:Dates estimées d'après 2026 (préliminaires online le 28 mars
- \, finale à la COEX de Séoul les 23-24 juillet). Division générale : 2
- 0 équipes en finale\, 4 joueurs sur place avec pièce d'identité. Divisi
- on Junior en solo pour les personnes nées en 2008 ou après. Pas de visa 
- pour la Corée\, mais une autorisation K-ETA à demander en ligne (d'aprè
- s passportindex.org\, décembre 2026).\nhttps://ctftime.org/event/3131
+SUMMARY:Final: CODEGATE CTF (estimated date)
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Estimated from 2026 (online prelims Mar 28\, final at COEX in S
+ eoul Jul 23-24). General division: 20 teams in the final\, 4 players on si
+ te with ID. Solo Junior division for people born in 2008 or later. No visa
+  for Korea\, but a K-ETA travel authorization to request online (passporti
+ ndex.org\, December 2026).\nhttps://ctftime.org/event/3131
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: CODEGATE CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: CODEGATE CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -811,18 +792,18 @@ UID:codegate-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Quals online : CODEGATE CTF (date estimée)
+SUMMARY:Online quals: CODEGATE CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3131
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 7 jours
+DESCRIPTION:Online quals: CODEGATE CTF (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 1 jour
+DESCRIPTION:Online quals: CODEGATE CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -830,28 +811,27 @@ UID:c2c-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270814
-SUMMARY:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée)
-LOCATION:À confirmer
-DESCRIPTION:Pas encore d'annonce pour 2027 sur incs-coe.org (18 déc. 2026)
- . Quals online en solo pour les étudiants de 18 ans ou plus\, inscrits av
- ec l'email de l'université. Les finalistes sont mélangés en équipes in
- ternationales de 5. Logement et repas offerts en finale\, voyage à ta cha
- rge. 2026 : inscription jusqu'au 13 février\, quals 14-15 février\, fina
- le à Bali 10-14 août. Le pays hôte change chaque année \; dates 2027 e
- stimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l
- 'Indonésie (d'après passportindex.org\, décembre 2026).\nhttps://c2c-ct
+SUMMARY:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+LOCATION:TBA
+DESCRIPTION:No 2027 announcement yet on incs-coe.org (Dec 18\, 2026). Solo 
+ online quals for students aged 18+\, signed up with a university email. Fi
+ nalists are mixed into international teams of 5. Accommodation and meals c
+ overed at the final\; travel is on you. 2026: registration until Feb 13\, 
+ quals Feb 14-15\, final in Bali Aug 10-14. The host country changes each y
+ ear\; 2027 dates estimated. If the final stays in Bali: e-visa or visa on 
+ arrival for Indonesia (passportindex.org\, December 2026).\nhttps://c2c-ct
  f2026.ui.ac.id/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
- ) dans 14 jours
+DESCRIPTION:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+  in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
- ) dans 3 jours
+DESCRIPTION:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+  in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -859,21 +839,21 @@ UID:c2c-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
-SUMMARY:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date estim
- ée)
+SUMMARY:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimated da
+ te)
 LOCATION:Online
 DESCRIPTION:https://c2c-ctf2026.ui.ac.id/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
- timée) dans 7 jours
+DESCRIPTION:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimate
+ d date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
- timée) dans 1 jour
+DESCRIPTION:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimate
+ d date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -881,20 +861,20 @@ UID:c2c-ctf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-CoE)
-LOCATION:À confirmer
+SUMMARY:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE)
+LOCATION:TBA
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
- CoE) dans 7 jours
+DESCRIPTION:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE) 
+ in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
- CoE) dans 1 jour
+DESCRIPTION:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE) 
+ in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -902,26 +882,25 @@ UID:teknofest-hackmasters-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270920
-SUMMARY:Finale : TEKNOFEST HackMasters (date estimée)
-LOCATION:À confirmer\, Turquie
-DESCRIPTION:Ouvert aux lycéens\, étudiants et jeunes diplômés de Turqui
- e et de l'étranger. Demi-finale online (CTF Jeopardy)\, puis finale sur p
- lace avec des scénarios d'incident. Les finalistes ont une aide pour le t
- ransport et le logement. Attention : les épreuves se font en turc. 2025 :
-  candidatures jusqu'au 31 mai\, demi-finale en août\, finale en septembre
-  à TEKNOFEST Istanbul. Dates 2027 estimées. Pas de visa pour un Marocain
-  jusqu'à 90 jours (ministère turc des Affaires étrangères\, décembre 
- 2026) \; passeport valide au moins 6 mois conseillé.\nhttps://teknofest.o
- rg/en/competitions/hackmasters/
+SUMMARY:Final: TEKNOFEST HackMasters (estimated date)
+LOCATION:TBA\, Turkey
+DESCRIPTION:Open to high school students\, university students and recent g
+ raduates from Turkey and abroad. Online semi-final (Jeopardy CTF)\, then a
+ n on-site final with incident scenarios. Finalists get help with travel an
+ d accommodation. Note: the challenges are in Turkish. 2025: applications u
+ ntil May 31\, semi-final in August\, final in September at TEKNOFEST Istan
+ bul. 2027 dates estimated. No visa for Moroccans up to 90 days (Turkish Mi
+ nistry of Foreign Affairs\, December 2026)\; a passport valid for at least
+  6 months is advised.\nhttps://teknofest.org/en/competitions/hackmasters/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : TEKNOFEST HackMasters (date estimée) dans 14 jours
+DESCRIPTION:Final: TEKNOFEST HackMasters (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : TEKNOFEST HackMasters (date estimée) dans 3 jours
+DESCRIPTION:Final: TEKNOFEST HackMasters (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -929,20 +908,18 @@ UID:teknofest-hackmasters-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270901
-SUMMARY:Quals online : TEKNOFEST HackMasters (date estimée)
+SUMMARY:Online quals: TEKNOFEST HackMasters (estimated date)
 LOCATION:Online
 DESCRIPTION:https://teknofest.org/en/competitions/hackmasters/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : TEKNOFEST HackMasters (date estimée) dans 7 jou
- rs
+DESCRIPTION:Online quals: TEKNOFEST HackMasters (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : TEKNOFEST HackMasters (date estimée) dans 1 jou
- r
+DESCRIPTION:Online quals: TEKNOFEST HackMasters (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -950,18 +927,18 @@ UID:teknofest-hackmasters-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-SUMMARY:Date limite d'inscription : TEKNOFEST HackMasters
-LOCATION:À confirmer\, Turquie
+SUMMARY:Registration deadline: TEKNOFEST HackMasters
+LOCATION:TBA\, Turkey
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : TEKNOFEST HackMasters dans 7 jours
+DESCRIPTION:Registration deadline: TEKNOFEST HackMasters in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : TEKNOFEST HackMasters dans 1 jour
+DESCRIPTION:Registration deadline: TEKNOFEST HackMasters in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -969,24 +946,22 @@ UID:ascwg-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:Arab Security Cyber Wargames (finale) (date estimée)
-LOCATION:Le Caire\, Égypte
-DESCRIPTION:Finale Jeopardy sur place pendant l'Arab Security Conference au
-  Caire (27-28 sept. en 2026 \; en 2023\, 10 équipes qualifiées). Les qua
- ls et les conditions de participation ne sont pas publiées : vérifier su
- r le site. Visa requis pour l'Égypte (d'après passportindex.org\, décem
- bre 2026).\nhttps://www.ascyberwargames.com/
+SUMMARY:Arab Security Cyber Wargames (final) (estimated date)
+LOCATION:Cairo\, Egypt
+DESCRIPTION:On-site Jeopardy final during the Arab Security Conference in C
+ airo (Sep 27-28 in 2026\; 10 qualified teams in 2023). Quals and eligibili
+ ty rules are not published: check the site. Visa required for Egypt (passp
+ ortindex.org\, December 2026).\nhttps://www.ascyberwargames.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Arab Security Cyber Wargames (finale) (date estimée) dans 14 j
- ours
+DESCRIPTION:Arab Security Cyber Wargames (final) (estimated date) in 14 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Arab Security Cyber Wargames (finale) (date estimée) dans 3 jo
- urs
+DESCRIPTION:Arab Security Cyber Wargames (final) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -994,28 +969,26 @@ UID:kaspersky-sas-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271024
-SUMMARY:Finale : Kaspersky{CTF} (finale au SAS) (date estimée)
-LOCATION:À confirmer
-DESCRIPTION:Quals online 24 h pour équipes universitaires ou d'entreprise 
- (inscription avec l'email de l'université). 5 ligues régionales\, dont M
- oyen-Orient\, Turquie et Afrique : le gagnant de chaque ligue est invité 
- en finale au Security Analyst Summit. 2026 : quals 29-30 août\, finale à
-  Bali 20-23 oct.\, gagnée côté MEA par l'équipe marocaine VoidSec. Dat
- es 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arriv
- ée pour l'Indonésie (d'après passportindex.org\, décembre 2026).\nhttp
- s://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-l
- a-finale-a-bali/365919
+SUMMARY:Final: Kaspersky{CTF} (final at SAS) (estimated date)
+LOCATION:TBA
+DESCRIPTION:24-hour online quals for university or company teams (sign up w
+ ith your university email). 5 regional leagues\, including Middle East\, T
+ urkey and Africa: each league winner is invited to the final at the Securi
+ ty Analyst Summit. 2026: quals Aug 29-30\, final in Bali Oct 20-23\, won o
+ n the MEA side by the Moroccan team VoidSec. 2027 dates estimated. If the 
+ final stays in Bali: e-visa or visa on arrival for Indonesia (passportinde
+ x.org\, December 2026).\nhttps://lematin.ma/hi-tech/cybersecurite-une-equi
+ pe-marocaine-qualifiee-pour-la-finale-a-bali/365919
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Kaspersky{CTF} (finale au SAS) (date estimée) dans 14
-  jours
+DESCRIPTION:Final: Kaspersky{CTF} (final at SAS) (estimated date) in 14 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Kaspersky{CTF} (finale au SAS) (date estimée) dans 3 
- jours
+DESCRIPTION:Final: Kaspersky{CTF} (final at SAS) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1023,21 +996,21 @@ UID:kaspersky-sas-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
-SUMMARY:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée)
+SUMMARY:Online quals: Kaspersky{CTF} (final at SAS) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-q
  ualifiee-pour-la-finale-a-bali/365919
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée) d
- ans 7 jours
+DESCRIPTION:Online quals: Kaspersky{CTF} (final at SAS) (estimated date) in
+  7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Kaspersky{CTF} (finale au SAS) (date estimée) d
- ans 1 jour
+DESCRIPTION:Online quals: Kaspersky{CTF} (final at SAS) (estimated date) in
+  1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1045,25 +1018,25 @@ UID:ctf-ac-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271101
-SUMMARY:Finale : CTF@AC (Politehnica Timișoara) (date estimée)
-LOCATION:Timișoara\, Roumanie
-DESCRIPTION:Quals online de 24 h\, puis finale sur place de 2 jours à Timi
- șoara. 2026 : quals les 25-26 avril (161 équipes)\, finale du 30 octobre
-  au 1er novembre (14 équipes). 3 000 euros de prix\, avec un classement u
- niversité (1 000\, 500 et 250 euros). Seuls les moins de 25 ans peuvent g
- agner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. R
- oumanie : visa Schengen.\nhttps://ctf.ac.upt.ro/
+SUMMARY:Final: CTF@AC (Politehnica Timișoara) (estimated date)
+LOCATION:Timișoara\, Romania
+DESCRIPTION:24-hour online quals\, then a 2-day on-site final in Timișoara
+ . 2026: quals Apr 25-26 (161 teams)\, final Oct 30-Nov 1 (14 teams). €3\
+ ,000 in prizes\, with a university ranking (€1\,000\, €500 and €250)
+ . Only players under 25 can win a prize. Travel and accommodation not ment
+ ioned. 2027 dates estimated. Romania: Schengen visa.\nhttps://ctf.ac.upt.r
+ o/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 1
- 4 jours
+DESCRIPTION:Final: CTF@AC (Politehnica Timișoara) (estimated date) in 14 d
+ ays
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 3
-  jours
+DESCRIPTION:Final: CTF@AC (Politehnica Timișoara) (estimated date) in 3 da
+ ys
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1071,20 +1044,20 @@ UID:ctf-ac-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
-SUMMARY:Quals online : CTF@AC (Politehnica Timișoara) (date estimée)
+SUMMARY:Online quals: CTF@AC (Politehnica Timișoara) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctf.ac.upt.ro/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
- dans 7 jours
+DESCRIPTION:Online quals: CTF@AC (Politehnica Timișoara) (estimated date) 
+ in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
- dans 1 jour
+DESCRIPTION:Online quals: CTF@AC (Politehnica Timișoara) (estimated date) 
+ in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1092,22 +1065,22 @@ UID:nullhat-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271101
-SUMMARY:Finale : NullHat (date estimée)
-LOCATION:Benguerir\, Maroc
-DESCRIPTION:2025 : 5 jours online puis 2 jours sur place au campus 1337 de 
- l'UM6P (31 oct.-1er nov.)\, 40 équipes d'écoles et universités marocain
- es\, 8 domaines dont l'AI hacking. Top 3 : certifications et crédits Hack
- erOne. Dates estimées.\nhttps://www.moroccoworldnews.com/2025/11/266220/n
- ullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
+SUMMARY:Final: NullHat (estimated date)
+LOCATION:Benguerir\, Morocco
+DESCRIPTION:2025: 5 days online\, then 2 days on site at the UM6P 1337 camp
+ us (Oct 31-Nov 1)\, 40 teams from Moroccan schools and universities\, 8 tr
+ acks including AI hacking. Top 3 got certifications and HackerOne credits.
+  Dates estimated.\nhttps://www.moroccoworldnews.com/2025/11/266220/nullhat
+ -2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : NullHat (date estimée) dans 14 jours
+DESCRIPTION:Final: NullHat (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : NullHat (date estimée) dans 3 jours
+DESCRIPTION:Final: NullHat (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1115,19 +1088,19 @@ UID:nullhat-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271030
-SUMMARY:Quals online : NullHat (date estimée)
+SUMMARY:Online quals: NullHat (estimated date)
 LOCATION:Online
 DESCRIPTION:https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-co
  nvenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : NullHat (date estimée) dans 7 jours
+DESCRIPTION:Online quals: NullHat (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : NullHat (date estimée) dans 1 jour
+DESCRIPTION:Online quals: NullHat (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1135,24 +1108,24 @@ UID:cyberlympics-africa-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
-SUMMARY:Finale : Cyberlympics Africa (finale sur place) (date estimée)
-LOCATION:À confirmer
-DESCRIPTION:Ouvert aux plus de 18 ans qui résident dans un pays africain\,
-  étudiants compris. Quals online pour choisir les meilleures équipes\, p
- uis finale de 24 h sur place. 2026 : quals du 14 au 15 août\, finale le 4
-  novembre à Nairobi. Dates 2027 estimées \; le pays de la finale peut ch
- anger. Voyage et frais pas indiqués.\nhttps://cyberlympics.africa/
+SUMMARY:Final: Cyberlympics Africa (on-site final) (estimated date)
+LOCATION:TBA
+DESCRIPTION:Open to people over 18 living in an African country\, students 
+ included. Online quals pick the best teams\, then a 24-hour on-site final.
+  2026: quals Aug 14-15\, final Nov 4 in Nairobi. 2027 dates estimated\; th
+ e final's country can change. Travel and costs not stated.\nhttps://cyberl
+ ympics.africa/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Cyberlympics Africa (finale sur place) (date estimée)
-  dans 14 jours
+DESCRIPTION:Final: Cyberlympics Africa (on-site final) (estimated date) in 
+ 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Cyberlympics Africa (finale sur place) (date estimée)
-  dans 3 jours
+DESCRIPTION:Final: Cyberlympics Africa (on-site final) (estimated date) in 
+ 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1160,21 +1133,20 @@ UID:cyberlympics-africa-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270815
-SUMMARY:Quals online : Cyberlympics Africa (finale sur place) (date estimé
- e)
+SUMMARY:Online quals: Cyberlympics Africa (on-site final) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://cyberlympics.africa/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Cyberlympics Africa (finale sur place) (date est
- imée) dans 7 jours
+DESCRIPTION:Online quals: Cyberlympics Africa (on-site final) (estimated da
+ te) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Cyberlympics Africa (finale sur place) (date est
- imée) dans 1 jour
+DESCRIPTION:Online quals: Cyberlympics Africa (on-site final) (estimated da
+ te) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1182,24 +1154,23 @@ UID:csaw-mena-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
-SUMMARY:CSAW MENA (finale) (date estimée)
-LOCATION:Abu Dhabi\, Émirats arabes unis
-DESCRIPTION:Pour étudiants universitaires de la région MENA\, finale sur 
- place à NYU Abu Dhabi. Plusieurs épreuves au choix : CTF\, LLM CTF\, Hac
- k My Robot (sécurité de robots\, 2e place 2026 pour une équipe tunisien
- ne de l'INSAT)\, Cyber Reasoning\, sécurité quantique\, recherche appliq
- uée. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée. La liste exact
- e des pays éligibles est sur csaw.io.\nhttps://nyuad.nyu.edu/en/events/20
- 26/november/csaw-2026.html
+SUMMARY:CSAW MENA (final) (estimated date)
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:For university students in the MENA region\, with an on-site fi
+ nal at NYU Abu Dhabi. Several tracks: CTF\, LLM CTF\, Hack My Robot (robot
+  security\; a Tunisian INSAT team placed 2nd in 2026)\, Cyber Reasoning\, 
+ quantum security\, applied research. 2025: Nov 6-8. 2026: Nov 12-14. 2027 
+ date estimated. The exact list of eligible countries is on csaw.io.\nhttps
+ ://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:CSAW MENA (finale) (date estimée) dans 14 jours
+DESCRIPTION:CSAW MENA (final) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:CSAW MENA (finale) (date estimée) dans 3 jours
+DESCRIPTION:CSAW MENA (final) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1207,22 +1178,22 @@ UID:grehack-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
-SUMMARY:GreHack CTF (date estimée)
+SUMMARY:GreHack CTF (estimated date)
 LOCATION:Grenoble\, France
-DESCRIPTION:CTF de 8 h le samedi\, pour débutants et confirmés : crypto\,
-  web\, forensics\, hardware. Apporte ton PC et un câble Ethernet. 2026 : 
- conférences le 13 novembre à Grenoble\, CTF le 14. Dates 2027 estimées.
-  Le billet étudiant part vite : surveille l'ouverture de la billetterie. 
- France : visa Schengen.\nhttps://grehack.fr/program
+DESCRIPTION:8-hour CTF on Saturday\, for beginners and experienced players:
+  crypto\, web\, forensics\, hardware. Bring your laptop and an Ethernet ca
+ ble. 2026: talks on Nov 13 in Grenoble\, CTF on the 14th. 2027 dates estim
+ ated. Student tickets sell out fast: watch for the ticket sale. France: Sc
+ hengen visa.\nhttps://grehack.fr/program
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:GreHack CTF (date estimée) dans 14 jours
+DESCRIPTION:GreHack CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:GreHack CTF (date estimée) dans 3 jours
+DESCRIPTION:GreHack CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1230,21 +1201,21 @@ UID:ecw-rennes-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-SUMMARY:Finale : European Cyber Week CTF (date estimée)
+SUMMARY:Final: European Cyber Week CTF (estimated date)
 LOCATION:Rennes\, France
-DESCRIPTION:Le format change selon les années : en 2025\, quals online du 
- 8 au 22 octobre puis finale à Rennes \; en 2026\, « CTF All Stars » ent
- re 14 équipes d'écoles de cybersécurité d'Europe (16-19 nov.). France 
- : visa Schengen pour un Marocain.\nhttps://ctftime.org/ctf/1420
+DESCRIPTION:The format changes from year to year: in 2025\, online quals Oc
+ t 8-22 then a final in Rennes\; in 2026\, a "CTF All Stars" between 14 Eur
+ opean cybersecurity school teams (Nov 16-19). France: Schengen visa for Mo
+ roccans.\nhttps://ctftime.org/ctf/1420
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : European Cyber Week CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: European Cyber Week CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : European Cyber Week CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: European Cyber Week CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1252,20 +1223,19 @@ UID:ecw-rennes-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271023
-SUMMARY:Quals online : European Cyber Week CTF (date estimée)
+SUMMARY:Online quals: European Cyber Week CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/ctf/1420
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : European Cyber Week CTF (date estimée) dans 7 j
- ours
+DESCRIPTION:Online quals: European Cyber Week CTF (estimated date) in 7 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : European Cyber Week CTF (date estimée) dans 1 j
- our
+DESCRIPTION:Online quals: European Cyber Week CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1273,22 +1243,21 @@ UID:defcamp-dctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271120
-SUMMARY:Finale : DefCamp CTF (D-CTF) (date estimée)
-LOCATION:Bucarest\, Roumanie
-DESCRIPTION:Quals online Jeopardy en septembre\, ouvertes à tous. Les meil
- leures équipes jouent la finale Attack & Defence sur place pendant DefCam
- p\, en novembre (19-20 nov. en 2026). Roumanie : visa Schengen pour un Mar
- ocain.\nhttps://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-th
- e-hacking-village/
+SUMMARY:Final: DefCamp CTF (D-CTF) (estimated date)
+LOCATION:Bucharest\, Romania
+DESCRIPTION:Online Jeopardy quals in September\, open to everyone. The top 
+ teams play the Attack & Defense final on site during DefCamp in November (
+ Nov 19-20 in 2026). Romania: Schengen visa for Moroccans.\nhttps://def.cam
+ p/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : DefCamp CTF (D-CTF) (date estimée) dans 14 jours
+DESCRIPTION:Final: DefCamp CTF (D-CTF) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : DefCamp CTF (D-CTF) (date estimée) dans 3 jours
+DESCRIPTION:Final: DefCamp CTF (D-CTF) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1296,19 +1265,19 @@ UID:defcamp-dctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
-SUMMARY:Quals online : DefCamp CTF (D-CTF) (date estimée)
+SUMMARY:Online quals: DefCamp CTF (D-CTF) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at
  -the-hacking-village/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : DefCamp CTF (D-CTF) (date estimée) dans 7 jours
+DESCRIPTION:Online quals: DefCamp CTF (D-CTF) (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : DefCamp CTF (D-CTF) (date estimée) dans 1 jour
+DESCRIPTION:Online quals: DefCamp CTF (D-CTF) (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1316,24 +1285,23 @@ UID:cyber-odyssey-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271208
-SUMMARY:Cyber Odyssey (date estimée)
-LOCATION:Khouribga\, Maroc
-DESCRIPTION:2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant 
- de 8 h pour clubs et écoles (25 équipes de 18 établissements)\, CTF pri
- ncipal de 24 h avec une division étudiants (10 équipes présélectionné
- es en octobre) et une division open. Aucune annonce d'une édition 2026 tr
- ouvée (recherche du 18 déc. 2026) : dates 2027 très incertaines.\nhttps
- ://fr.hespress.com/452460-cyber-odyssey-2025-un-rendez-vous-strategique-po
- ur-le-maroc-numerique.html
+SUMMARY:Cyber Odyssey (estimated date)
+LOCATION:Khouribga\, Morocco
+DESCRIPTION:2025: Dec 3-7 at the 1337 Khouribga campus. 8-hour beginner CTF
+  for clubs and schools (25 teams from 18 schools)\, plus a 24-hour main CT
+ F with a student division (10 teams pre-selected in October) and an open d
+ ivision. No 2026 edition found (searched Dec 18\, 2026)\, so 2027 dates ar
+ e very uncertain.\nhttps://fr.hespress.com/452460-cyber-odyssey-2025-un-re
+ ndez-vous-strategique-pour-le-maroc-numerique.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Cyber Odyssey (date estimée) dans 14 jours
+DESCRIPTION:Cyber Odyssey (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Cyber Odyssey (date estimée) dans 3 jours
+DESCRIPTION:Cyber Odyssey (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1341,25 +1309,25 @@ UID:nuit-du-hack-dakar-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271205
-SUMMARY:Nuit du Hack Dakar (date estimée)
-LOCATION:Dakar\, Sénégal
-DESCRIPTION:CTF de nuit sur place pour étudiants\, pros et chercheurs : qu
- alifications jusqu'à minuit\, puis finale Boot2Root de minuit à 6 h pour
-  les équipes qualifiées. 2026 : du vendredi 4 décembre 20 h au samedi 5
-  à 7 h\, environ 250 participants visés\, nouvelle catégorie ICS/SCADA.
-  L'article ne parle pas d'équipes étrangères : vérifie avant de réser
- ver. Dates 2027 estimées. Pas de visa pour un Marocain au Sénégal (d'ap
- rès passportindex.org\, décembre 2026).\nhttps://www.osiris.sn/nuit-du-h
- ack-dakar-2026-une-nuit-de-cybersecurite-les-4-et-5-decembre-avec-un.html
+SUMMARY:Nuit du Hack Dakar (estimated date)
+LOCATION:Dakar\, Senegal
+DESCRIPTION:Overnight on-site CTF for students\, professionals and research
+ ers: qualifiers until midnight\, then a Boot2Root final from midnight to 6
+  am for qualified teams. 2026: Friday Dec 4\, 8 pm to Saturday Dec 5\, 7 a
+ m\, about 250 participants expected\, new ICS/SCADA category. The article 
+ doesn't mention foreign teams: check before booking. 2027 dates estimated.
+  No visa for Moroccans in Senegal (passportindex.org\, December 2026).\nht
+ tps://www.osiris.sn/nuit-du-hack-dakar-2026-une-nuit-de-cybersecurite-les-
+ 4-et-5-decembre-avec-un.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Nuit du Hack Dakar (date estimée) dans 14 jours
+DESCRIPTION:Nuit du Hack Dakar (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Nuit du Hack Dakar (date estimée) dans 3 jours
+DESCRIPTION:Nuit du Hack Dakar (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1367,24 +1335,24 @@ UID:securinets-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271220
-SUMMARY:Finale : Securinets CTF 2027 (quals et finale) (date estimée)
-LOCATION:Tunis\, Tunisie
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 36 h à la mi-o
- ctobre\, finale sur place à l'INSAT mi-décembre. En 2026\, le top 10 int
- ernational et le top 10 MENA allaient en finale après un entretien techni
- que\, avec vol et hôtel payés pour le top 2 international. Pas de visa p
- our un Marocain en Tunisie.\nhttps://ctftime.org/event/3364
+SUMMARY:Final: Securinets CTF 2027 (quals and final) (estimated date)
+LOCATION:Tunis\, Tunisia
+DESCRIPTION:Estimated from 2026: 36-hour online quals in mid-October\, on-s
+ ite final at INSAT in mid-December. In 2026 the international top 10 and t
+ he MENA top 10 reached the final after a technical interview\, with flight
+ s and hotel paid for the international top 2. No visa needed for Moroccans
+  in Tunisia.\nhttps://ctftime.org/event/3364
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
- dans 14 jours
+DESCRIPTION:Final: Securinets CTF 2027 (quals and final) (estimated date) i
+ n 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
- dans 3 jours
+DESCRIPTION:Final: Securinets CTF 2027 (quals and final) (estimated date) i
+ n 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1392,21 +1360,21 @@ UID:securinets-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271018
-SUMMARY:Quals online : Securinets CTF 2027 (quals et finale) (date estimée
+SUMMARY:Online quals: Securinets CTF 2027 (quals and final) (estimated date
  )
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3364
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
- mée) dans 7 jours
+DESCRIPTION:Online quals: Securinets CTF 2027 (quals and final) (estimated 
+ date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
- mée) dans 1 jour
+DESCRIPTION:Online quals: Securinets CTF 2027 (quals and final) (estimated 
+ date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1414,26 +1382,26 @@ UID:cptc-13@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20280113
 DTEND;VALUE=DATE:20280116
-SUMMARY:Finale : CPTC (Collegiate Penetration Testing Competition) (date es
- timée)
-LOCATION:Rochester\, États-Unis
-DESCRIPTION:Pas un CTF classique : un vrai test d'intrusion avec rapport et
-  présentation devant un jury. L'université inscrit une équipe de 3 à 6
-  étudiants avec au moins un coach. Qualif en ligne dès septembre\, puis 
- régionale Moyen-Orient\, Afrique et Europe (25 oct. 2025\, organisée par
-  RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT
-  en janvier. Dates estimées. États-Unis : visa requis.\nhttps://cp.tc/
+SUMMARY:Final: CPTC (Collegiate Penetration Testing Competition) (estimated
+  date)
+LOCATION:Rochester\, United States
+DESCRIPTION:Not a classic CTF: a real penetration test with a report and a 
+ presentation to a jury. Your university registers a team of 3 to 6 student
+ s with at least one coach. Online qualifier from September\, then the Midd
+ le East\, Africa and Europe regional (Oct 25\, 2025\, run by RIT Dubai and
+  the University of Jordan). The winner goes to the final at RIT in January
+ . Dates estimated. United States: visa required.\nhttps://cp.tc/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
- e estimée) dans 14 jours
+DESCRIPTION:Final: CPTC (Collegiate Penetration Testing Competition) (estim
+ ated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CPTC (Collegiate Penetration Testing Competition) (dat
- e estimée) dans 3 jours
+DESCRIPTION:Final: CPTC (Collegiate Penetration Testing Competition) (estim
+ ated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1441,21 +1409,21 @@ UID:cptc-13-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271025
-SUMMARY:Quals online : CPTC (Collegiate Penetration Testing Competition) (d
- ate estimée)
+SUMMARY:Online quals: CPTC (Collegiate Penetration Testing Competition) (es
+ timated date)
 LOCATION:Online
 DESCRIPTION:https://cp.tc/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
- ) (date estimée) dans 7 jours
+DESCRIPTION:Online quals: CPTC (Collegiate Penetration Testing Competition)
+  (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CPTC (Collegiate Penetration Testing Competition
- ) (date estimée) dans 1 jour
+DESCRIPTION:Online quals: CPTC (Collegiate Penetration Testing Competition)
+  (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1463,25 +1431,23 @@ UID:lakectf-27-28@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20280428
 DTEND;VALUE=DATE:20280429
-SUMMARY:Finale : LakeCTF (finale à l'EPFL) (date estimée)
-LOCATION:Lausanne\, Suisse
-DESCRIPTION:Quals online de 24 h ouvertes à tous\, mais seul le top 10 des
-  équipes académiques (étudiants) est invité à la finale sur place à 
- l'EPFL\, logement payé \; le voyage n'est pas mentionné. Édition 2026-2
- 7 : quals du 27 au 28 nov. 2026 (déjà passées)\, finale vers début mai
-  2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivant
- e. Suisse : visa Schengen requis.\nhttps://lakectf.epfl.ch/
+SUMMARY:Final: LakeCTF (final at EPFL) (estimated date)
+LOCATION:Lausanne\, Switzerland
+DESCRIPTION:24-hour online quals open to everyone\, but only the top 10 aca
+ demic (student) teams are invited to the on-site final at EPFL\, with acco
+ mmodation paid\; travel isn't mentioned. 2026-27 edition: quals Nov 27-28\
+ , 2026 (already over)\, final around early May 2027 (May 1 in 2026). Dates
+  above are estimated for the next edition. Switzerland: Schengen visa requ
+ ired.\nhttps://lakectf.epfl.ch/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : LakeCTF (finale à l'EPFL) (date estimée) dans 14 jou
- rs
+DESCRIPTION:Final: LakeCTF (final at EPFL) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : LakeCTF (finale à l'EPFL) (date estimée) dans 3 jour
- s
+DESCRIPTION:Final: LakeCTF (final at EPFL) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1489,20 +1455,19 @@ UID:lakectf-27-28-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271128
-SUMMARY:Quals online : LakeCTF (finale à l'EPFL) (date estimée)
+SUMMARY:Online quals: LakeCTF (final at EPFL) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://lakectf.epfl.ch/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : LakeCTF (finale à l'EPFL) (date estimée) dans 
- 7 jours
+DESCRIPTION:Online quals: LakeCTF (final at EPFL) (estimated date) in 7 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : LakeCTF (finale à l'EPFL) (date estimée) dans 
- 1 jour
+DESCRIPTION:Online quals: LakeCTF (final at EPFL) (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,28 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nullhat-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271101
-SUMMARY:Finale : NullHat (date estimée)
-LOCATION:Benguerir\, Maroc
-DESCRIPTION:2025 : 5 jours online puis 2 jours sur place au campus 1337 de 
- l'UM6P (31 oct.-1er nov.)\, 40 équipes d'écoles et universités marocain
- es\, 8 domaines dont l'AI hacking. Top 3 : certifications et crédits Hack
- erOne. Dates estimées.\nhttps://www.moroccoworldnews.com/2025/11/266220/n
- ullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
+SUMMARY:Final: NullHat (estimated date)
+LOCATION:Benguerir\, Morocco
+DESCRIPTION:2025: 5 days online\, then 2 days on site at the UM6P 1337 camp
+ us (Oct 31-Nov 1)\, 40 teams from Moroccan schools and universities\, 8 tr
+ acks including AI hacking. Top 3 got certifications and HackerOne credits.
+  Dates estimated.\nhttps://www.moroccoworldnews.com/2025/11/266220/nullhat
+ -2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : NullHat (date estimée) dans 14 jours
+DESCRIPTION:Final: NullHat (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : NullHat (date estimée) dans 3 jours
+DESCRIPTION:Final: NullHat (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,19 +30,19 @@ UID:nullhat-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271030
-SUMMARY:Quals online : NullHat (date estimée)
+SUMMARY:Online quals: NullHat (estimated date)
 LOCATION:Online
 DESCRIPTION:https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-co
  nvenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : NullHat (date estimée) dans 7 jours
+DESCRIPTION:Online quals: NullHat (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : NullHat (date estimée) dans 1 jour
+DESCRIPTION:Online quals: NullHat (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

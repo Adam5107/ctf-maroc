@@ -1,26 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aisec-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:AISEC CTF 2027 — Secure the Dune
-LOCATION:Dakhla\, Maroc
-DESCRIPTION:20 h sur place\, équipes de 4 au plus. Compétition nationale 
- \; les conditions d'inscription ne sont pas encore publiées. Inscriptions
-  annoncées sur le Discord AISEC.\nhttps://aisec.uca.ma/ctf/index.html
+SUMMARY:AISEC CTF 2027: Secure the Dune
+LOCATION:Dakhla\, Morocco
+DESCRIPTION:20 hours on site\, teams of up to 4. National competition\; reg
+ istration rules are not published yet. Registration will be announced on t
+ he AISEC Discord.\nhttps://aisec.uca.ma/ctf/index.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:AISEC CTF 2027 — Secure the Dune dans 14 jours
+DESCRIPTION:AISEC CTF 2027: Secure the Dune in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:AISEC CTF 2027 — Secure the Dune dans 3 jours
+DESCRIPTION:AISEC CTF 2027: Secure the Dune in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

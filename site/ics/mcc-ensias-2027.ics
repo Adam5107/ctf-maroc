@@ -1,27 +1,26 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:mcc-ensias-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
-SUMMARY:Moroccan Cybersecurity Camp (date estimée)
-LOCATION:Rabat\, Maroc
-DESCRIPTION:Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril\, CTF d
- e 12 h. 2026 : 17-19 avril (13e édition). Date 2027 estimée\, conditions
-  d'inscription pas encore publiées.\nhttps://www.infomediaire.net/?p=1943
- 52
+SUMMARY:Moroccan Cybersecurity Camp (estimated date)
+LOCATION:Rabat\, Morocco
+DESCRIPTION:3-day camp with an on-site CTF. 2025: Apr 4-6\, 12-hour CTF. 20
+ 26: Apr 17-19 (13th edition). 2027 date estimated\; registration rules not
+  published yet.\nhttps://www.infomediaire.net/?p=194352
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Moroccan Cybersecurity Camp (date estimée) dans 14 jours
+DESCRIPTION:Moroccan Cybersecurity Camp (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Moroccan Cybersecurity Camp (date estimée) dans 3 jours
+DESCRIPTION:Moroccan Cybersecurity Camp (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

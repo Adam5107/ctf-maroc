@@ -1,33 +1,31 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cau-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-SUMMARY:Finale : CAU CTF (Central Asian University) (date estimée)
-LOCATION:Tachkent\, Ouzbékistan
-DESCRIPTION:CTF sur place d'une journée\, ouvert aux étudiants de licence
-  (undergraduate) de toutes les universités du monde. 2026 : candidatures 
- jusqu'au 10 février\, quals online si besoin du 11 au 20 février\, équi
- pes retenues le 27 février\, finale le 26 mars. Repas et accès internet 
- offerts\, voyage non mentionné. Prix : 5 000\, 3 000 et 2 000 dollars. Da
- tes 2027 estimées. Ouzbékistan : e-visa pour un Marocain (site du minist
- ère des Affaires étrangères ouzbek).\nhttps://aihealth.centralasian.uz/
- ?p=305
+SUMMARY:Final: CAU CTF (Central Asian University) (estimated date)
+LOCATION:Tashkent\, Uzbekistan
+DESCRIPTION:One-day on-site CTF open to undergraduate students from any uni
+ versity in the world. 2026: applications until Feb 10\, online quals if ne
+ eded Feb 11-20\, teams selected Feb 27\, final Mar 26. Meals and internet 
+ provided\, travel not mentioned. Prizes: $5\,000\, $3\,000 and $2\,000. 20
+ 27 dates estimated. Uzbekistan: e-visa for Moroccans (Uzbek Ministry of Fo
+ reign Affairs website).\nhttps://aihealth.centralasian.uz/?p=305
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CAU CTF (Central Asian University) (date estimée) dan
- s 14 jours
+DESCRIPTION:Final: CAU CTF (Central Asian University) (estimated date) in 1
+ 4 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CAU CTF (Central Asian University) (date estimée) dan
- s 3 jours
+DESCRIPTION:Final: CAU CTF (Central Asian University) (estimated date) in 3
+  days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -35,20 +33,20 @@ UID:cau-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270221
-SUMMARY:Quals online : CAU CTF (Central Asian University) (date estimée)
+SUMMARY:Online quals: CAU CTF (Central Asian University) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://aihealth.centralasian.uz/?p=305
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CAU CTF (Central Asian University) (date estimé
- e) dans 7 jours
+DESCRIPTION:Online quals: CAU CTF (Central Asian University) (estimated dat
+ e) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CAU CTF (Central Asian University) (date estimé
- e) dans 1 jour
+DESCRIPTION:Online quals: CAU CTF (Central Asian University) (estimated dat
+ e) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -56,20 +54,20 @@ UID:cau-ctf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Date limite d'inscription : CAU CTF (Central Asian University)
-LOCATION:Tachkent\, Ouzbékistan
+SUMMARY:Registration deadline: CAU CTF (Central Asian University)
+LOCATION:Tashkent\, Uzbekistan
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : CAU CTF (Central Asian University) 
- dans 7 jours
+DESCRIPTION:Registration deadline: CAU CTF (Central Asian University) in 7 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : CAU CTF (Central Asian University) 
- dans 1 jour
+DESCRIPTION:Registration deadline: CAU CTF (Central Asian University) in 1 
+ day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

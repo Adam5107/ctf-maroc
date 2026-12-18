@@ -1,5 +1,5 @@
-// Garde le calendrier lisible sans réseau (la dernière version vue) et le met à jour dès qu'il y a du réseau.
-const CACHE = 'ctf-maroc-v1';
+// Keeps the calendar readable offline (the last version seen) and updates it as soon as there's a network.
+const CACHE = 'ctf-maroc-v2';
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'events.json', 'favicon.svg', 'icon-192.png'];
 
 self.addEventListener('install', ev => {
@@ -12,7 +12,7 @@ self.addEventListener('activate', ev => {
     .then(() => self.clients.claim()));
 });
 
-// Réseau d'abord, car les données changent chaque jour ; le cache seulement hors ligne.
+// Network first, since the data changes daily; the cache only when offline.
 self.addEventListener('fetch', ev => {
   const req = ev.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;

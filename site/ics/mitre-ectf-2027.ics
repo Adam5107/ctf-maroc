@@ -1,27 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:mitre-ectf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270424
-SUMMARY:MITRE eCTF (CTF embarqué)
+SUMMARY:MITRE eCTF (embedded CTF)
 LOCATION:Online
-DESCRIPTION:CTF sur tout un semestre : l'équipe conçoit un système embar
- qué sécurisé\, puis attaque ceux des autres équipes. MITRE envoie les 
- cartes de développement. Le site donne : lancement le 20 janvier\, fin de
- s attaques le 14 avril\, remise des prix le 23 avril (en ligne ces deux de
- rnières années). Inscris-toi avant le 13 janvier pour être prêt au lan
- cement \; dernière limite le 31 janvier. Ouvert aux étudiants étrangers
-  de 18 ans et plus\, avec quelques exceptions : lire l'accord de participa
- tion. Pas de prix en argent pour les équipes hors des États-Unis. Très 
- bon projet de club.\nhttps://ectf.mitre.org/
+DESCRIPTION:A semester-long CTF: your team designs a secure embedded system
+ \, then attacks the other teams' designs. MITRE ships the dev boards. The 
+ site gives: kickoff Jan 20\, attack phase ends Apr 14\, awards Apr 23 (onl
+ ine the last two years). Register by Jan 13 to be ready for kickoff\; fina
+ l deadline Jan 31. Open to international students aged 18+\, with a few ex
+ ceptions: read the participation agreement. No cash prizes for teams outsi
+ de the US. Great club project.\nhttps://ectf.mitre.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:MITRE eCTF (CTF embarqué) dans 7 jours
+DESCRIPTION:MITRE eCTF (embedded CTF) in 7 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -29,20 +27,18 @@ UID:mitre-ectf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Date limite d'inscription : MITRE eCTF (CTF embarqué)
+SUMMARY:Registration deadline: MITRE eCTF (embedded CTF)
 LOCATION:Online
 DESCRIPTION:https://ectf.mitre.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : MITRE eCTF (CTF embarqué) dans 7 j
- ours
+DESCRIPTION:Registration deadline: MITRE eCTF (embedded CTF) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : MITRE eCTF (CTF embarqué) dans 1 j
- our
+DESCRIPTION:Registration deadline: MITRE eCTF (embedded CTF) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

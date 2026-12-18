@@ -1,30 +1,30 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:securinets-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271220
-SUMMARY:Finale : Securinets CTF 2027 (quals et finale) (date estimée)
-LOCATION:Tunis\, Tunisie
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 36 h à la mi-o
- ctobre\, finale sur place à l'INSAT mi-décembre. En 2026\, le top 10 int
- ernational et le top 10 MENA allaient en finale après un entretien techni
- que\, avec vol et hôtel payés pour le top 2 international. Pas de visa p
- our un Marocain en Tunisie.\nhttps://ctftime.org/event/3364
+SUMMARY:Final: Securinets CTF 2027 (quals and final) (estimated date)
+LOCATION:Tunis\, Tunisia
+DESCRIPTION:Estimated from 2026: 36-hour online quals in mid-October\, on-s
+ ite final at INSAT in mid-December. In 2026 the international top 10 and t
+ he MENA top 10 reached the final after a technical interview\, with flight
+ s and hotel paid for the international top 2. No visa needed for Moroccans
+  in Tunisia.\nhttps://ctftime.org/event/3364
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
- dans 14 jours
+DESCRIPTION:Final: Securinets CTF 2027 (quals and final) (estimated date) i
+ n 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Securinets CTF 2027 (quals et finale) (date estimée) 
- dans 3 jours
+DESCRIPTION:Final: Securinets CTF 2027 (quals and final) (estimated date) i
+ n 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -32,21 +32,21 @@ UID:securinets-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271018
-SUMMARY:Quals online : Securinets CTF 2027 (quals et finale) (date estimée
+SUMMARY:Online quals: Securinets CTF 2027 (quals and final) (estimated date
  )
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3364
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
- mée) dans 7 jours
+DESCRIPTION:Online quals: Securinets CTF 2027 (quals and final) (estimated 
+ date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Securinets CTF 2027 (quals et finale) (date esti
- mée) dans 1 jour
+DESCRIPTION:Online quals: Securinets CTF 2027 (quals and final) (estimated 
+ date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

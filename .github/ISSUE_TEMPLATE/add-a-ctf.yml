@@ -1,0 +1,32 @@
+name: Add a CTF
+description: Suggest a CTF open to university students in Morocco
+title: "[CTF] "
+labels: [new-ctf]
+body:
+  - type: input
+    id: name
+    attributes: {label: CTF name}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Official link (announcement, site or CTFtime)}
+    validations: {required: true}
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options: [On-site, Online quals + on-site final, Online]
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes: {label: City and country (if on-site)}
+  - type: input
+    id: dates
+    attributes: {label: Dates, placeholder: "2027-05-09 to 2027-05-10"}
+    validations: {required: true}
+  - type: input
+    id: deadline
+    attributes: {label: Registration deadline}
+  - type: textarea
+    id: rules
+    attributes: {label: Who can join (study years, team size, university email, fees, travel paid)}

@@ -1,23 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:picoctf-africa-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270319
-SUMMARY:picoCTF-Africa (date estimée)
+SUMMARY:picoCTF-Africa (estimated date)
 LOCATION:Online
-DESCRIPTION:Gratuit et fait pour débuter : classement Afrique dans picoCTF
- \, pour les étudiants de 13 à 25 ans d'un pays africain. Chaque année e
- n mars (2026 : 9-19 mars)\, avec des formations en ligne avant. Bon premie
- r CTF en 1re année.\nhttps://africa.engineering.cmu.edu/research/cybersec
- urity/cylab/picoctf.html
+DESCRIPTION:Free and made for beginners: an Africa ranking inside picoCTF\,
+  for students aged 13 to 25 from an African country. Every March (2026: Ma
+ r 9-19)\, with online training before. A good first CTF in 1st year.\nhttp
+ s://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:picoCTF-Africa (date estimée) dans 7 jours
+DESCRIPTION:picoCTF-Africa (estimated date) in 7 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

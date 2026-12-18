@@ -1,26 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dgssi-national-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270328
-SUMMARY:MACC\, Morocco Academia Cyber Competition (DGSSI) (date estimée)
+SUMMARY:MACC\, Morocco Academia Cyber Competition (DGSSI) (estimated date)
 LOCATION:Online
-DESCRIPTION:Compétition nationale de la DGSSI pour les étudiants des univ
- ersités et grandes écoles\, publiques et privées. Les dates ci-dessus v
- ont des quals à la finale. Dates estimées d'après 2026 : inscriptions d
- u 16 février au 2 mars\, quals online du 9 au 15 mars\, finale online le 
- 28 mars (15 h)\, remise des prix au GITEX Africa à Marrakech le 8 avril. 
- En 2026 : 1 156 équipes de plus de 100 établissements \; 1er ENIAD Berka
- ne\, 2e 1337\, 3e UM6P.\nhttps://macc26.sec-dojo.com/
+DESCRIPTION:DGSSI's national competition for students of public and private
+  universities and engineering schools. The dates above run from the quals 
+ to the final. Estimated from 2026: registration Feb 16 to Mar 2\, online q
+ uals Mar 9 to 15\, online final Mar 28 (3 pm)\, awards at GITEX Africa in 
+ Marrakech on Apr 8. In 2026: 1\,156 teams from over 100 schools\; 1st ENIA
+ D Berkane\, 2nd 1337\, 3rd UM6P.\nhttps://macc26.sec-dojo.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:MACC\, Morocco Academia Cyber Competition (DGSSI) (date estimé
- e) dans 7 jours
+DESCRIPTION:MACC\, Morocco Academia Cyber Competition (DGSSI) (estimated da
+ te) in 7 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -28,21 +27,21 @@ UID:dgssi-national-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:Date limite d'inscription : MACC\, Morocco Academia Cyber Competiti
- on (DGSSI)
+SUMMARY:Registration deadline: MACC\, Morocco Academia Cyber Competition (D
+ GSSI)
 LOCATION:Online
 DESCRIPTION:https://macc26.sec-dojo.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : MACC\, Morocco Academia Cyber Compe
- tition (DGSSI) dans 7 jours
+DESCRIPTION:Registration deadline: MACC\, Morocco Academia Cyber Competitio
+ n (DGSSI) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : MACC\, Morocco Academia Cyber Compe
- tition (DGSSI) dans 1 jour
+DESCRIPTION:Registration deadline: MACC\, Morocco Academia Cyber Competitio
+ n (DGSSI) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

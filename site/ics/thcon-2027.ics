@@ -1,29 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:thcon-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:THCon CTF (date estimée)
+SUMMARY:THCon CTF (estimated date)
 LOCATION:Toulouse\, France
-DESCRIPTION:Conférences confirmées les 29 et 30 avril 2027 à l'universit
- é Paul Sabatier \; le CTF vient juste après\, d'où la date estimée. Su
- r place : sprint de 8 h\, avec un classement séparé du CTF à distance (
- 24 h\, ouvert à tous en ligne\, bon plan si tu n'as pas de visa). Web\, p
- wn\, reverse\, forensics\, crypto\, OSINT. France : visa Schengen.\nhttps:
- //thcon.party/
+DESCRIPTION:Talks confirmed for Apr 29-30\, 2027 at Université Paul Sabati
+ er\; the CTF comes right after\, hence the estimated date. On site: an 8-h
+ our sprint\, with a separate ranking from the remote CTF (24 h\, open to e
+ veryone online\, a good option if you have no visa). Web\, pwn\, reverse\,
+  forensics\, crypto\, OSINT. France: Schengen visa.\nhttps://thcon.party/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:THCon CTF (date estimée) dans 14 jours
+DESCRIPTION:THCon CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:THCon CTF (date estimée) dans 3 jours
+DESCRIPTION:THCon CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

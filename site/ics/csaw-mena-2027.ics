@@ -1,30 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:csaw-mena-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
-SUMMARY:CSAW MENA (finale) (date estimée)
-LOCATION:Abu Dhabi\, Émirats arabes unis
-DESCRIPTION:Pour étudiants universitaires de la région MENA\, finale sur 
- place à NYU Abu Dhabi. Plusieurs épreuves au choix : CTF\, LLM CTF\, Hac
- k My Robot (sécurité de robots\, 2e place 2026 pour une équipe tunisien
- ne de l'INSAT)\, Cyber Reasoning\, sécurité quantique\, recherche appliq
- uée. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée. La liste exact
- e des pays éligibles est sur csaw.io.\nhttps://nyuad.nyu.edu/en/events/20
- 26/november/csaw-2026.html
+SUMMARY:CSAW MENA (final) (estimated date)
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:For university students in the MENA region\, with an on-site fi
+ nal at NYU Abu Dhabi. Several tracks: CTF\, LLM CTF\, Hack My Robot (robot
+  security\; a Tunisian INSAT team placed 2nd in 2026)\, Cyber Reasoning\, 
+ quantum security\, applied research. 2025: Nov 6-8. 2026: Nov 12-14. 2027 
+ date estimated. The exact list of eligible countries is on csaw.io.\nhttps
+ ://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:CSAW MENA (finale) (date estimée) dans 14 jours
+DESCRIPTION:CSAW MENA (final) (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:CSAW MENA (finale) (date estimée) dans 3 jours
+DESCRIPTION:CSAW MENA (final) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

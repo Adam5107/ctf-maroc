@@ -1,27 +1,27 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:securinets-finals-2026@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
-SUMMARY:Finale : Securinets CTF Finals 2026
-LOCATION:Tunis\, Tunisie
-DESCRIPTION:Quals online de 36 h (quals.securinets.tn). Top 10 internationa
- l + top 10 MENA vont en finale\, après un entretien technique. Vol et hô
- tel payés pour le top 2 international\, aide possible pour les autres. Pa
- s de visa pour un Marocain en Tunisie.\nhttps://ctftime.org/event/3520
+SUMMARY:Final: Securinets CTF Finals 2026
+LOCATION:Tunis\, Tunisia
+DESCRIPTION:36-hour online quals (quals.securinets.tn). The international t
+ op 10 and the MENA top 10 go to the final after a technical interview. Fli
+ ghts and hotel paid for the international top 2\, possible help for others
+ . No visa needed for Moroccans in Tunisia.\nhttps://ctftime.org/event/3520
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 14 jours
+DESCRIPTION:Final: Securinets CTF Finals 2026 in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Securinets CTF Finals 2026 dans 3 jours
+DESCRIPTION:Final: Securinets CTF Finals 2026 in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -29,18 +29,18 @@ UID:securinets-finals-2026-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261019
-SUMMARY:Quals online : Securinets CTF Finals 2026
+SUMMARY:Online quals: Securinets CTF Finals 2026
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3520
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 7 jours
+DESCRIPTION:Online quals: Securinets CTF Finals 2026 in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Securinets CTF Finals 2026 dans 1 jour
+DESCRIPTION:Online quals: Securinets CTF Finals 2026 in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

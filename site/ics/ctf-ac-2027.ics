@@ -1,31 +1,31 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ctf-ac-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271101
-SUMMARY:Finale : CTF@AC (Politehnica Timișoara) (date estimée)
-LOCATION:Timișoara\, Roumanie
-DESCRIPTION:Quals online de 24 h\, puis finale sur place de 2 jours à Timi
- șoara. 2026 : quals les 25-26 avril (161 équipes)\, finale du 30 octobre
-  au 1er novembre (14 équipes). 3 000 euros de prix\, avec un classement u
- niversité (1 000\, 500 et 250 euros). Seuls les moins de 25 ans peuvent g
- agner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. R
- oumanie : visa Schengen.\nhttps://ctf.ac.upt.ro/
+SUMMARY:Final: CTF@AC (Politehnica Timișoara) (estimated date)
+LOCATION:Timișoara\, Romania
+DESCRIPTION:24-hour online quals\, then a 2-day on-site final in Timișoara
+ . 2026: quals Apr 25-26 (161 teams)\, final Oct 30-Nov 1 (14 teams). €3\
+ ,000 in prizes\, with a university ranking (€1\,000\, €500 and €250)
+ . Only players under 25 can win a prize. Travel and accommodation not ment
+ ioned. 2027 dates estimated. Romania: Schengen visa.\nhttps://ctf.ac.upt.r
+ o/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 1
- 4 jours
+DESCRIPTION:Final: CTF@AC (Politehnica Timișoara) (estimated date) in 14 d
+ ays
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CTF@AC (Politehnica Timișoara) (date estimée) dans 3
-  jours
+DESCRIPTION:Final: CTF@AC (Politehnica Timișoara) (estimated date) in 3 da
+ ys
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -33,20 +33,20 @@ UID:ctf-ac-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
-SUMMARY:Quals online : CTF@AC (Politehnica Timișoara) (date estimée)
+SUMMARY:Online quals: CTF@AC (Politehnica Timișoara) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctf.ac.upt.ro/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
- dans 7 jours
+DESCRIPTION:Online quals: CTF@AC (Politehnica Timișoara) (estimated date) 
+ in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CTF@AC (Politehnica Timișoara) (date estimée) 
- dans 1 jour
+DESCRIPTION:Online quals: CTF@AC (Politehnica Timișoara) (estimated date) 
+ in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

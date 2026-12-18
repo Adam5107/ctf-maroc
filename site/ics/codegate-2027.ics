@@ -1,29 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:codegate-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270724
-SUMMARY:Finale : CODEGATE CTF (date estimée)
-LOCATION:Séoul\, Corée du Sud
-DESCRIPTION:Dates estimées d'après 2026 (préliminaires online le 28 mars
- \, finale à la COEX de Séoul les 23-24 juillet). Division générale : 2
- 0 équipes en finale\, 4 joueurs sur place avec pièce d'identité. Divisi
- on Junior en solo pour les personnes nées en 2008 ou après. Pas de visa 
- pour la Corée\, mais une autorisation K-ETA à demander en ligne (d'aprè
- s passportindex.org\, décembre 2026).\nhttps://ctftime.org/event/3131
+SUMMARY:Final: CODEGATE CTF (estimated date)
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Estimated from 2026 (online prelims Mar 28\, final at COEX in S
+ eoul Jul 23-24). General division: 20 teams in the final\, 4 players on si
+ te with ID. Solo Junior division for people born in 2008 or later. No visa
+  for Korea\, but a K-ETA travel authorization to request online (passporti
+ ndex.org\, December 2026).\nhttps://ctftime.org/event/3131
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 14 jours
+DESCRIPTION:Final: CODEGATE CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : CODEGATE CTF (date estimée) dans 3 jours
+DESCRIPTION:Final: CODEGATE CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -31,18 +30,18 @@ UID:codegate-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Quals online : CODEGATE CTF (date estimée)
+SUMMARY:Online quals: CODEGATE CTF (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctftime.org/event/3131
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 7 jours
+DESCRIPTION:Online quals: CODEGATE CTF (estimated date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : CODEGATE CTF (date estimée) dans 1 jour
+DESCRIPTION:Online quals: CODEGATE CTF (estimated date) in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

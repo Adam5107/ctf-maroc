@@ -1,33 +1,32 @@
 # yaml-language-server: $schema=events.schema.json
-# Liste tenue à la main des CTF pour étudiants marocains (1re à 5e année).
-# Priorité : CTF sur place (au Maroc et à l'étranger). Les CTF online viennent après.
+# Hand-curated list of CTFs for Moroccan university students (1st to 5th year).
+# Priority: on-site CTFs (in Morocco and abroad). Online CTFs come second.
 #
-# Champs :
-#   id, name, organizer, url, source        identité et lien officiel
-#   format        onsite | hybrid (quals online + finale sur place) | online
-#   city, country, venue
-#   start, end    AAAA-MM-JJ
-#   confirmed     true si les dates viennent d'une annonce officielle, false si estimées
-#   checked       AAAA-MM-JJ : dernière vérification des infos à la source (optionnel)
-#   final_tbd     true si start/end sont les quals online et que la date de la finale sur place n'est pas annoncée (optionnel)
-#   reg_deadline  AAAA-MM-JJ ou null ; reg_url
-#   years         années d'études acceptées (1 à 5)
+# Fields:
+#   id, name, organizer, url, source        identity and official link
+#   format        onsite | hybrid (online quals + on-site final) | online
+#   city, country, venue                    in English ("Morocco", "TBA" if unknown)
+#   start, end    YYYY-MM-DD
+#   confirmed     true if dates come from an official announcement, false if estimated
+#   checked       YYYY-MM-DD: last time the info was checked at the source (optional)
+#   final_tbd     true if start/end are the online quals and the on-site final date is not announced (optional)
+#   reg_deadline  YYYY-MM-DD or null; reg_url
+#   years         study years accepted (1 to 5)
 #   eligibility   open | students_morocco | students_any | academic_email | uni_registered | qualified
 #   level         beginner | intermediate | advanced
-#   team          ex. "1-4" ; fees ; travel_covered (yes|partial|no|unknown, partial = logement payé ou voyage payé pour une partie des équipes) ; visa (none|required|unknown) pour un Marocain
-#   quals_start, quals_end   dates des qualifications online, si la finale est sur place
-#   notes
+#   team          e.g. "1-4"; fees ("free", "unknown" or text); travel_covered (yes|partial|no|unknown, partial = accommodation paid or travel paid for some teams); visa (none|required|unknown) for a Moroccan passport
+#   quals_start, quals_end   online qualifier dates, if the final is on site
+#   notes         in English, shown on the site
 
-# ---------- Sur place au Maroc ----------
 - id: aisec-2027
-  name: AISEC CTF 2027 — Secure the Dune
+  name: "AISEC CTF 2027: Secure the Dune"
   organizer: Club GCDSTE, ENSA Marrakech (AISEC, UCA)
   url: https://aisec.uca.ma/ctf/index.html
   source: https://aisec.uca.ma/ctf/index.html
   format: onsite
   city: Dakhla
-  country: Maroc
-  venue: Lieu annoncé bientôt
+  country: Morocco
+  venue: Venue to be announced
   start: 2027-05-09
   end: 2027-05-09
   confirmed: true
@@ -38,20 +37,20 @@
   eligibility: open
   level: intermediate
   team: "1-4"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC."
+  notes: "20 hours on site, teams of up to 4. National competition; registration rules are not published yet. Registration will be announced on the AISEC Discord."
 
 - id: dgssi-national-2027
   name: MACC, Morocco Academia Cyber Competition (DGSSI)
-  organizer: DGSSI avec SecDojo
+  organizer: DGSSI with SecDojo
   url: https://macc26.sec-dojo.com/
   source: https://macc26.sec-dojo.com/
   format: online
   city: Online
-  country: Maroc
-  venue: "Online (remise des prix au GITEX Africa, Marrakech)"
+  country: Morocco
+  venue: "Online (awards at GITEX Africa, Marrakech)"
   start: 2027-03-08
   end: 2027-03-27
   confirmed: false
@@ -61,21 +60,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_morocco
   level: beginner
-  team: "jusqu'à 5, même établissement"
-  fees: gratuit
+  team: "up to 5, same school"
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Compétition nationale de la DGSSI pour les étudiants des universités et grandes écoles, publiques et privées. Les dates ci-dessus vont des quals à la finale. Dates estimées d'après 2026 : inscriptions du 16 février au 2 mars, quals online du 9 au 15 mars, finale online le 28 mars (15 h), remise des prix au GITEX Africa à Marrakech le 8 avril. En 2026 : 1 156 équipes de plus de 100 établissements ; 1er ENIAD Berkane, 2e 1337, 3e UM6P."
+  notes: "DGSSI's national competition for students of public and private universities and engineering schools. The dates above run from the quals to the final. Estimated from 2026: registration Feb 16 to Mar 2, online quals Mar 9 to 15, online final Mar 28 (3 pm), awards at GITEX Africa in Marrakech on Apr 8. In 2026: 1,156 teams from over 100 schools; 1st ENIAD Berkane, 2nd 1337, 3rd UM6P."
 
 - id: citeflag-2027
   name: CITEFLAG
-  organizer: CITEFLAG avec le CMC TTA (Tanger)
+  organizer: CITEFLAG with CMC TTA (Tangier)
   url: https://ctftime.org/event/3175
   source: https://ctftime.org/event/3175
   ctftime_keyword: citeflag
   format: hybrid
-  city: Tanger
-  country: Maroc
+  city: Tangier
+  country: Morocco
   venue: CMC Tanger
   start: 2027-04-02
   end: 2027-04-03
@@ -87,11 +86,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_morocco
   level: intermediate
-  team: "équipe"
-  fees: inconnu
+  team: "size not stated"
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "Quals online de 24 h ouvertes à tous (3-4 avril en 2026, de 23 h à 23 h heure du Maroc). Les 10 meilleures équipes de la division étudiants marocains vont en finale sur place à Tanger. Organisé avec le CMC TTA de Tanger. Dates 2027 estimées."
+  notes: "24-hour online quals open to everyone (Apr 3-4 in 2026, 11 pm to 11 pm Morocco time). The top 10 teams in the Moroccan student division go to the on-site final in Tangier. Run with CMC TTA Tangier. 2027 dates are estimated."
 
 - id: enset-challenge-2027
   name: ENSET Challenge CTF
@@ -100,7 +99,7 @@
   source: https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-enset-challenge-2026-ctf/
   format: hybrid
   city: Mohammedia
-  country: Maroc
+  country: Morocco
   venue: ENSET Mohammedia
   start: 2027-04-15
   end: 2027-04-16
@@ -112,10 +111,10 @@
   eligibility: students_morocco
   level: beginner
   team: "3"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "Quals online, puis les 10 meilleures équipes jouent la finale de nuit sur place à l'ENSET (21 h - 9 h). En 2026 : finale du 16 au 17 avril. Équipes de 3."
+  notes: "Online quals, then the top 10 teams play an overnight on-site final at ENSET (9 pm to 9 am). In 2026: final on Apr 16-17. Teams of 3."
 
 - id: mcc-ensias-2027
   name: Moroccan Cybersecurity Camp
@@ -124,7 +123,7 @@
   source: https://www.infomediaire.net/?p=194352
   format: onsite
   city: Rabat
-  country: Maroc
+  country: Morocco
   venue: ENSIAS
   start: 2027-04-16
   end: 2027-04-18
@@ -136,21 +135,21 @@
   eligibility: students_morocco
   level: intermediate
   team: "2-4"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "Camp de 3 jours avec un CTF sur place. 2025 : 4-6 avril, CTF de 12 h. 2026 : 17-19 avril (13e édition). Date 2027 estimée, conditions d'inscription pas encore publiées."
+  notes: "3-day camp with an on-site CTF. 2025: Apr 4-6, 12-hour CTF. 2026: Apr 17-19 (13th edition). 2027 date estimated; registration rules not published yet."
 
 - id: nullhat-2027
   name: NullHat
-  organizer: EliteSec (UM6P) avec 1337
+  organizer: EliteSec (UM6P) with 1337
   url: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
   source: https://www.moroccoworldnews.com/2025/11/266220/nullhat-2025-convenes-hackers-coders-and-cyber-warriors-at-um6p-1337/
   ctftime_keyword: nullhat
   format: hybrid
   city: Benguerir
-  country: Maroc
-  venue: Campus UM6P / 1337
+  country: Morocco
+  venue: UM6P / 1337 campus
   quals_start: 2027-10-25
   quals_end: 2027-10-29
   start: 2027-10-30
@@ -163,10 +162,10 @@
   eligibility: students_morocco
   level: intermediate
   team: "3"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "2025 : 5 jours online puis 2 jours sur place au campus 1337 de l'UM6P (31 oct.-1er nov.), 40 équipes d'écoles et universités marocaines, 8 domaines dont l'AI hacking. Top 3 : certifications et crédits HackerOne. Dates estimées."
+  notes: "2025: 5 days online, then 2 days on site at the UM6P 1337 campus (Oct 31-Nov 1), 40 teams from Moroccan schools and universities, 8 tracks including AI hacking. Top 3 got certifications and HackerOne credits. Dates estimated."
 
 - id: cyber-odyssey-2027
   name: Cyber Odyssey
@@ -175,8 +174,8 @@
   source: https://fr.hespress.com/452460-cyber-odyssey-2025-un-rendez-vous-strategique-pour-le-maroc-numerique.html
   format: onsite
   city: Khouribga
-  country: Maroc
-  venue: Campus 1337 Khouribga
+  country: Morocco
+  venue: 1337 Khouribga campus
   start: 2027-12-03
   end: 2027-12-07
   confirmed: false
@@ -186,13 +185,13 @@
   years: [1, 2, 3, 4, 5]
   eligibility: qualified
   level: beginner
-  team: "équipe"
-  fees: inconnu
+  team: "size not stated"
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "2025 : du 3 au 7 déc. au campus 1337 Khouribga. CTF débutant de 8 h pour clubs et écoles (25 équipes de 18 établissements), CTF principal de 24 h avec une division étudiants (10 équipes présélectionnées en octobre) et une division open. Aucune annonce d'une édition 2026 trouvée (recherche du 18 déc. 2026) : dates 2027 très incertaines."
+  notes: "2025: Dec 3-7 at the 1337 Khouribga campus. 8-hour beginner CTF for clubs and schools (25 teams from 18 schools), plus a 24-hour main CTF with a student division (10 teams pre-selected in October) and an open division. No 2026 edition found (searched Dec 18, 2026), so 2027 dates are very uncertain."
 
-# ---------- Sur place à l'étranger ----------
+# ---------- On-site abroad ----------
 - id: securinets-finals-2026
   ctftime_id: 3520
   name: Securinets CTF Finals 2026
@@ -201,7 +200,7 @@
   source: https://ctftime.org/event/3520
   format: onsite
   city: Tunis
-  country: Tunisie
+  country: Tunisia
   venue: INSAT
   quals_start: 2026-10-17
   quals_end: 2026-10-18
@@ -214,21 +213,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: qualified
   level: advanced
-  team: "équipe"
-  fees: inconnu
+  team: "size not stated"
+  fees: unknown
   travel_covered: partial
   visa: none
-  notes: "Quals online de 36 h (quals.securinets.tn). Top 10 international + top 10 MENA vont en finale, après un entretien technique. Vol et hôtel payés pour le top 2 international, aide possible pour les autres. Pas de visa pour un Marocain en Tunisie."
+  notes: "36-hour online quals (quals.securinets.tn). The international top 10 and the MENA top 10 go to the final after a technical interview. Flights and hotel paid for the international top 2, possible help for others. No visa needed for Moroccans in Tunisia."
 
 - id: securinets-2027
-  name: Securinets CTF 2027 (quals et finale)
+  name: Securinets CTF 2027 (quals and final)
   organizer: Securinets, INSAT
   url: https://ctftime.org/event/3364
   source: https://ctftime.org/event/3364
   ctftime_keyword: securinets
   format: hybrid
   city: Tunis
-  country: Tunisie
+  country: Tunisia
   venue: INSAT
   quals_start: 2027-10-16
   quals_end: 2027-10-17
@@ -242,20 +241,20 @@
   eligibility: open
   level: advanced
   team: null
-  fees: inconnu
+  fees: unknown
   travel_covered: partial
   visa: none
-  notes: "Dates estimées d'après 2026 : quals online de 36 h à la mi-octobre, finale sur place à l'INSAT mi-décembre. En 2026, le top 10 international et le top 10 MENA allaient en finale après un entretien technique, avec vol et hôtel payés pour le top 2 international. Pas de visa pour un Marocain en Tunisie."
+  notes: "Estimated from 2026: 36-hour online quals in mid-October, on-site final at INSAT in mid-December. In 2026 the international top 10 and the MENA top 10 reached the final after a technical interview, with flights and hotel paid for the international top 2. No visa needed for Moroccans in Tunisia."
 
 - id: blackhat-mea-2027
-  name: Black Hat MEA CTF — finale
+  name: Black Hat MEA CTF final
   organizer: Black Hat MEA / SAFCSP
   url: https://blackhatmea.com/competition/capture-the-flag
   source: https://blackhatmea.com/competition/capture-the-flag
   ctftime_keyword: blackhatmea
   format: hybrid
-  city: Riyad
-  country: Arabie saoudite
+  city: Riyadh
+  country: Saudi Arabia
   venue: Black Hat MEA
   quals_start: 2026-09-05
   quals_end: 2026-09-05
@@ -269,19 +268,19 @@
   eligibility: qualified
   level: advanced
   team: "3-5"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Quals online (5 sept. 2026). Black Hat MEA reporté du 1-3 déc. 2026 au 31 mai-2 juin 2027 (annonce des organisateurs, relayée par Intelligent CIO le 12 nov. 2026), dates de la finale à confirmer."
+  notes: "Online quals (Sep 5, 2026). Black Hat MEA moved from Dec 1-3, 2026 to May 31-Jun 2, 2027 (organizers' announcement, reported by Intelligent CIO on Nov 12, 2026); final dates still to be confirmed."
 
 - id: csaw-mena-2027
-  name: CSAW MENA (finale)
+  name: CSAW MENA (final)
   organizer: NYU Abu Dhabi
   url: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
   source: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
   format: hybrid
   city: Abu Dhabi
-  country: Émirats arabes unis
+  country: United Arab Emirates
   venue: NYU Abu Dhabi
   start: 2027-11-05
   end: 2027-11-07
@@ -292,13 +291,13 @@
   eligibility: qualified
   level: advanced
   team: "2-4"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: required
   checked: 2026-12-18
-  notes: "Pour étudiants universitaires de la région MENA, finale sur place à NYU Abu Dhabi. Plusieurs épreuves au choix : CTF, LLM CTF, Hack My Robot (sécurité de robots, 2e place 2026 pour une équipe tunisienne de l'INSAT), Cyber Reasoning, sécurité quantique, recherche appliquée. 2025 : 6-8 nov. 2026 : 12-14 nov. Date 2027 estimée. La liste exacte des pays éligibles est sur csaw.io."
+  notes: "For university students in the MENA region, with an on-site final at NYU Abu Dhabi. Several tracks: CTF, LLM CTF, Hack My Robot (robot security; a Tunisian INSAT team placed 2nd in 2026), Cyber Reasoning, quantum security, applied research. 2025: Nov 6-8. 2026: Nov 12-14. 2027 date estimated. The exact list of eligible countries is on csaw.io."
 
-# ---------- Online (étudiants) ----------
+# ---------- Online (students) ----------
 - id: htb-uni-2027
   name: HTB University CTF
   organizer: Hack The Box
@@ -317,16 +316,16 @@
   years: [1, 2, 3, 4, 5]
   eligibility: uni_registered
   level: intermediate
-  team: "équipe d'université"
-  fees: gratuit
+  team: "university team"
+  fees: free
   travel_covered: unknown
   visa: none
   checked: 2026-12-17
-  notes: "Chaque année en décembre (2024 : 13-15 déc.). Inscription avec l'email universitaire ; si l'université n'est pas listée, un prof signe le formulaire gratuit de HTB, quelques semaines avant."
+  notes: "Every December (2024: Dec 13-15). Sign up with your university email; if your university isn't listed, a professor signs HTB's free form a few weeks before."
 
 - id: mitre-ectf-2027
-  name: MITRE eCTF (CTF embarqué)
-  organizer: MITRE (États-Unis)
+  name: MITRE eCTF (embedded CTF)
+  organizer: MITRE (United States)
   url: https://ectf.mitre.org/
   source: https://ectf.mitre.org/
   ctftime_keyword: ectf
@@ -343,11 +342,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: advanced
-  team: "taille libre (3 à 10 conseillé), avec un prof encadrant"
-  fees: gratuit
+  team: "any size (3 to 10 advised), with a supervising teacher"
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "CTF sur tout un semestre : l'équipe conçoit un système embarqué sécurisé, puis attaque ceux des autres équipes. MITRE envoie les cartes de développement. Le site donne : lancement le 20 janvier, fin des attaques le 14 avril, remise des prix le 23 avril (en ligne ces deux dernières années). Inscris-toi avant le 13 janvier pour être prêt au lancement ; dernière limite le 31 janvier. Ouvert aux étudiants étrangers de 18 ans et plus, avec quelques exceptions : lire l'accord de participation. Pas de prix en argent pour les équipes hors des États-Unis. Très bon projet de club."
+  notes: "A semester-long CTF: your team designs a secure embedded system, then attacks the other teams' designs. MITRE ships the dev boards. The site gives: kickoff Jan 20, attack phase ends Apr 14, awards Apr 23 (online the last two years). Register by Jan 13 to be ready for kickoff; final deadline Jan 31. Open to international students aged 18+, with a few exceptions: read the participation agreement. No cash prizes for teams outside the US. Great club project."
 
 - id: arab-uni-2027
   name: Arab Universities Cybersecurity CTF
@@ -368,14 +367,14 @@
   eligibility: uni_registered
   level: intermediate
   team: "2-3"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "CTF online de 6 h (8 févr. 2025). Seuls les étudiants des universités inscrites peuvent jouer : demande à ton club ou à un prof d'inscrire l'université. Date 2027 estimée."
+  notes: "6-hour online CTF (Feb 8, 2025). Only students of registered universities can play: ask your club or a professor to register your university. 2027 date estimated."
 
 - id: ctf-404-2027
   name: 404 CTF
-  organizer: DGSE et Télécom SudParis (France)
+  organizer: DGSE and Télécom SudParis (France)
   url: https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/
   source: https://www.telecom-sudparis.eu/en/evenement/cybersecurity-challenge-404-ctf/
   ctftime_keyword: 404 ctf
@@ -393,10 +392,10 @@
   eligibility: open
   level: beginner
   team: null
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Grand CTF online en français, ouvert à tous et pour tous les niveaux, sur trois semaines : on peut s'inscrire pendant toute la compétition. 2026 : 16 mai au 7 juin, inscriptions dès le 30 avril, remise des prix à VivaTech à Paris. Dates 2027 estimées. Bon pour s'entraîner avant un CTF sur place."
+  notes: "Big online CTF in French, open to everyone at every level, over three weeks; you can join any time during the event. 2026: May 16 to Jun 7, registration from Apr 30, awards at VivaTech in Paris. 2027 dates estimated. Good practice before an on-site CTF."
 
 - id: htb-cyber-apocalypse-2027
   name: HTB Cyber Apocalypse
@@ -418,21 +417,21 @@
   eligibility: open
   level: beginner
   team: "1-30"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Gratuit, 5 jours, possible en solo. 2026 : 24-29 juillet, inscriptions ouvertes le 12 juin. Date 2027 estimée."
+  notes: "Free, 5 days, you can play solo. 2026: Jul 24-29, registration opened Jun 12. 2027 date estimated."
 
 - id: kaspersky-sas-ctf-2027
-  name: "Kaspersky{CTF} (finale au SAS)"
+  name: "Kaspersky{CTF} (final at SAS)"
   organizer: Kaspersky (Security Analyst Summit)
   url: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
   source: https://www.kaspersky.com/about/press-releases/kaspersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-2026
   ctftime_keyword: kaspersky
   format: hybrid
-  city: À confirmer
-  country: À confirmer
-  venue: Finale au Security Analyst Summit
+  city: TBA
+  country: TBA
+  venue: Final at the Security Analyst Summit
   quals_start: 2027-08-28
   quals_end: 2027-08-29
   start: 2027-10-20
@@ -444,22 +443,22 @@
   years: [1, 2, 3, 4, 5]
   eligibility: academic_email
   level: advanced
-  team: "équipe"
-  fees: gratuit
+  team: "size not stated"
+  fees: free
   travel_covered: unknown
   visa: unknown
-  notes: "Quals online 24 h pour équipes universitaires ou d'entreprise (inscription avec l'email de l'université). 5 ligues régionales, dont Moyen-Orient, Turquie et Afrique : le gagnant de chaque ligue est invité en finale au Security Analyst Summit. 2026 : quals 29-30 août, finale à Bali 20-23 oct., gagnée côté MEA par l'équipe marocaine VoidSec. Dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026)."
+  notes: "24-hour online quals for university or company teams (sign up with your university email). 5 regional leagues, including Middle East, Turkey and Africa: each league winner is invited to the final at the Security Analyst Summit. 2026: quals Aug 29-30, final in Bali Oct 20-23, won on the MEA side by the Moroccan team VoidSec. 2027 dates estimated. If the final stays in Bali: e-visa or visa on arrival for Indonesia (passportindex.org, December 2026)."
 
 - id: hacktheon-sejong-2027
-  name: HackTheon Sejong (universitaires)
+  name: HackTheon Sejong (university division)
   organizer: Ville de Sejong
   url: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
   source: https://studentcompetitions.com/competitions/2026-hacktheon-sejong-international-collegiate-cybersecurity-competition
   ctftime_keyword: hacktheon
   format: hybrid
   city: Sejong
-  country: Corée du Sud
-  venue: Finale à Sejong
+  country: South Korea
+  venue: Final in Sejong
   quals_start: 2027-04-24
   quals_end: 2027-04-24
   start: 2027-07-08
@@ -472,10 +471,10 @@
   eligibility: students_any
   level: beginner
   team: "1-4"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "Étudiants de licence ou cycle ingénieur, pas de master. Division Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avril, finale le 9 juillet, inscriptions jusqu'au 22 avril. Pas de visa pour la Corée, mais une autorisation K-ETA à demander en ligne (d'après passportindex.org, décembre 2026)."
+  notes: "Undergraduate or engineering-cycle students, no master's students. The Beginner B division is for non-Koreans only. 2026: online quals Apr 25, final Jul 9, registration until Apr 22. No visa for Korea, but a K-ETA travel authorization to request online (passportindex.org, December 2026)."
 
 - id: defcamp-dctf-2027
   name: DefCamp CTF (D-CTF)
@@ -484,8 +483,8 @@
   source: https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
   ctftime_keyword: defcamp
   format: hybrid
-  city: Bucarest
-  country: Roumanie
+  city: Bucharest
+  country: Romania
   venue: Hacking Village, DefCamp
   quals_start: 2027-09-11
   quals_end: 2027-09-12
@@ -498,22 +497,22 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: advanced
-  team: "jusqu'à 5"
-  fees: gratuit
+  team: "up to 5"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Quals online Jeopardy en septembre, ouvertes à tous. Les meilleures équipes jouent la finale Attack & Defence sur place pendant DefCamp, en novembre (19-20 nov. en 2026). Roumanie : visa Schengen pour un Marocain."
+  notes: "Online Jeopardy quals in September, open to everyone. The top teams play the Attack & Defense final on site during DefCamp in November (Nov 19-20 in 2026). Romania: Schengen visa for Moroccans."
 
 - id: midnight-flag-2027
-  name: Midnight Flag CTF (ESNA, Bretagne)
-  organizer: Étudiants de l'ESNA (École supérieure du numérique appliqué), Bruz
+  name: Midnight Flag CTF (ESNA, Brittany)
+  organizer: ESNA students (Bruz, France)
   url: https://ctf.midnightflag.fr/
   source: https://ctftime.org/event/3105
   ctftime_keyword: midnight flag
   format: hybrid
   city: Bruz (Rennes)
   country: France
-  venue: Campus de Ker Lann, ESNA
+  venue: ESNA, Ker Lann campus
   quals_start: 2027-03-12
   quals_end: 2027-03-14
   start: 2027-06-12
@@ -525,22 +524,22 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: pas précisé
-  fees: inconnu
+  team: not stated
+  fees: unknown
   travel_covered: unknown
   visa: required
-  notes: "Quals online ouvertes à tous les niveaux (13-15 mars 2026, 756 équipes), puis finale sur place d'une journée à l'ESNA, près de Rennes, en juin. En 2026, 17 à 25 équipes en finale selon les sources, dont une dizaine d'étrangères (Corée, Japon, Jordanie, Viêt Nam). Voyage et logement pas mentionnés. Dates 2027 estimées. France : visa Schengen."
+  notes: "Online quals open to all levels (Mar 13-15, 2026, 756 teams), then a one-day on-site final at ESNA near Rennes in June. In 2026, 17 to 25 teams reached the final depending on the source, about ten of them from abroad (Korea, Japan, Jordan, Vietnam). Travel and accommodation not mentioned. 2027 dates estimated. France: Schengen visa."
 
 - id: ctf-ac-2027
   name: CTF@AC (Politehnica Timișoara)
-  organizer: UPT-CTF, Université Politehnica de Timișoara
+  organizer: UPT-CTF, Politehnica University of Timișoara
   url: https://ctf.ac.upt.ro/
   source: https://ctftime.org/event/3463
   ctftime_keyword: ctf ac
   format: hybrid
   city: Timișoara
-  country: Roumanie
-  venue: Faculté d'automatique et d'informatique (UPT)
+  country: Romania
+  venue: Faculty of Automation and Computers (UPT)
   quals_start: 2027-04-24
   quals_end: 2027-04-25
   start: 2027-10-29
@@ -552,11 +551,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: "3 max (règle 2025)"
-  fees: gratuit
+  team: "3 max (2025 rule)"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Quals online de 24 h, puis finale sur place de 2 jours à Timișoara. 2026 : quals les 25-26 avril (161 équipes), finale du 30 octobre au 1er novembre (14 équipes). 3 000 euros de prix, avec un classement université (1 000, 500 et 250 euros). Seuls les moins de 25 ans peuvent gagner un prix. Voyage et logement pas mentionnés. Dates 2027 estimées. Roumanie : visa Schengen."
+  notes: "24-hour online quals, then a 2-day on-site final in Timișoara. 2026: quals Apr 25-26 (161 teams), final Oct 30-Nov 1 (14 teams). €3,000 in prizes, with a university ranking (€1,000, €500 and €250). Only players under 25 can win a prize. Travel and accommodation not mentioned. 2027 dates estimated. Romania: Schengen visa."
 
 - id: ecw-rennes-2027
   name: European Cyber Week CTF
@@ -579,21 +578,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: qualified
   level: intermediate
-  team: "4 étudiants"
-  fees: gratuit
+  team: "4 students"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Le format change selon les années : en 2025, quals online du 8 au 22 octobre puis finale à Rennes ; en 2026, « CTF All Stars » entre 14 équipes d'écoles de cybersécurité d'Europe (16-19 nov.). France : visa Schengen pour un Marocain."
+  notes: "The format changes from year to year: in 2025, online quals Oct 8-22 then a final in Rennes; in 2026, a \"CTF All Stars\" between 14 European cybersecurity school teams (Nov 16-19). France: Schengen visa for Moroccans."
 
 - id: codegate-2027
   name: CODEGATE CTF
-  organizer: CODEGATE (Corée du Sud)
+  organizer: CODEGATE (South Korea)
   url: https://ctftime.org/event/3131
   source: https://ctftime.org/event/3131
   ctftime_keyword: codegate
   format: hybrid
-  city: Séoul
-  country: Corée du Sud
+  city: Seoul
+  country: South Korea
   venue: COEX
   quals_start: 2027-03-27
   quals_end: 2027-03-27
@@ -606,21 +605,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: advanced
-  team: "4 en finale"
-  fees: gratuit
+  team: "4 in the final"
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Dates estimées d'après 2026 (préliminaires online le 28 mars, finale à la COEX de Séoul les 23-24 juillet). Division générale : 20 équipes en finale, 4 joueurs sur place avec pièce d'identité. Division Junior en solo pour les personnes nées en 2008 ou après. Pas de visa pour la Corée, mais une autorisation K-ETA à demander en ligne (d'après passportindex.org, décembre 2026)."
+  notes: "Estimated from 2026 (online prelims Mar 28, final at COEX in Seoul Jul 23-24). General division: 20 teams in the final, 4 players on site with ID. Solo Junior division for people born in 2008 or later. No visa for Korea, but a K-ETA travel authorization to request online (passportindex.org, December 2026)."
 
 - id: seccon-15
-  name: SECCON CTF 15 (finale internationale)
-  organizer: SECCON (Japon)
+  name: SECCON CTF 15 (international final)
+  organizer: SECCON (Japan)
   url: https://ctftime.org/event/3106
   source: https://www.seccon.jp/15/seccon_conference/open_conference_en.html
   ctftime_keyword: seccon
   format: hybrid
   city: Tokyo
-  country: Japon
+  country: Japan
   venue: SECCON Denno-Kaigi
   start: 2027-02-20
   end: 2027-02-21
@@ -631,15 +630,15 @@
   years: [1, 2, 3, 4, 5]
   eligibility: qualified
   level: advanced
-  team: "équipe"
-  fees: gratuit
+  team: "size not stated"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée les 20 et 21 février 2027 à Tokyo (Asakusabashi). La finale a eu lieu pendant la conférence en 2026 : dates estimées. Visa requis pour le Japon (d'après passportindex.org, décembre 2026)."
+  notes: "The 24-hour online quals are not announced yet (Dec 13-14 in 2025). The top 8 international teams go to the final in Tokyo (Feb 28-Mar 1 in 2026). The SECCON 15 Open Conference is announced for Feb 20-21, 2027 in Tokyo (Asakusabashi). The 2026 final ran during the conference, so dates are estimated. Visa required for Japan (passportindex.org, December 2026)."
 
 - id: picoctf-africa-2027
   name: picoCTF-Africa
-  organizer: CMU-Africa (Kigali) et picoCTF
+  organizer: CMU-Africa (Kigali) and picoCTF
   url: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
   source: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
   ctftime_keyword: picoctf
@@ -657,20 +656,20 @@
   eligibility: open
   level: beginner
   team: "2-5"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Gratuit et fait pour débuter : classement Afrique dans picoCTF, pour les étudiants de 13 à 25 ans d'un pays africain. Chaque année en mars (2026 : 9-19 mars), avec des formations en ligne avant. Bon premier CTF en 1re année."
+  notes: "Free and made for beginners: an Africa ranking inside picoCTF, for students aged 13 to 25 from an African country. Every March (2026: Mar 9-19), with online training before. A good first CTF in 1st year."
 
 - id: ascwg-2027
-  name: Arab Security Cyber Wargames (finale)
+  name: Arab Security Cyber Wargames (final)
   organizer: Arab Security Conference
   url: https://www.ascyberwargames.com/
   source: https://ctftime.org/event/2089
   ctftime_keyword: ascwg
   format: hybrid
-  city: Le Caire
-  country: Égypte
+  city: Cairo
+  country: Egypt
   venue: Arab Security Conference
   start: 2027-09-26
   end: 2027-09-26
@@ -681,15 +680,15 @@
   years: [1, 2, 3, 4, 5]
   eligibility: qualified
   level: advanced
-  team: "équipe"
-  fees: inconnu
+  team: "size not stated"
+  fees: unknown
   travel_covered: unknown
   visa: required
-  notes: "Finale Jeopardy sur place pendant l'Arab Security Conference au Caire (27-28 sept. en 2026 ; en 2023, 10 équipes qualifiées). Les quals et les conditions de participation ne sont pas publiées : vérifier sur le site. Visa requis pour l'Égypte (d'après passportindex.org, décembre 2026)."
+  notes: "On-site Jeopardy final during the Arab Security Conference in Cairo (Sep 27-28 in 2026; 10 qualified teams in 2023). Quals and eligibility rules are not published: check the site. Visa required for Egypt (passportindex.org, December 2026)."
 
 - id: hackday-2027
   name: HackDay (ESIEE Paris)
-  organizer: Étudiants d'ESIEE Paris
+  organizer: ESIEE Paris students
   url: https://hackday.fr/
   source: https://hackday.fr/
   ctftime_keyword: hackday
@@ -708,11 +707,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: intermediate
-  team: "4 à 6, plusieurs écoles possibles"
-  fees: inconnu
+  team: "4 to 6, can mix schools"
+  fees: unknown
   travel_covered: unknown
   visa: required
-  notes: "Dates 2027 annoncées sur le site : quals online du 29 au 31 janvier (48 h, départ 20 h), puis les 25 meilleures équipes en finale de 24 h sur place à ESIEE Paris les 12 et 13 mars, avec conférences et stands le 12. Ouvert aux étudiants du supérieur (et aux lycéens), avec un justificatif de scolarité à envoyer avant le dimanche 24 janvier, 23 h 59. Le site ne dit pas si les équipes étrangères peuvent aller en finale : demande aux organisateurs avant de t'inscrire. France : visa Schengen pour un Marocain."
+  notes: "2027 dates on the site: online quals Jan 29-31 (48 h, starting 8 pm), then the top 25 teams play a 24-hour on-site final at ESIEE Paris on Mar 12-13, with talks and stands on the 12th. Open to higher-education students (and high schoolers), with proof of enrollment due by Sunday Jan 24, 11:59 pm. The site doesn't say whether foreign teams can go to the final: ask the organizers before signing up. France: Schengen visa for Moroccans."
 
 - id: greyctf-2027
   name: Grey Cat The Flag (NUS Greyhats)
@@ -721,8 +720,8 @@
   source: https://ctftime.org/event/3173
   ctftime_keyword: greyctf
   format: hybrid
-  city: Singapour
-  country: Singapour
+  city: Singapore
+  country: Singapore
   venue: NUS
   quals_start: 2027-05-29
   quals_end: 2027-05-30
@@ -735,21 +734,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: advanced
-  team: "équipe"
-  fees: gratuit
+  team: "size not stated"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Dates estimées d'après 2026 : quals online de 24 h le 30 mai, finale sur place à Singapour le 27 juin. Les meilleures équipes universitaires éligibles vont en finale : vérifier les règles d'éligibilité sur le site. Singapour : e-visa à demander avant le départ (d'après passportindex.org, décembre 2026)."
+  notes: "Estimated from 2026: 24-hour online quals on May 30, on-site final in Singapore on Jun 27. The best eligible university teams go to the final: check the eligibility rules on the site. Singapore: e-visa to request before you travel (passportindex.org, December 2026)."
 
 - id: teknofest-hackmasters-2027
   name: TEKNOFEST HackMasters
-  organizer: TEKNOFEST (Turquie)
+  organizer: TEKNOFEST (Turkey)
   url: https://teknofest.org/en/competitions/hackmasters/
   source: https://teknofest.org/en/competitions/hackmasters/
   format: hybrid
-  city: À confirmer
-  country: Turquie
-  venue: Finale pendant TEKNOFEST (ville selon l'année)
+  city: TBA
+  country: Turkey
+  venue: Final during TEKNOFEST (city changes each year)
   quals_start: 2027-08-01
   quals_end: 2027-08-31
   start: 2027-09-15
@@ -761,11 +760,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: intermediate
-  team: "2 à 4"
-  fees: gratuit
+  team: "2 to 4"
+  fees: free
   travel_covered: partial
   visa: none
-  notes: "Ouvert aux lycéens, étudiants et jeunes diplômés de Turquie et de l'étranger. Demi-finale online (CTF Jeopardy), puis finale sur place avec des scénarios d'incident. Les finalistes ont une aide pour le transport et le logement. Attention : les épreuves se font en turc. 2025 : candidatures jusqu'au 31 mai, demi-finale en août, finale en septembre à TEKNOFEST Istanbul. Dates 2027 estimées. Pas de visa pour un Marocain jusqu'à 90 jours (ministère turc des Affaires étrangères, décembre 2026) ; passeport valide au moins 6 mois conseillé."
+  notes: "Open to high school students, university students and recent graduates from Turkey and abroad. Online semi-final (Jeopardy CTF), then an on-site final with incident scenarios. Finalists get help with travel and accommodation. Note: the challenges are in Turkish. 2025: applications until May 31, semi-final in August, final in September at TEKNOFEST Istanbul. 2027 dates estimated. No visa for Moroccans up to 90 days (Turkish Ministry of Foreign Affairs, December 2026); a passport valid for at least 6 months is advised."
 
 - id: cptc-13
   name: CPTC (Collegiate Penetration Testing Competition)
@@ -774,7 +773,7 @@
   source: https://psut.edu.jo/en/news/psut-cptc-2025-2026
   format: hybrid
   city: Rochester
-  country: États-Unis
+  country: United States
   venue: RIT, ESL Global Cybersecurity Institute
   quals_start: 2027-10-23
   quals_end: 2027-10-24
@@ -787,11 +786,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: advanced
-  team: "3-6 + un coach"
-  fees: inconnu
+  team: "3-6 + a coach"
+  fees: unknown
   travel_covered: unknown
   visa: required
-  notes: "Pas un CTF classique : un vrai test d'intrusion avec rapport et présentation devant un jury. L'université inscrit une équipe de 3 à 6 étudiants avec au moins un coach. Qualif en ligne dès septembre, puis régionale Moyen-Orient, Afrique et Europe (25 oct. 2025, organisée par RIT Dubai et l'Université de Jordanie). Le vainqueur va en finale à RIT en janvier. Dates estimées. États-Unis : visa requis."
+  notes: "Not a classic CTF: a real penetration test with a report and a presentation to a jury. Your university registers a team of 3 to 6 students with at least one coach. Online qualifier from September, then the Middle East, Africa and Europe regional (Oct 25, 2025, run by RIT Dubai and the University of Jordan). The winner goes to the final at RIT in January. Dates estimated. United States: visa required."
 
 - id: primectf-africa-2027
   name: PrimeCTF-Africa (CyLab Security Academy)
@@ -812,10 +811,10 @@
   eligibility: students_any
   level: beginner
   team: "2-5"
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Pour les étudiants d'Afrique, avec une catégorie College Junior pour la 1re et la 2e année, et un prix pour l'Afrique du Nord. 2026 : 10 juin, online avec des points de rencontre par pays. Date 2027 estimée."
+  notes: "For students in Africa, with a College Junior category for 1st and 2nd year and a prize for North Africa. 2026: Jun 10, online with meetup points in each country. 2027 date estimated."
 
 - id: connected-africa-ctf-2027
   name: Connected Africa Summit CTF
@@ -835,22 +834,22 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: intermediate
-  team: "jusqu'à 4"
-  fees: inconnu
+  team: "up to 4"
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "CTF online de 24 h pour étudiants en licence ou master (web, systèmes). Un enseignant doit inscrire l'équipe. Les meilleures équipes présentent leurs solutions au sommet, au Kenya. 2026 : inscriptions jusqu'au 17 avril, CTF le 27 avril. Pays acceptés non précisés : vérifie avant de t'inscrire. Dates 2027 estimées."
+  notes: "24-hour online CTF for bachelor's or master's students (web, systems). A teacher must register the team. The best teams present their solutions at the summit in Kenya. 2026: registration until Apr 17, CTF on Apr 27. Eligible countries not stated: check before signing up. 2027 dates estimated."
 
 - id: c2c-ctf-2027
   name: C2C CTF (Country-to-Country, INCS-CoE)
-  organizer: INCS-CoE avec une université hôte
+  organizer: INCS-CoE with a host university
   url: https://c2c-ctf2026.ui.ac.id/
   source: https://c2c-ctf2026.ui.ac.id/faq/
   ctftime_keyword: c2c
   format: hybrid
-  city: À confirmer
-  country: À confirmer
-  venue: Finale chez l'université hôte (Bali en 2026)
+  city: TBA
+  country: TBA
+  venue: Final at the host university (Bali in 2026)
   quals_start: 2027-02-13
   quals_end: 2027-02-14
   start: 2027-08-09
@@ -862,21 +861,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: academic_email
   level: intermediate
-  team: "solo en quals, équipe de 5 en finale"
-  fees: gratuit
+  team: "solo in quals, team of 5 in the final"
+  fees: free
   travel_covered: partial
   visa: unknown
-  notes: "Pas encore d'annonce pour 2027 sur incs-coe.org (18 déc. 2026). Quals online en solo pour les étudiants de 18 ans ou plus, inscrits avec l'email de l'université. Les finalistes sont mélangés en équipes internationales de 5. Logement et repas offerts en finale, voyage à ta charge. 2026 : inscription jusqu'au 13 février, quals 14-15 février, finale à Bali 10-14 août. Le pays hôte change chaque année ; dates 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l'Indonésie (d'après passportindex.org, décembre 2026)."
+  notes: "No 2027 announcement yet on incs-coe.org (Dec 18, 2026). Solo online quals for students aged 18+, signed up with a university email. Finalists are mixed into international teams of 5. Accommodation and meals covered at the final; travel is on you. 2026: registration until Feb 13, quals Feb 14-15, final in Bali Aug 10-14. The host country changes each year; 2027 dates estimated. If the final stays in Bali: e-visa or visa on arrival for Indonesia (passportindex.org, December 2026)."
 
 - id: lakectf-27-28
-  name: LakeCTF (finale à l'EPFL)
-  organizer: polygl0ts (club CTF de l'EPFL)
+  name: LakeCTF (final at EPFL)
+  organizer: "polygl0ts (EPFL's CTF club)"
   url: https://lakectf.epfl.ch/
   source: https://ctftime.org/event/3474
   ctftime_keyword: lakectf
   format: hybrid
   city: Lausanne
-  country: Suisse
+  country: Switzerland
   venue: EPFL
   quals_start: 2027-11-26
   quals_end: 2027-11-27
@@ -889,20 +888,20 @@
   years: [1, 2, 3, 4, 5]
   eligibility: students_any
   level: advanced
-  team: "équipe d'étudiants (classement académique)"
-  fees: gratuit
+  team: "student team (academic ranking)"
+  fees: free
   travel_covered: partial
   visa: required
-  notes: "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis."
+  notes: "24-hour online quals open to everyone, but only the top 10 academic (student) teams are invited to the on-site final at EPFL, with accommodation paid; travel isn't mentioned. 2026-27 edition: quals Nov 27-28, 2026 (already over), final around early May 2027 (May 1 in 2026). Dates above are estimated for the next edition. Switzerland: Schengen visa required."
 
 - id: cau-ctf-2027
   name: CAU CTF (Central Asian University)
-  organizer: Central Asian University (Tachkent)
+  organizer: Central Asian University (Tashkent)
   url: https://aihealth.centralasian.uz/?p=305
   source: https://aihealth.centralasian.uz/?p=305
   format: hybrid
-  city: Tachkent
-  country: Ouzbékistan
+  city: Tashkent
+  country: Uzbekistan
   venue: Central Asian University
   quals_start: 2027-02-11
   quals_end: 2027-02-20
@@ -915,14 +914,14 @@
   years: [1, 2, 3]
   eligibility: students_any
   level: intermediate
-  team: "3 à 5 étudiants de licence"
-  fees: gratuit
+  team: "3 to 5 undergraduates"
+  fees: free
   travel_covered: "no"
   visa: required
-  notes: "CTF sur place d'une journée, ouvert aux étudiants de licence (undergraduate) de toutes les universités du monde. 2026 : candidatures jusqu'au 10 février, quals online si besoin du 11 au 20 février, équipes retenues le 27 février, finale le 26 mars. Repas et accès internet offerts, voyage non mentionné. Prix : 5 000, 3 000 et 2 000 dollars. Dates 2027 estimées. Ouzbékistan : e-visa pour un Marocain (site du ministère des Affaires étrangères ouzbek)."
+  notes: "One-day on-site CTF open to undergraduate students from any university in the world. 2026: applications until Feb 10, online quals if needed Feb 11-20, teams selected Feb 27, final Mar 26. Meals and internet provided, travel not mentioned. Prizes: $5,000, $3,000 and $2,000. 2027 dates estimated. Uzbekistan: e-visa for Moroccans (Uzbek Ministry of Foreign Affairs website)."
 
 - id: aitu-ctf-2027
-  name: AITU CTF (finale à Astana)
+  name: AITU CTF (final in Astana)
   organizer: Astana IT University
   url: https://astanait.edu.kz/en/aitu-ctf
   source: https://astanait.edu.kz/en/aitu-ctf
@@ -942,22 +941,22 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: "jusqu'à 5"
-  fees: gratuit
+  team: "up to 5"
+  fees: free
   travel_covered: unknown
   visa: none
-  notes: "Quals online de 12 h ouvertes au monde entier. Le top 10 du Kazakhstan et le top 10 international vont en finale sur place (d'après le site de l'université ; CTFtime disait top 5) : un cyber range Red Team avec Active Directory. 2026 : quals le 23 mars, finale les 24-25 avril à Astana IT University, avec des équipes d'Ouzbékistan, du Japon, de Corée du Sud, du Viêt Nam et d'Égypte. Voyage et logement pas mentionnés. Pas de visa pour un Marocain au Kazakhstan, mais une autorisation électronique (eTA) à demander en ligne avant le départ (d'après passportindex.org, décembre 2026). Dates 2027 estimées."
+  notes: "12-hour online quals open worldwide. The Kazakhstan top 10 and the international top 10 go to the on-site final (per the university's site; CTFtime said top 5): a Red Team cyber range with Active Directory. 2026: quals Mar 23, final Apr 24-25 at Astana IT University, with teams from Uzbekistan, Japan, South Korea, Vietnam and Egypt. Travel and accommodation not mentioned. No visa for Moroccans in Kazakhstan, but an electronic travel authorization (eTA) to request online before you leave (passportindex.org, December 2026). 2027 dates estimated."
 
 - id: cyberlympics-africa-2027
-  name: Cyberlympics Africa (finale sur place)
+  name: Cyberlympics Africa (on-site final)
   organizer: Africa Cyber Defense Forum (ACDF)
   url: https://cyberlympics.africa/
   source: https://cyberlympics.africa/
   ctftime_keyword: cyberlympics
   format: hybrid
-  city: À confirmer
-  country: À confirmer
-  venue: "Finale dans le pays hôte (Nairobi, Kenya en 2026)"
+  city: TBA
+  country: TBA
+  venue: "Final in the host country (Nairobi, Kenya in 2026)"
   quals_start: 2027-08-13
   quals_end: 2027-08-14
   start: 2027-11-03
@@ -970,13 +969,13 @@
   eligibility: open
   level: intermediate
   team: "2-4"
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: unknown
-  notes: "Ouvert aux plus de 18 ans qui résident dans un pays africain, étudiants compris. Quals online pour choisir les meilleures équipes, puis finale de 24 h sur place. 2026 : quals du 14 au 15 août, finale le 4 novembre à Nairobi. Dates 2027 estimées ; le pays de la finale peut changer. Voyage et frais pas indiqués."
+  notes: "Open to people over 18 living in an African country, students included. Online quals pick the best teams, then a 24-hour on-site final. 2026: quals Aug 14-15, final Nov 4 in Nairobi. 2027 dates estimated; the final's country can change. Travel and costs not stated."
 
 - id: lehack-wargame-2027
-  name: leHACK, CTF public (WarGame)
+  name: leHACK public CTF (WarGame)
   organizer: leHACK
   url: https://lehack.org/challenges
   source: https://lehack.org/challenges
@@ -994,11 +993,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: "équipe libre"
-  fees: "billet leHACK (payant)"
+  team: "any team"
+  fees: "leHACK ticket (paid)"
   travel_covered: "no"
   visa: required
-  notes: "CTF de nuit ouvert au public pendant la conférence leHACK, une des plus grandes en France. 2026 : conférence du 26 au 28 juin, CTF du samedi 20 h au dimanche 6 h. Apporte un câble réseau et ton chargeur. Il faut un billet pour la conférence. Dates 2027 estimées. France : visa Schengen."
+  notes: "Overnight CTF open to the public during leHACK, one of France's biggest security conferences. 2026: conference Jun 26-28, CTF from Saturday 8 pm to Sunday 6 am. Bring an Ethernet cable and your charger. You need a conference ticket. 2027 dates estimated. France: Schengen visa."
 
 - id: northsec-2027
   name: NorthSec CTF 2027
@@ -1007,7 +1006,7 @@
   source: https://nsec.io/competition/
   ctftime_keyword: northsec
   format: onsite
-  city: Montréal
+  city: Montreal
   country: Canada
   venue: Marché Bonsecours
   start: 2027-05-14
@@ -1020,21 +1019,21 @@
   eligibility: open
   level: advanced
   team: "8"
-  fees: "billet étudiant 126,47 $ CA (prix affiché en décembre 2026)"
+  fees: "student ticket CA$126.47 (price shown in December 2026)"
   travel_covered: "no"
   visa: required
-  notes: "Un des plus grands CTF sur place d'Amérique du Nord : 48 h, plus de 90 équipes de 8, pendant la conférence NorthSec (10 au 16 mai 2027). Si ton équipe n'a pas 8 joueurs, l'organisation la complète avec d'autres. Billet étudiant bien moins cher que le billet normal. Canada : visa de visiteur à demander tôt (plusieurs semaines)."
+  notes: "One of North America's biggest on-site CTFs: 48 hours, 90+ teams of 8, during the NorthSec conference (May 10-16, 2027). If your team has fewer than 8 players, the organizers fill it with others. Student tickets cost much less than regular ones. Canada: visitor visa, apply early (several weeks)."
 
 - id: midnightsun-2027
   name: Midnight Sun CTF
-  organizer: HackingForSoju (Suède)
+  organizer: HackingForSoju (Sweden)
   url: https://conf.midnightsunctf.com/
   source: https://pwn.college/ctf-archive/midnightsunctf2026/
   ctftime_keyword: midnight sun
   format: hybrid
   city: Stockholm
-  country: Suède
-  venue: À confirmer
+  country: Sweden
+  venue: TBA
   quals_start: 2027-04-10
   quals_end: 2027-04-11
   start: 2027-06-03
@@ -1046,11 +1045,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: advanced
-  team: "équipe"
-  fees: gratuit
+  team: "size not stated"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Dates estimées d'après 2026 : quals online de 24 h les 11-12 avril, finale sur place à Stockholm pendant la conférence Midnight Sun (4-5 juin 2026, Posthuset). Le site confirme l'édition 2027 mais pas encore ses dates. Les meilleures équipes des quals vont en finale. Ouvert à tous, pas réservé aux étudiants : niveau très élevé. Visa Schengen nécessaire."
+  notes: "Estimated from 2026: 24-hour online quals Apr 11-12, on-site final in Stockholm during the Midnight Sun conference (Jun 4-5, 2026, Posthuset). The site confirms a 2027 edition but not its dates yet. Top quals teams go to the final. Open to everyone, not just students: very high level. Schengen visa needed."
 
 - id: european-cyber-cup-2027
   name: European Cyber Cup (EC2)
@@ -1070,14 +1069,14 @@
   years: [1, 2, 3, 4, 5]
   eligibility: uni_registered
   level: intermediate
-  team: "5 joueurs + 1 coach, inscrits par l'école"
-  fees: inconnu
+  team: "5 players + 1 coach, registered by the school"
+  fees: unknown
   travel_covered: unknown
   visa: required
-  notes: "Compétition par équipes d'écoles (catégorie étudiants) et d'entreprises, pendant le Forum INCYBER à Lille. Le site annonce les 9-10 mars 2027. Il ne dit pas si une école hors d'Europe peut inscrire une équipe, ni le prix : écrire aux organisateurs via le formulaire d'inscription. France : visa Schengen."
+  notes: "Team competition for schools (student category) and companies during the INCYBER Forum in Lille. The site announces Mar 9-10, 2027. It doesn't say whether a school outside Europe can enter a team, or the price: contact the organizers through the sign-up form. France: Schengen visa."
 
 - id: ph0wn-2027
-  name: Ph0wn CTF (objets connectés)
+  name: Ph0wn CTF (smart devices)
   organizer: Ph0wn (Sophia Antipolis)
   url: https://ph0wn.org/
   source: https://ph0wn.org/
@@ -1085,7 +1084,7 @@
   format: onsite
   city: Sophia Antipolis
   country: France
-  venue: Campus SophiaTech
+  venue: SophiaTech campus
   start: 2027-03-12
   end: 2027-03-13
   confirmed: true
@@ -1096,10 +1095,10 @@
   eligibility: open
   level: intermediate
   team: null
-  fees: gratuit
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "CTF sur place sur de vrais objets connectés (IoT, matériel), avec des ateliers. Gratuit. Le site annonce les 12-13 mars 2027 et l'ouverture des inscriptions en février 2027. Taille des équipes et nombre de places : voir le site à l'ouverture. France : visa Schengen."
+  notes: "On-site CTF on real smart devices (IoT, hardware), with workshops. Free. The site announces Mar 12-13, 2027, with registration opening in February 2027. Team size and number of spots: see the site when registration opens. France: Schengen visa."
 
 - id: breizhctf-2027
   name: BreizhCTF
@@ -1121,10 +1120,10 @@
   eligibility: open
   level: intermediate
   team: null
-  fees: inconnu
+  fees: unknown
   travel_covered: "no"
   visa: required
-  notes: "Grand CTF de nuit sur place à Rennes : 118 équipes d'écoles, d'universités et d'entreprises en 2026, 8 h de compétition, avec un salon emploi et formation le samedi. 2026 : vendredi 22 et samedi 23 mai. Dates 2027 estimées. Prix du billet et taille des équipes : voir le site. France : visa Schengen."
+  notes: "Big overnight on-site CTF in Rennes: 118 teams from schools, universities and companies in 2026, 8 hours of competition, with a jobs and training fair on Saturday. 2026: Friday May 22 and Saturday May 23. 2027 dates estimated. Ticket price and team size: see the site. France: Schengen visa."
 
 - id: grehack-2027
   name: GreHack CTF
@@ -1135,7 +1134,7 @@
   format: onsite
   city: Grenoble
   country: France
-  venue: ENSIMAG (Saint-Martin-d'Hères)
+  venue: "ENSIMAG (Saint-Martin-d'Hères)"
   start: 2027-11-13
   end: 2027-11-13
   confirmed: false
@@ -1145,11 +1144,11 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: "1 à 8, sur place"
-  fees: "billet conférence (85 € en 2026, tarif étudiant 15 € vite épuisé) + 3 € pour le CTF"
+  team: "1 to 8, on site"
+  fees: "conference ticket (€85 in 2026, €15 student tickets sell out fast) + €3 for the CTF"
   travel_covered: "no"
   visa: required
-  notes: "CTF de 8 h le samedi, pour débutants et confirmés : crypto, web, forensics, hardware. Apporte ton PC et un câble Ethernet. 2026 : conférences le 13 novembre à Grenoble, CTF le 14. Dates 2027 estimées. Le billet étudiant part vite : surveille l'ouverture de la billetterie. France : visa Schengen."
+  notes: "8-hour CTF on Saturday, for beginners and experienced players: crypto, web, forensics, hardware. Bring your laptop and an Ethernet cable. 2026: talks on Nov 13 in Grenoble, CTF on the 14th. 2027 dates estimated. Student tickets sell out fast: watch for the ticket sale. France: Schengen visa."
 
 - id: thcon-2027
   name: THCon CTF
@@ -1171,10 +1170,10 @@
   eligibility: open
   level: intermediate
   team: null
-  fees: inconnu
+  fees: unknown
   travel_covered: "no"
   visa: required
-  notes: "Conférences confirmées les 29 et 30 avril 2027 à l'université Paul Sabatier ; le CTF vient juste après, d'où la date estimée. Sur place : sprint de 8 h, avec un classement séparé du CTF à distance (24 h, ouvert à tous en ligne, bon plan si tu n'as pas de visa). Web, pwn, reverse, forensics, crypto, OSINT. France : visa Schengen."
+  notes: "Talks confirmed for Apr 29-30, 2027 at Université Paul Sabatier; the CTF comes right after, hence the estimated date. On site: an 8-hour sprint, with a separate ranking from the remote CTF (24 h, open to everyone online, a good option if you have no visa). Web, pwn, reverse, forensics, crypto, OSINT. France: Schengen visa."
 
 - id: insomnihack-2027
   name: Insomni'hack CTF
@@ -1184,7 +1183,7 @@
   ctftime_keyword: insomnihack
   format: onsite
   city: Lausanne
-  country: Suisse
+  country: Switzerland
   venue: SwissTech Convention Center
   start: 2027-02-05
   end: 2027-02-06
@@ -1195,21 +1194,21 @@
   years: [1, 2, 3, 4, 5]
   eligibility: open
   level: intermediate
-  team: "jusqu'à 8 (équipe d'école : 2 profs max)"
-  fees: gratuit
+  team: "up to 8 (school team: 2 teachers max)"
+  fees: free
   travel_covered: unknown
   visa: required
-  notes: "Un des plus grands CTF sur place au monde, gratuit mais sur inscription (environ 700 places), avec un classement séparé pour les équipes d'écoles et d'universités. Il se joue le vendredi soir, dernier jour de la conférence (1er au 5 février 2027), jusqu'à 5 h. Un teaser online a lieu environ 2 mois avant ; les meilleures équipes du teaser ont l'hôtel payé. Un article dit que le CTF 2027 ne serait plus compétitif : vérifie sur le site. Suisse : visa Schengen."
+  notes: "One of the world's biggest on-site CTFs, free but with registration (about 700 spots), with a separate ranking for school and university teams. It runs on Friday evening, the last day of the conference (Feb 1-5, 2027), until 5 am. An online teaser runs about 2 months before; top teaser teams get their hotel paid. One article says the 2027 CTF may no longer be competitive: check the site. Switzerland: Schengen visa."
 
 - id: nuit-du-hack-dakar-2027
   name: Nuit du Hack Dakar
-  organizer: Jolof Cyber Alliance et BAYSON
+  organizer: Jolof Cyber Alliance and BAYSON
   url: https://www.osiris.sn/nuit-du-hack-dakar-2026-une-nuit-de-cybersecurite-les-4-et-5-decembre-avec-un.html
   source: https://www.osiris.sn/nuit-du-hack-dakar-2026-une-nuit-de-cybersecurite-les-4-et-5-decembre-avec-un.html
   format: onsite
   city: Dakar
-  country: Sénégal
-  venue: Université Swiss UMEF (2026)
+  country: Senegal
+  venue: Swiss UMEF University (2026)
   start: 2027-12-03
   end: 2027-12-04
   confirmed: false
@@ -1220,7 +1219,7 @@
   eligibility: open
   level: intermediate
   team: null
-  fees: inconnu
+  fees: unknown
   travel_covered: unknown
   visa: none
-  notes: "CTF de nuit sur place pour étudiants, pros et chercheurs : qualifications jusqu'à minuit, puis finale Boot2Root de minuit à 6 h pour les équipes qualifiées. 2026 : du vendredi 4 décembre 20 h au samedi 5 à 7 h, environ 250 participants visés, nouvelle catégorie ICS/SCADA. L'article ne parle pas d'équipes étrangères : vérifie avant de réserver. Dates 2027 estimées. Pas de visa pour un Marocain au Sénégal (d'après passportindex.org, décembre 2026)."
+  notes: "Overnight on-site CTF for students, professionals and researchers: qualifiers until midnight, then a Boot2Root final from midnight to 6 am for qualified teams. 2026: Friday Dec 4, 8 pm to Saturday Dec 5, 7 am, about 250 participants expected, new ICS/SCADA category. The article doesn't mention foreign teams: check before booking. 2027 dates estimated. No visa for Moroccans in Senegal (passportindex.org, December 2026)."

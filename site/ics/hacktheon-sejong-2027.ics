@@ -1,32 +1,31 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:hacktheon-sejong-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270710
-SUMMARY:Finale : HackTheon Sejong (universitaires) (date estimée)
-LOCATION:Sejong\, Corée du Sud
-DESCRIPTION:Étudiants de licence ou cycle ingénieur\, pas de master. Divi
- sion Beginner B réservée aux non-Coréens. 2026 : quals online le 25 avr
- il\, finale le 9 juillet\, inscriptions jusqu'au 22 avril. Pas de visa pou
- r la Corée\, mais une autorisation K-ETA à demander en ligne (d'après p
- assportindex.org\, décembre 2026).\nhttps://studentcompetitions.com/compe
- titions/2026-hacktheon-sejong-international-collegiate-cybersecurity-compe
- tition
+SUMMARY:Final: HackTheon Sejong (university division) (estimated date)
+LOCATION:Sejong\, South Korea
+DESCRIPTION:Undergraduate or engineering-cycle students\, no master's stude
+ nts. The Beginner B division is for non-Koreans only. 2026: online quals A
+ pr 25\, final Jul 9\, registration until Apr 22. No visa for Korea\, but a
+  K-ETA travel authorization to request online (passportindex.org\, Decembe
+ r 2026).\nhttps://studentcompetitions.com/competitions/2026-hacktheon-sejo
+ ng-international-collegiate-cybersecurity-competition
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : HackTheon Sejong (universitaires) (date estimée) dans
-  14 jours
+DESCRIPTION:Final: HackTheon Sejong (university division) (estimated date) 
+ in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : HackTheon Sejong (universitaires) (date estimée) dans
-  3 jours
+DESCRIPTION:Final: HackTheon Sejong (university division) (estimated date) 
+ in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -34,21 +33,22 @@ UID:hacktheon-sejong-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:Quals online : HackTheon Sejong (universitaires) (date estimée)
+SUMMARY:Online quals: HackTheon Sejong (university division) (estimated dat
+ e)
 LOCATION:Online
 DESCRIPTION:https://studentcompetitions.com/competitions/2026-hacktheon-sej
  ong-international-collegiate-cybersecurity-competition
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : HackTheon Sejong (universitaires) (date estimée
- ) dans 7 jours
+DESCRIPTION:Online quals: HackTheon Sejong (university division) (estimated
+  date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : HackTheon Sejong (universitaires) (date estimée
- ) dans 1 jour
+DESCRIPTION:Online quals: HackTheon Sejong (university division) (estimated
+  date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -56,20 +56,20 @@ UID:hacktheon-sejong-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:Date limite d'inscription : HackTheon Sejong (universitaires)
-LOCATION:Sejong\, Corée du Sud
+SUMMARY:Registration deadline: HackTheon Sejong (university division)
+LOCATION:Sejong\, South Korea
 DESCRIPTION:https://hacktheon.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : HackTheon Sejong (universitaires) d
- ans 7 jours
+DESCRIPTION:Registration deadline: HackTheon Sejong (university division) i
+ n 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : HackTheon Sejong (universitaires) d
- ans 1 jour
+DESCRIPTION:Registration deadline: HackTheon Sejong (university division) i
+ n 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

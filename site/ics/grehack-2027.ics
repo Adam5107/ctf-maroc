@@ -1,28 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:grehack-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
-SUMMARY:GreHack CTF (date estimée)
+SUMMARY:GreHack CTF (estimated date)
 LOCATION:Grenoble\, France
-DESCRIPTION:CTF de 8 h le samedi\, pour débutants et confirmés : crypto\,
-  web\, forensics\, hardware. Apporte ton PC et un câble Ethernet. 2026 : 
- conférences le 13 novembre à Grenoble\, CTF le 14. Dates 2027 estimées.
-  Le billet étudiant part vite : surveille l'ouverture de la billetterie. 
- France : visa Schengen.\nhttps://grehack.fr/program
+DESCRIPTION:8-hour CTF on Saturday\, for beginners and experienced players:
+  crypto\, web\, forensics\, hardware. Bring your laptop and an Ethernet ca
+ ble. 2026: talks on Nov 13 in Grenoble\, CTF on the 14th. 2027 dates estim
+ ated. Student tickets sell out fast: watch for the ticket sale. France: Sc
+ hengen visa.\nhttps://grehack.fr/program
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:GreHack CTF (date estimée) dans 14 jours
+DESCRIPTION:GreHack CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:GreHack CTF (date estimée) dans 3 jours
+DESCRIPTION:GreHack CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

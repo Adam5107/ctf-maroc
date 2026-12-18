@@ -1,118 +1,176 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CTF Maroc</title>
-<meta name="claude:search" content="Calendrier des compétitions CTF de cybersécurité pour les étudiants marocains, de la 1re à la 5e année. On filtre par sur place ou online, Maroc ou étranger, ville, année d'études, niveau, sans visa et aide au voyage, et on voit le prochain CTF sur place, les dates limites, les rappels de visa, un flux .ics et un flux RSS. Fond sable, bandes rouges, liste par mois.">
-<meta name="description" content="Les CTF de cybersécurité où un étudiant marocain peut aller : sur place au Maroc et à l'étranger, et online. Dates, quals, inscriptions et visa.">
-<meta property="og:title" content="CTF Maroc : le calendrier des CTF pour étudiants">
-<meta property="og:description" content="CTF sur place au Maroc et à l'étranger, quals online, dates limites et flux pour Google Agenda.">
+<title>CTF Morocco · CTF calendar for students in Morocco</title>
+<meta name="claude:search" content="Calendar of cybersecurity CTF competitions for university students in Morocco, year 1 to 5. Filter on-site or online, Morocco or abroad, city, study year, level, no visa, travel help and free entry; see the next on-site CTF, registration deadlines, visa reminders, an .ics feed and an RSS feed. Clean light and dark design, cards grouped by month.">
+<meta name="description" content="Cybersecurity CTFs a student in Morocco can actually attend: on-site in Morocco and abroad, plus online. Dates, qualifiers, registration deadlines and visa notes.">
+<meta property="og:title" content="CTF Morocco: the CTF calendar for students">
+<meta property="og:description" content="On-site CTFs in Morocco and abroad, online qualifiers, registration deadlines and a Google Calendar feed.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://adam5107.github.io/ctf-maroc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#b3202a">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f19" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="alternate" type="application/rss+xml" title="CTF Maroc — nouveaux CTF" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="CTF Morocco: new CTFs" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('ctf-maroc-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
+<a class="skip" href="#calendar">Skip to the calendar</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#">CTF Maroc</a>
-    <nav><a href="#liste">Calendrier</a><a href="#guide">Guide</a><a href="calendar.ics">Flux .ics</a><a href="#ajouter">Ajouter un CTF</a></nav>
+    <a class="brand" href="#top" aria-label="CTF Morocco, back to top">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M11 7v18"/><path d="M12 8h11l-3 4.5 3 4.5H12z"/></svg>
+      <span>CTF <b>Morocco</b></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#calendar">Calendar</a>
+      <a href="#guide">Guide</a>
+      <a href="#contribute">Add a CTF</a>
+    </nav>
+    <button type="button" id="theme" class="icon-btn" aria-label="Switch between light and dark theme" title="Light or dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+    </button>
   </div>
 </header>
 
-<section class="hero">
+<section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="intro">
-      <h1>Les CTF où tu peux aller, au Maroc et ailleurs</h1>
-      <p>Compétitions sur place et online ouvertes aux étudiants marocains, de la 1re à la 5e année. Mis à jour chaque jour depuis CTFtime et une liste tenue par la communauté.</p>
-      <p id="summary" class="summary"></p>
-      <div id="cities" class="cities" aria-label="Villes"></div>
+      <p class="eyebrow">For university students in Morocco · Year 1 to 5</p>
+      <h1>Find CTFs you can <span class="hl">actually attend</span>.</h1>
+      <p class="lead">On-site competitions in Morocco and abroad come first, then the online CTFs worth your weekend. Qualifiers, deadlines and visa notes in one place, checked by hand and refreshed daily from CTFtime.</p>
+      <div class="stats" id="stats" aria-live="polite"></div>
+      <div class="cta">
+        <a class="btn primary" href="#calendar">Browse the calendar</a>
+        <a class="btn" href="#subscribe">Add to Google Calendar</a>
+      </div>
     </div>
-    <article id="next" class="next" aria-live="polite"><p class="muted">Chargement…</p></article>
+    <article id="next" class="next card" aria-live="polite"><p class="muted">Loading…</p></article>
   </div>
 </section>
 
-<section id="alerts" class="alerts" hidden><div class="wrap" id="alerts-in"></div></section>
+<section id="alerts" class="alerts" hidden>
+  <div class="wrap">
+    <div class="section-head"><h2>Don't miss</h2><p class="muted">Deadlines, qualifiers and visas coming up.</p></div>
+    <div class="alert-grid" id="alerts-in"></div>
+  </div>
+</section>
 
-<main id="liste" class="wrap main">
-  <form id="filters" class="filters" onsubmit="return false">
-    <label class="search">Chercher
-      <input type="search" id="f-q" placeholder="Nom, ville, club…" autocomplete="off">
-    </label>
-    <label>Type
-      <select id="f-type"><option value="place">Sur place</option><option value="direct">Sur place, sans quals</option><option value="online">Online</option><option value="all">Tous</option></select>
-    </label>
-    <label>Où
-      <select id="f-where"><option value="all">Partout</option><option value="ma">Maroc</option><option value="abroad">Étranger</option><option value="mena">Afrique et Moyen-Orient</option><option value="europe">Europe</option><option value="asia">Asie</option><option value="americas">Amériques</option></select>
-    </label>
-    <label>Ville
-      <select id="f-city"><option value="">Toutes</option></select>
-    </label>
-    <label>Mon année
-      <select id="f-year"><option value="">Toutes</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
-    </label>
-    <label>Niveau
-      <select id="f-level"><option value="">Tous</option><option value="beginner">Débutant</option><option value="intermediate">Intermédiaire</option><option value="advanced">Avancé</option></select>
-    </label>
-    <label class="check"><input type="checkbox" id="f-novisa"> Sans visa</label>
-    <label class="check"><input type="checkbox" id="f-travel"> Aide au voyage</label>
-    <label class="check"><input type="checkbox" id="f-free"> Gratuit</label>
-    <label class="check"><input type="checkbox" id="f-past"> Voir les terminés</label>
-    <label class="check"><input type="checkbox" id="f-fav"> Mes CTF</label>
+<main id="calendar" class="wrap main">
+  <div class="section-head">
+    <h2>Calendar</h2>
+    <p class="count-row"><span id="count" class="count"></span><button type="button" id="fav-ics" class="btn small" hidden>Export my CTFs (.ics)</button></p>
+  </div>
+  <form id="filters" class="filters card" onsubmit="return false">
+    <div class="filter-main">
+      <div class="seg" id="type-tabs" role="group" aria-label="Type of CTF">
+        <button type="button" data-type="place" aria-pressed="true">On-site</button>
+        <button type="button" data-type="direct" aria-pressed="false" title="On-site CTFs with no online qualifier first">No qualifier</button>
+        <button type="button" data-type="online" aria-pressed="false">Online</button>
+        <button type="button" data-type="all" aria-pressed="false">All</button>
+      </div>
+      <select id="f-type" class="sr" aria-hidden="true" tabindex="-1"><option value="place">On-site</option><option value="direct">On-site, no qualifier</option><option value="online">Online</option><option value="all">All</option></select>
+      <label class="search"><span class="sr">Search</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="f-q" placeholder="Search name, city, club…" autocomplete="off">
+      </label>
+      <button type="button" id="more" class="btn small" aria-expanded="false" aria-controls="filter-more">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span id="active-n" class="pill" hidden></span>
+      </button>
+    </div>
+    <div class="filter-more" id="filter-more" hidden>
+      <div class="selects">
+        <label>Where
+          <select id="f-where"><option value="all">Anywhere</option><option value="ma">Morocco</option><option value="abroad">Abroad</option><option value="mena">Africa &amp; Middle East</option><option value="europe">Europe</option><option value="asia">Asia</option><option value="americas">Americas</option></select>
+        </label>
+        <label>City
+          <select id="f-city"><option value="">All cities</option></select>
+        </label>
+        <label>My study year
+          <select id="f-year"><option value="">Any year</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+        </label>
+        <label>Level
+          <select id="f-level"><option value="">Any level</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select>
+        </label>
+      </div>
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="f-novisa"> No visa</label>
+        <label class="check"><input type="checkbox" id="f-travel"> Travel help</label>
+        <label class="check"><input type="checkbox" id="f-free"> Free</label>
+        <label class="check"><input type="checkbox" id="f-fav"> My CTFs</label>
+        <label class="check"><input type="checkbox" id="f-past"> Show past</label>
+        <button type="button" id="reset" class="link-btn">Reset</button>
+      </div>
+    </div>
+    <div id="cities" class="cities" aria-label="On-site CTFs by city"></div>
   </form>
-  <p class="count-row"><span id="count" class="count"></span> <button type="button" id="fav-ics" class="fav-ics" hidden>Mes CTF dans mon agenda (.ics)</button></p>
-  <div id="list"></div>
-  <noscript><p>La liste a besoin de JavaScript. Sans JavaScript, lis le <a href="digest.txt">résumé de la semaine</a> ou ajoute le <a href="calendar.ics">flux .ics</a> à ton agenda.</p></noscript>
-  <noscript><p>La liste a besoin de JavaScript. Sans JavaScript, ouvre le <a href="digest.txt">résumé de la semaine</a> ou ajoute le <a href="calendar.ics">flux .ics</a> à ton agenda.</p></noscript>
+  <div id="list" class="list"></div>
+  <noscript><p>The list needs JavaScript. Without it, read the <a href="digest.txt">weekly digest</a> or add the <a href="calendar.ics">.ics feed</a> to your calendar.</p></noscript>
 </main>
 
 <section id="guide" class="guide">
   <div class="wrap">
-    <h2>Avant un CTF sur place</h2>
+    <div class="section-head"><h2>Before an on-site CTF</h2><p class="muted">What to sort out once you've picked one.</p></div>
     <div class="guide-grid">
-      <div>
-        <h3>Suivre le calendrier</h3>
-        <p>Dans Google Agenda : Autres agendas, puis « À partir de l'URL », et colle ce lien. Les quals, les finales et les dates limites s'ajoutent toutes seules. Sur iPhone et dans Apple Agenda, le flux ajoute aussi des rappels (2 semaines et 3 jours avant une finale sur place, 1 semaine et 1 jour avant des quals ou une date limite).</p>
-        <p class="feed"><input id="feed" readonly aria-label="Lien du flux .ics"> <button type="button" id="copy">Copier</button></p>
-        <p class="feed-pick"><label><input type="radio" name="feed" value="calendar-sur-place.ics" checked> Sur place seulement</label> <label><input type="radio" name="feed" value="calendar.ics"> Tous les CTF</label></p>
-        <p>Ou lis le <a href="digest.txt">résumé de la semaine</a>, à copier dans le groupe WhatsApp de ton club. Tu utilises un lecteur RSS ? Abonne-toi au <a href="feed.xml">flux RSS</a> pour voir chaque nouveau CTF ajouté. Pour l'afficher au club, imprime la page : seule la liste filtrée s'imprime, sans les boutons.</p>
+      <div class="card" id="subscribe">
+        <h3>Follow the calendar</h3>
+        <p>In Google Calendar, open Other calendars, then “From URL”, and paste this link. Quals, finals and deadlines show up on their own. Apple Calendar also gets reminders before each one.</p>
+        <p class="feed-pick"><label><input type="radio" name="feed" value="calendar-onsite.ics" checked> On-site only</label><label><input type="radio" name="feed" value="calendar.ics"> All CTFs</label></p>
+        <p class="feed"><input id="feed" readonly aria-label=".ics feed link"><button type="button" id="copy" class="btn small primary">Copy</button></p>
+        <p class="muted small">Or read the <a href="digest.txt">weekly digest</a> to paste in your club's WhatsApp group, or follow the <a href="feed.xml">RSS feed</a> for each new CTF. Printing the page prints only the filtered list.</p>
       </div>
-      <div>
+      <div class="card">
         <h3>Visa</h3>
-        <p>Tunisie, Sénégal, Côte d'Ivoire, Kenya, Turquie : pas de visa. Corée du Sud et Kazakhstan : pas de visa, mais une autorisation électronique à demander en ligne (K-ETA, eTA). Émirats, Arabie saoudite, Qatar, Jordanie, Singapour, Indonésie : e-visa en ligne. Japon, Égypte, États-Unis, Canada : visa classique, avec un rendez-vous au consulat ou au centre de visas. France, Roumanie et le reste de l'espace Schengen : visa Schengen, à demander au plus tôt 6 mois et au plus tard 15 jours avant le départ. Demande une lettre d'invitation à l'organisateur dès que ton équipe est qualifiée.</p>
+        <ul class="plain">
+          <li><b>No visa:</b> Tunisia, Senegal, Côte d'Ivoire, Kenya, Turkey.</li>
+          <li><b>Online travel permit:</b> South Korea (K-ETA), Kazakhstan (eTA).</li>
+          <li><b>E-visa:</b> UAE, Saudi Arabia, Qatar, Jordan, Singapore, Indonesia.</li>
+          <li><b>Consulate visa:</b> Japan, Egypt, United States, Canada.</li>
+          <li><b>Schengen visa:</b> France, Romania, Switzerland and the rest of Schengen. Apply 6 months to 15 days before you leave.</li>
+        </ul>
+        <p class="muted small">Ask the organizers for an invitation letter as soon as your team qualifies.</p>
       </div>
-      <div>
-        <h3>Équipe et budget</h3>
-        <p>La plupart des finales se jouent à 4. Couvrez web, pwn, crypto et forensics à vous quatre. Certains CTF paient le voyage des meilleures équipes : regarde la fiche, et demande à ton école ou à ton club s'ils peuvent aider.</p>
-        <p>Pas encore d'équipe ? Rejoins le club cyber de ton école, ou regarde les <a href="https://ctftime.org/stats/MA" rel="noopener">équipes marocaines sur CTFtime</a> et écris à celles qui recrutent.</p>
-        <p>Tu as 25 ans ou moins et tu joues beaucoup ? L'<a href="https://africaricc.org" rel="noopener">équipe d'Afrique (AFRICC)</a> part chaque année à l'International Cybersecurity Challenge, un CTF sur place entre continents. Elle choisit ses joueurs sur leurs résultats en CTF de l'année, et des Marocains en ont déjà fait partie.</p>
+      <div class="card">
+        <h3>Team and budget</h3>
+        <p>Most finals are played in teams of 4: cover web, pwn, crypto and forensics between you. Some CTFs pay travel for top teams (look for “Travel paid” on the card), and your school or club may help too.</p>
+        <p>No team yet? Join your school's cyber club, or browse <a href="https://ctftime.org/stats/MA" rel="noopener">Moroccan teams on CTFtime</a> and message the ones recruiting.</p>
+        <p>25 or younger and playing a lot? <a href="https://africaricc.org" rel="noopener">Team Africa (AFRICC)</a> goes to the International Cybersecurity Challenge each year and picks players on their CTF results. Moroccans have made the team.</p>
       </div>
-      <div>
-        <h3>S'entraîner entre deux CTF</h3>
-        <p>Gratuit et en ligne : <a href="https://play.picoctf.org/practice" rel="noopener">picoGym</a> pour débuter, <a href="https://www.root-me.org/" rel="noopener">Root-Me</a> (en français), <a href="https://cryptohack.org/" rel="noopener">CryptoHack</a> pour la crypto et <a href="https://pwn.college/" rel="noopener">pwn.college</a> pour le pwn. Fais les anciens défis du CTF visé : beaucoup publient leurs write-ups.</p>
+      <div class="card">
+        <h3>Practice between CTFs</h3>
+        <p>Free and online: <a href="https://play.picoctf.org/practice" rel="noopener">picoGym</a> to start, <a href="https://www.root-me.org/" rel="noopener">Root-Me</a>, <a href="https://cryptohack.org/" rel="noopener">CryptoHack</a> for crypto and <a href="https://pwn.college/" rel="noopener">pwn.college</a> for pwn.</p>
+        <p>Replay last year's challenges of the CTF you're aiming for: many publish their write-ups.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ajouter" class="add">
+<section id="contribute" class="contribute">
   <div class="wrap">
-    <h2>Ton club organise un CTF ?</h2>
-    <p>Ajoute-le dans <code>data/events.yaml</code> avec une pull request, ou ouvre une issue <a href="https://github.com/Adam5107/ctf-maroc/issues/new/choose" rel="noopener">« Ajouter un CTF »</a> sur le dépôt GitHub. Une date fausse ou changée ? Ouvre une issue « Corriger un CTF » avec la source. Les dates marquées « estimée » viennent de l'édition précédente. Un CTF manque ? Regarde d'abord <a href="https://github.com/Adam5107/ctf-maroc/blob/main/data/exclus.md" rel="noopener">la liste des CTF vérifiés et écartés</a> (réservés aux lycéens, à un seul pays ou à des équipes choisies), avec la raison.</p>
-    <details id="watch" class="watch" hidden><summary>CTF à surveiller (dates ou règles pas encore claires)</summary><ul id="watch-in"></ul></details>
-    <p class="muted" id="built"></p>
+    <div class="card contribute-card">
+      <div>
+        <h2>Does your club run a CTF?</h2>
+        <p>Add it to <code>data/events.yaml</code> with a pull request, or open an <a href="https://github.com/Adam5107/ctf-maroc/issues/new/choose" rel="noopener">“Add a CTF” issue</a>. Wrong or changed date? Open a “Fix a CTF” issue with the source. “Estimated” dates come from the previous edition.</p>
+        <p class="muted small">Missing a CTF? Check the <a href="https://github.com/Adam5107/ctf-maroc/blob/main/data/excluded.md" rel="noopener">CTFs we checked and left out</a> first (high school only, one country only, or invite only), with the reason.</p>
+      </div>
+      <a class="btn primary" href="https://github.com/Adam5107/ctf-maroc" rel="noopener">View on GitHub</a>
+    </div>
+    <details id="watch" class="watch card" hidden><summary>Watchlist: CTFs with no date yet or unclear rules</summary><ul id="watch-in"></ul></details>
   </div>
 </section>
+
+<footer class="foot"><div class="wrap"><p>Made by a student, for students in Morocco. Data from organizers, CTFtime and the community: always check the official site before you book.</p><p id="built"></p></div></footer>
 
 <script src="app.js"></script>
 </body>

@@ -1,34 +1,33 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:c2c-ctf-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270814
-SUMMARY:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée)
-LOCATION:À confirmer
-DESCRIPTION:Pas encore d'annonce pour 2027 sur incs-coe.org (18 déc. 2026)
- . Quals online en solo pour les étudiants de 18 ans ou plus\, inscrits av
- ec l'email de l'université. Les finalistes sont mélangés en équipes in
- ternationales de 5. Logement et repas offerts en finale\, voyage à ta cha
- rge. 2026 : inscription jusqu'au 13 février\, quals 14-15 février\, fina
- le à Bali 10-14 août. Le pays hôte change chaque année \; dates 2027 e
- stimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l
- 'Indonésie (d'après passportindex.org\, décembre 2026).\nhttps://c2c-ct
+SUMMARY:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+LOCATION:TBA
+DESCRIPTION:No 2027 announcement yet on incs-coe.org (Dec 18\, 2026). Solo 
+ online quals for students aged 18+\, signed up with a university email. Fi
+ nalists are mixed into international teams of 5. Accommodation and meals c
+ overed at the final\; travel is on you. 2026: registration until Feb 13\, 
+ quals Feb 14-15\, final in Bali Aug 10-14. The host country changes each y
+ ear\; 2027 dates estimated. If the final stays in Bali: e-visa or visa on 
+ arrival for Indonesia (passportindex.org\, December 2026).\nhttps://c2c-ct
  f2026.ui.ac.id/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
- ) dans 14 jours
+DESCRIPTION:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+  in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée
- ) dans 3 jours
+DESCRIPTION:Final: C2C CTF (Country-to-Country\, INCS-CoE) (estimated date)
+  in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -36,21 +35,21 @@ UID:c2c-ctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
-SUMMARY:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date estim
- ée)
+SUMMARY:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimated da
+ te)
 LOCATION:Online
 DESCRIPTION:https://c2c-ctf2026.ui.ac.id/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
- timée) dans 7 jours
+DESCRIPTION:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimate
+ d date) in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date es
- timée) dans 1 jour
+DESCRIPTION:Online quals: C2C CTF (Country-to-Country\, INCS-CoE) (estimate
+ d date) in 1 day
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -58,20 +57,20 @@ UID:c2c-ctf-2027-deadline@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-CoE)
-LOCATION:À confirmer
+SUMMARY:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE)
+LOCATION:TBA
 DESCRIPTION:
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
- CoE) dans 7 jours
+DESCRIPTION:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE) 
+ in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-
- CoE) dans 1 jour
+DESCRIPTION:Registration deadline: C2C CTF (Country-to-Country\, INCS-CoE) 
+ in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR

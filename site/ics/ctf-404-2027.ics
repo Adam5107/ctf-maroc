@@ -1,24 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ctf-404-2027@ctf-calendar-maroc
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270607
-SUMMARY:404 CTF (date estimée)
+SUMMARY:404 CTF (estimated date)
 LOCATION:Online
-DESCRIPTION:Grand CTF online en français\, ouvert à tous et pour tous les
-  niveaux\, sur trois semaines : on peut s'inscrire pendant toute la compé
- tition. 2026 : 16 mai au 7 juin\, inscriptions dès le 30 avril\, remise d
- es prix à VivaTech à Paris. Dates 2027 estimées. Bon pour s'entraîner 
- avant un CTF sur place.\nhttps://www.telecom-sudparis.eu/en/evenement/cybe
- rsecurity-challenge-404-ctf/
+DESCRIPTION:Big online CTF in French\, open to everyone at every level\, ov
+ er three weeks\; you can join any time during the event. 2026: May 16 to J
+ un 7\, registration from Apr 30\, awards at VivaTech in Paris. 2027 dates 
+ estimated. Good practice before an on-site CTF.\nhttps://www.telecom-sudpa
+ ris.eu/en/evenement/cybersecurity-challenge-404-ctf/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:404 CTF (date estimée) dans 7 jours
+DESCRIPTION:404 CTF (estimated date) in 7 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ctftime-3490@ctf-calendar-maroc
@@ -13,7 +13,7 @@ DESCRIPTION:Jeopardy\nhttps://ctftime.org/event/3490/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Cyber Ninja CTF 2026 - BLACKOUT dans 7 jours
+DESCRIPTION:Cyber Ninja CTF 2026 - BLACKOUT in 7 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

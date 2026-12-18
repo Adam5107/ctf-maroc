@@ -1,8 +1,8 @@
-name: Mise à jour et déploiement
+name: Update and deploy
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # chaque jour à 05:17 UTC
+    - cron: "17 5 * * *"   # every day at 05:17 UTC
   push:
     branches: [main]
   pull_request:
@@ -13,7 +13,7 @@ permissions:
   pages: write
   id-token: write
 
-# Une PR a son propre groupe : elle n'annule jamais une mise à jour du site.
+# A PR has its own group: it never cancels a site update.
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
   cancel-in-progress: true
@@ -33,7 +33,7 @@ jobs:
       - run: python scripts/validate.py
       - run: python -m pytest -q tests
       - run: node --test tests/status.test.js
-  # Le lundi (ou à la main) : liste les liens morts dans le résumé du run. Ne bloque jamais le déploiement.
+  # On Mondays (or by hand): lists dead links in the run summary. Never blocks the deploy.
   links:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
     runs-on: ubuntu-latest
@@ -45,10 +45,10 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: |
-          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(date -u +%u)" = 1 ]; then python scripts/check_links.py; else echo "Pas lundi."; fi
-      - name: Fiches à revoir (terminées, dates estimées proches, anciennes, annoncées sur CTFtime)
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(date -u +%u)" = 1 ]; then python scripts/check_links.py; else echo "Not Monday."; fi
+      - name: Entries to review (finished, estimated dates soon, old checks, listed on CTFtime)
         run: |
-          python scripts/fetch_ctftime.py || echo "CTFtime injoignable : liste sans les annonces."
+          python scripts/fetch_ctftime.py || echo "CTFtime unreachable: list without its listings."
           python scripts/stale.py
   build:
     needs: test
@@ -62,20 +62,20 @@ jobs:
       - run: python scripts/fetch_ctftime.py
       - run: python scripts/build.py
       - run: python scripts/digest.py
-      # Le lundi seulement : envoie le résumé sur Telegram si les secrets existent (sinon ne fait rien).
-      - name: Résumé Telegram du lundi
+      # Mondays only: sends the digest to Telegram if the secrets exist (otherwise does nothing).
+      - name: Monday Telegram digest
         if: ${{ github.event_name == 'schedule' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          if [ "$(date -u +%u)" = 1 ]; then python scripts/digest.py --send; else echo "Pas lundi."; fi
+          if [ "$(date -u +%u)" = 1 ]; then python scripts/digest.py --send; else echo "Not Monday."; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
   deploy:
     needs: build
-    # Pas de déploiement pour une PR, ni tant que le repo est privé (Pages gratuit = repo public).
+    # No deploy for a PR, nor while the repo is private (free Pages needs a public repo).
     if: ${{ github.event_name != 'pull_request' && !github.event.repository.private }}
     runs-on: ubuntu-latest
     environment:

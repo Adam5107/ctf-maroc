@@ -1,6 +1,6 @@
-"""Vérifie que les liens de data/events.yaml (url, source, reg_url) répondent encore.
-Un lien mort veut souvent dire que le CTF a changé de site : à revoir à la main.
-Usage : python3 scripts/check_links.py   (ne bloque jamais la CI : code de sortie 0)"""
+"""Checks that the links of data/events.yaml (url, source, reg_url) still answer.
+A dead link often means the CTF moved to a new site: review it by hand.
+Usage: python3 scripts/check_links.py   (never fails CI: exit code 0)"""
 import os
 from pathlib import Path
 
@@ -9,7 +9,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 HEADERS = {"User-Agent": "ctf-maroc-link-check/1.0"}
-# Beaucoup de sites refusent les robots (403, 429) : on les signale à part, sans les compter comme morts.
+# Many sites refuse bots (403, 429): listed apart, not counted as dead.
 BLOCKED = {401, 403, 405, 429, 503}
 
 
@@ -26,18 +26,18 @@ def links(events):
 
 
 def classify(code):
-    # Pas de réponse : site en panne, ou qui refuse les serveurs de GitHub. À ouvrir à la main avant de changer le lien.
+    # No answer: site down, or refusing GitHub's servers. Open it by hand before changing the link.
     if code is None:
-        return "injoignable"
+        return "unreachable"
     if code < 400:
         return "ok"
-    return "bloqué" if code in BLOCKED else "mort"
+    return "blocked" if code in BLOCKED else "dead"
 
 
 def check(url):
     try:
         r = requests.head(url, headers=HEADERS, timeout=15, allow_redirects=True)
-        if r.status_code in (405, 403):  # certains sites refusent HEAD mais acceptent GET
+        if r.status_code in (405, 403):  # some sites refuse HEAD but accept GET
             r = requests.get(url, headers=HEADERS, timeout=15, allow_redirects=True, stream=True)
         return r.status_code
     except requests.RequestException:
@@ -49,14 +49,14 @@ def main():
     rows = []
     for url, ids in sorted(links(events).items()):
         code = check(url)
-        if code is None:  # une deuxième chance : beaucoup de sites lents répondent au second essai
+        if code is None:  # a second chance: many slow sites answer on the second try
             code = check(url)
         state = classify(code)
         if state != "ok":
-            rows.append(f"| {state} | {code or 'pas de réponse'} | {', '.join(ids)} | {url} |")
-    order = {"mort": 0, "injoignable": 1, "bloqué": 2}
+            rows.append(f"| {state} | {code or 'no answer'} | {', '.join(ids)} | {url} |")
+    order = {"dead": 0, "unreachable": 1, "blocked": 2}
     rows.sort(key=lambda r: order.get(r.split(" | ")[0].strip("| "), 3))
-    report = ["## Liens à revoir", "", "| État | Code | CTF | Lien |", "|---|---|---|---|", *rows] if rows else ["Tous les liens répondent."]
+    report = ["## Links to review", "", "| State | Code | CTF | Link |", "|---|---|---|---|", *rows] if rows else ["All links answer."]
     text = "\n".join(report)
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

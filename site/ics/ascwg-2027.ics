@@ -1,30 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ascwg-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:Arab Security Cyber Wargames (finale) (date estimée)
-LOCATION:Le Caire\, Égypte
-DESCRIPTION:Finale Jeopardy sur place pendant l'Arab Security Conference au
-  Caire (27-28 sept. en 2026 \; en 2023\, 10 équipes qualifiées). Les qua
- ls et les conditions de participation ne sont pas publiées : vérifier su
- r le site. Visa requis pour l'Égypte (d'après passportindex.org\, décem
- bre 2026).\nhttps://www.ascyberwargames.com/
+SUMMARY:Arab Security Cyber Wargames (final) (estimated date)
+LOCATION:Cairo\, Egypt
+DESCRIPTION:On-site Jeopardy final during the Arab Security Conference in C
+ airo (Sep 27-28 in 2026\; 10 qualified teams in 2023). Quals and eligibili
+ ty rules are not published: check the site. Visa required for Egypt (passp
+ ortindex.org\, December 2026).\nhttps://www.ascyberwargames.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Arab Security Cyber Wargames (finale) (date estimée) dans 14 j
- ours
+DESCRIPTION:Arab Security Cyber Wargames (final) (estimated date) in 14 day
+ s
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Arab Security Cyber Wargames (finale) (date estimée) dans 3 jo
- urs
+DESCRIPTION:Arab Security Cyber Wargames (final) (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

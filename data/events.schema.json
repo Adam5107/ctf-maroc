@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "CTF Maroc : liste des CTF (data/events.yaml)",
-  "description": "Aide à l'autocomplétion dans l'éditeur. La vraie vérification est scripts/validate.py.",
+  "description": "Helps autocomplete in the editor. The real check is scripts/validate.py.",
   "type": "array",
   "items": {
     "type": "object",
@@ -22,7 +22,7 @@
       "id": {
         "type": "string",
         "pattern": "^[a-z0-9-]+$",
-        "description": "Identifiant unique, en minuscules avec des tirets (ex. aisec-2027)."
+        "description": "Unique id, lowercase with dashes (e.g. aisec-2027)."
       },
       "name": {
         "type": "string"
@@ -55,14 +55,14 @@
           "online",
           "onsite"
         ],
-        "description": "onsite : sur place ; hybrid : quals online + finale sur place ; online."
+        "description": "onsite: on-site; hybrid: online quals + on-site final; online."
       },
       "city": {
         "type": "string"
       },
       "country": {
         "type": "string",
-        "description": "Nom du pays en français (Maroc, France, Tunisie…)."
+        "description": "Country name in English (Morocco, France, Tunisia...). Use TBA if not known yet."
       },
       "venue": {
         "type": [
@@ -124,11 +124,11 @@
       },
       "confirmed": {
         "type": "boolean",
-        "description": "true si les dates viennent d'une annonce officielle."
+        "description": "true if the dates come from an official announcement."
       },
       "final_tbd": {
         "type": "boolean",
-        "description": "true si start/end sont les quals et que la date de la finale n'est pas annoncée."
+        "description": "true if start/end are the quals and the final date isn't announced."
       },
       "years": {
         "type": "array",
@@ -137,7 +137,7 @@
           "minimum": 1,
           "maximum": 5
         },
-        "description": "Années d'études acceptées."
+        "description": "Study years accepted."
       },
       "eligibility": {
         "enum": [
@@ -148,7 +148,7 @@
           "students_morocco",
           "uni_registered"
         ],
-        "description": "Qui peut jouer."
+        "description": "Who can play."
       },
       "level": {
         "enum": [
@@ -157,7 +157,7 @@
           "intermediate",
           null
         ],
-        "description": "Niveau conseillé."
+        "description": "Suggested level."
       },
       "team": {
         "type": [
@@ -179,7 +179,7 @@
           "yes",
           null
         ],
-        "description": "Écris \"yes\" et \"no\" entre guillemets. partial : logement payé, ou voyage payé pour une partie des équipes."
+        "description": "Write \"yes\" and \"no\" in quotes. partial: lodging paid, or travel paid for some of the teams."
       },
       "visa": {
         "enum": [
@@ -188,19 +188,19 @@
           "unknown",
           null
         ],
-        "description": "Visa pour un Marocain."
+        "description": "Visa for a Moroccan citizen."
       },
       "notes": {
         "type": "string"
       },
       "ctftime_id": {
         "type": "integer",
-        "description": "Id de l'événement sur CTFtime, pour ne pas l'afficher deux fois."
+        "description": "Event id on CTFtime, so it isn't shown twice."
       },
       "ctftime_keyword": {
         "type": "string",
         "minLength": 3,
-        "description": "Mot du titre CTFtime (ex. hackday) : l'annonce CTFtime proche des dates de la fiche est fusionnée avec elle, et sa date est montrée si la fiche est estimée."
+        "description": "Word of the CTFtime title (e.g. hackday): the CTFtime listing near this entry's dates is merged with it, and its date is shown if this entry is estimated."
       }
     },
     "additionalProperties": false

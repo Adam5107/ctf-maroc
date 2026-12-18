@@ -1,22 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:htb-uni-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271213
-SUMMARY:HTB University CTF (date estimée)
+SUMMARY:HTB University CTF (estimated date)
 LOCATION:Online
-DESCRIPTION:Chaque année en décembre (2024 : 13-15 déc.). Inscription av
- ec l'email universitaire \; si l'université n'est pas listée\, un prof s
- igne le formulaire gratuit de HTB\, quelques semaines avant.\nhttps://www.
- hackthebox.com/blog/htb-university-ctf-2024-recap
+DESCRIPTION:Every December (2024: Dec 13-15). Sign up with your university 
+ email\; if your university isn't listed\, a professor signs HTB's free for
+ m a few weeks before.\nhttps://www.hackthebox.com/blog/htb-university-ctf-
+ 2024-recap
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:HTB University CTF (date estimée) dans 7 jours
+DESCRIPTION:HTB University CTF (estimated date) in 7 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

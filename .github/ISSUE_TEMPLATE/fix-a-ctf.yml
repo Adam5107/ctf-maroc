@@ -1,0 +1,22 @@
+name: Fix a CTF
+description: A date, place or entry rule is wrong or has changed
+title: "[Fix] "
+labels: [fix]
+body:
+  - type: input
+    id: ctf
+    attributes:
+      label: Which CTF
+      description: The name shown on the site, or its link (#id).
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong and the right info
+      placeholder: "The quals are on March 14, not March 8."
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes:
+      label: Source (official announcement, club post, CTFtime)
+    validations: {required: true}

@@ -1,31 +1,30 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:insomnihack-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
-SUMMARY:Insomni'hack CTF (date estimée)
-LOCATION:Lausanne\, Suisse
-DESCRIPTION:Un des plus grands CTF sur place au monde\, gratuit mais sur in
- scription (environ 700 places)\, avec un classement séparé pour les équ
- ipes d'écoles et d'universités. Il se joue le vendredi soir\, dernier jo
- ur de la conférence (1er au 5 février 2027)\, jusqu'à 5 h. Un teaser on
- line a lieu environ 2 mois avant \; les meilleures équipes du teaser ont 
- l'hôtel payé. Un article dit que le CTF 2027 ne serait plus compétitif 
- : vérifie sur le site. Suisse : visa Schengen.\nhttps://insomnihack.ch/co
- ntests
+SUMMARY:Insomni'hack CTF (estimated date)
+LOCATION:Lausanne\, Switzerland
+DESCRIPTION:One of the world's biggest on-site CTFs\, free but with registr
+ ation (about 700 spots)\, with a separate ranking for school and universit
+ y teams. It runs on Friday evening\, the last day of the conference (Feb 1
+ -5\, 2027)\, until 5 am. An online teaser runs about 2 months before\; top
+  teaser teams get their hotel paid. One article says the 2027 CTF may no l
+ onger be competitive: check the site. Switzerland: Schengen visa.\nhttps:/
+ /insomnihack.ch/contests
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Insomni'hack CTF (date estimée) dans 14 jours
+DESCRIPTION:Insomni'hack CTF (estimated date) in 14 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Insomni'hack CTF (date estimée) dans 3 jours
+DESCRIPTION:Insomni'hack CTF (estimated date) in 3 days
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,30 +1,30 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//ctf-calendar-maroc//FR
+PRODID:-//ctf-calendar-maroc//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:greyctf-2027@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
-SUMMARY:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée)
-LOCATION:Singapour
-DESCRIPTION:Dates estimées d'après 2026 : quals online de 24 h le 30 mai\
- , finale sur place à Singapour le 27 juin. Les meilleures équipes univer
- sitaires éligibles vont en finale : vérifier les règles d'éligibilité
-  sur le site. Singapour : e-visa à demander avant le départ (d'après pa
- ssportindex.org\, décembre 2026).\nhttps://ctf.nusgreyhats.org/
+SUMMARY:Final: Grey Cat The Flag (NUS Greyhats) (estimated date)
+LOCATION:Singapore
+DESCRIPTION:Estimated from 2026: 24-hour online quals on May 30\, on-site f
+ inal in Singapore on Jun 27. The best eligible university teams go to the 
+ final: check the eligibility rules on the site. Singapore: e-visa to reque
+ st before you travel (passportindex.org\, December 2026).\nhttps://ctf.nus
+ greyhats.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée) dans 
- 14 jours
+DESCRIPTION:Final: Grey Cat The Flag (NUS Greyhats) (estimated date) in 14 
+ days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Finale : Grey Cat The Flag (NUS Greyhats) (date estimée) dans 
- 3 jours
+DESCRIPTION:Final: Grey Cat The Flag (NUS Greyhats) (estimated date) in 3 d
+ ays
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -32,20 +32,20 @@ UID:greyctf-2027-quals@ctf-calendar-maroc
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
-SUMMARY:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
+SUMMARY:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
 LOCATION:Online
 DESCRIPTION:https://ctf.nusgreyhats.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
-  dans 7 jours
+DESCRIPTION:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
+  in 7 days
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Quals online : Grey Cat The Flag (NUS Greyhats) (date estimée)
-  dans 1 jour
+DESCRIPTION:Online quals: Grey Cat The Flag (NUS Greyhats) (estimated date)
+  in 1 day
 END:VALARM
 END:VEVENT
 END:VCALENDAR
