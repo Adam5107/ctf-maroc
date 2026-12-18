@@ -106,7 +106,7 @@ test('every region of the Where filter exists in app.js', () => {
 });
 
 test('filters go into the address and come back', () => {
-  const s = src.slice(src.indexOf('const URL_FILTERS'), src.indexOf("fetch('events.json')"));
+  const s = src.slice(src.indexOf('const URL_FILTERS'), src.indexOf("fetch('events.json'"));
   const opts = {'f-type': ['upcoming', 'all', 'onsite'], 'f-where': ['all', 'ma', 'mena'], 'f-city': [''], 'f-year': ['all', '1'], 'f-level': ['all']};
   const make = () => {
     const els = {};
@@ -146,7 +146,7 @@ test('filters go into the address and come back', () => {
 });
 
 test('eventsLd: upcoming CTFs as schema.org Event, without finished ones or TBA places', () => {
-  const body = src.slice(src.indexOf('const MODE'), src.indexOf("fetch('events.json')"));
+  const body = src.slice(src.indexOf('const MODE'), src.indexOf("fetch('events.json'"));
   const tbaSrc = src.slice(src.indexOf('const tba'), src.indexOf('\n', src.indexOf('const tba')));
   const eventsLd = new Function(tbaSrc + ';' + body + ';return eventsLd;')();
   const ld = eventsLd([
