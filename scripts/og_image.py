@@ -22,7 +22,7 @@ def main():
     d.rounded_rectangle([80, 80, 160, 160], radius=18, fill="#4f46e5")
     d.line([(107, 100), (107, 140)], fill="white", width=7)
     d.polygon([(110, 102), (138, 102), (131, 112), (138, 122), (110, 122)], fill="white")
-    d.text((184, 92), "CTF Morocco", font=font("Inter-Bold.otf", 46), fill=INK)
+    d.text((184, 92), "FlagMap", font=font("Inter-Bold.otf", 46), fill=INK)
     d.text((80, 220), "Find CTFs you can", font=font("InterDisplay-Black.otf", 84), fill=INK)
     d.text((80, 318), "actually attend.", font=font("InterDisplay-Black.otf", 84), fill=ACCENT)
     d.text((84, 450), "On-site in Morocco and abroad, plus online · for university students", font=font("Inter-Medium.otf", 30), fill=MUTED)

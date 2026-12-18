@@ -1,13 +1,13 @@
-# CTF Morocco
+# FlagMap
 
-[![Update and deploy](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml/badge.svg)](https://github.com/Adam5107/ctf-maroc/actions/workflows/update.yml)
+[![Update and deploy](https://github.com/Adam5107/FlagMap/actions/workflows/update.yml/badge.svg)](https://github.com/Adam5107/FlagMap/actions/workflows/update.yml)
 
-![CTF Morocco: find CTFs you can actually attend](site/og.png)
+![FlagMap: find CTFs you can actually attend](site/og.png)
 
 A calendar of cybersecurity CTFs that university students in Morocco (year 1 to 5) can actually join.
 **On-site** competitions come first, in Morocco and abroad. Online CTFs have their own tab.
 
-Live site: https://adam5107.github.io/ctf-maroc/
+Live site: https://adam5107.github.io/FlagMap/
 
 ## What the site does
 

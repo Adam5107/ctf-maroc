@@ -19,4 +19,4 @@ Online, next 2 weeks:
 - Dec 26 · idktheCTF 2026
 - Dec 27 · ASIS CTF Finals 2026
 
-Full calendar: https://adam5107.github.io/ctf-maroc/
+Full calendar: https://adam5107.github.io/FlagMap/

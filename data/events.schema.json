@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "CTF Maroc : liste des CTF (data/events.yaml)",
+  "title": "FlagMap: list of CTFs (data/events.yaml)",
   "description": "Helps autocomplete in the editor. The real check is scripts/validate.py.",
   "type": "array",
   "items": {

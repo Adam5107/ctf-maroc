@@ -47,8 +47,8 @@ COUNTRY = {"morocco": "Morocco", "tunisia": "Tunisia", "algeria": "Algeria", "eg
            "malaysia": "Malaysia", "vietnam": "Vietnam", "australia": "Australia", "thailand": "Thailand",
            "nigeria": "Nigeria", "rwanda": "Rwanda", "ghana": "Ghana", "south africa": "South Africa"}
 
-SITE_URL = "https://adam5107.github.io/ctf-maroc/"
-NAME = "CTF Morocco"
+SITE_URL = "https://adam5107.github.io/FlagMap/"
+NAME = "FlagMap"
 
 
 def as_date(v) -> str | None:

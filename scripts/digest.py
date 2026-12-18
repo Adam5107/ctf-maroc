@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-SITE_URL = os.environ.get("SITE_URL", "https://adam5107.github.io/ctf-maroc/")
+SITE_URL = os.environ.get("SITE_URL", "https://adam5107.github.io/FlagMap/")
 TBA = ("tba", "")
 
 

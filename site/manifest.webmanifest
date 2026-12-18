@@ -1,6 +1,6 @@
 {
-  "name": "CTF Morocco: the CTF calendar for students",
-  "short_name": "CTF Morocco",
+  "name": "FlagMap: the CTF calendar for students",
+  "short_name": "FlagMap",
   "description": "On-site CTFs in Morocco and abroad, plus online ones, open to university students in Morocco.",
   "lang": "en",
   "start_url": "./",

@@ -51,7 +51,7 @@ test('every id app.js uses exists in index.html', () => {
 
 test('WhatsApp message with quals and final', () => {
   const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('function where'));
-  global.location = {href: 'https://x.github.io/ctf-maroc/'};
+  global.location = {href: 'https://x.github.io/FlagMap/'};
   const share = new Function(s + ';return share;')();
   const t2 = new Date(), iso2 = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const q = iso2(new Date(t2.getFullYear() + 1, 0, 10)), f = iso2(new Date(t2.getFullYear() + 1, 2, 5));
@@ -59,7 +59,7 @@ test('WhatsApp message with quals and final', () => {
   const text = u.searchParams.get('text');
   assert.equal(u.hostname, 'wa.me');
   assert.match(text, /^X: online quals on January 10, \d{4}, final on March 5, \d{4}, in Paris\./);
-  assert.match(text, /https:\/\/x\.github\.io\/ctf-maroc\/#x-1$/);
+  assert.match(text, /https:\/\/x\.github\.io\/FlagMap\/#x-1$/);
 });
 
 test('every foreign country in the data has a region', () => {
@@ -124,7 +124,7 @@ test('filters go into the address and come back', () => {
     return els;
   };
   const run = (search, els) => {
-    const loc = {search, pathname: '/ctf-maroc/', hash: ''}, hist = {url: null, replaceState(a, b, u) { this.url = u; }};
+    const loc = {search, pathname: '/FlagMap/', hash: ''}, hist = {url: null, replaceState(a, b, u) { this.url = u; }};
     const fns = new Function('$', 'location', 'history', s + ';return {readUrlFilters, writeUrlFilters};')(id => els[id], loc, hist);
     fns.readUrlFilters();
     return {fns, hist};
@@ -141,7 +141,7 @@ test('filters go into the address and come back', () => {
   assert.equal(r.hist.url, '?q=dakhla&type=onsite&past=1');
   b['f-type'].value = 'upcoming'; b['f-q'].value = ''; b['f-past'].checked = false;
   r.fns.writeUrlFilters();
-  assert.equal(r.hist.url, '/ctf-maroc/');
+  assert.equal(r.hist.url, '/FlagMap/');
   assert.equal(hist.url, null);
 });
 

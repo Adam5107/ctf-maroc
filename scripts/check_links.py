@@ -8,7 +8,7 @@ import requests
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-HEADERS = {"User-Agent": "ctf-maroc-link-check/1.0"}
+HEADERS = {"User-Agent": "flagmap-link-check/1.0"}
 # Many sites refuse bots (403, 429): listed apart, not counted as dead.
 BLOCKED = {401, 403, 405, 429, 503}
 
