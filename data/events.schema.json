@@ -201,6 +201,10 @@
         "type": "string",
         "minLength": 3,
         "description": "Word of the CTFtime title (e.g. hackday): the CTFtime listing near this entry's dates is merged with it, and its date is shown if this entry is estimated."
+      },
+      "top": {
+        "type": "boolean",
+        "description": "true for a well-known, high-level CTF (shown with a crown)."
       }
     },
     "additionalProperties": false

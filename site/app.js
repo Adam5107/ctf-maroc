@@ -77,10 +77,19 @@ function mergeIcs(texts) {
     ...ev.map(v => v.replace(/\n/g, '\r\n')), 'END:VCALENDAR', ''].join('\r\n');
 }
 
+// Counts shown at the top: upcoming CTFs, on-site, online, in Morocco.
+function stats(list) {
+  const live = list.filter(e => e._st.key !== 'done');
+  const onsite = live.filter(e => e.format !== 'online');
+  return {total: live.length, onsite: onsite.length, online: live.length - onsite.length, morocco: onsite.filter(isMa).length};
+}
+
+const CROWN = '<svg class="crown" viewBox="0 0 24 24" role="img" aria-label="Well-known CTF"><title>Well-known CTF</title><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>';
+
 // Short list of unpicked filters: count of what's on besides the type tabs and search.
 function activeFilters(v) {
   return ['where', 'city', 'year', 'level'].filter(k => v[k] && v[k] !== 'all').length
-    + ['novisa', 'travel', 'free', 'fav', 'past'].filter(k => v[k]).length;
+    + ['novisa', 'travel', 'free', 'top', 'fav', 'past'].filter(k => v[k]).length;
 }
 
 let all = [];
@@ -112,7 +121,7 @@ async function downloadFavIcs() {
 
 function filtered() {
   const t = $('f-type').value, w = $('f-where').value, c = $('f-city').value,
-        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, tr = $('f-travel').checked, free = $('f-free').checked, past = $('f-past').checked, fav = $('f-fav').checked,
+        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, tr = $('f-travel').checked, free = $('f-free').checked, top = $('f-top').checked, past = $('f-past').checked, fav = $('f-fav').checked,
         q = norm($('f-q').value.trim());
   return all.filter(e => {
     if (fav && !favs.has(e.id)) return false;
@@ -130,6 +139,7 @@ function filtered() {
     if (nv && e.visa !== 'none') return false;
     if (tr && !['yes', 'partial'].includes(e.travel_covered)) return false;
     if (free && e.fees !== 'free') return false;
+    if (top && !e.top) return false;
     if (!past && e._st.key === 'done') return false;
     return true;
   });
@@ -210,11 +220,11 @@ function card(e) {
     e.notes ? `<p>${esc(e.notes)}</p>` : '',
     e.checked ? `<p class="checked">Checked on ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : '',
   ].join('');
-  return `<article class="ev${e.format === 'online' ? ' is-online' : ''}${e._st.key === 'done' ? ' is-done' : ''}" id="${esc(e.id)}">
+  return `<article class="ev${e.format === 'online' ? ' is-online' : ''}${e._st.key === 'done' ? ' is-done' : ''}${e._st.key === 'deadline' ? ' closing' : ''}${e.top ? ' top' : ''}" id="${esc(e.id)}">
   <div class="date" aria-hidden="true"><span class="mo">${esc(MONTHS[s.getMonth()].slice(0, 3))}</span><span class="d">${s.getDate()}</span><span class="to">${esc(span)}</span></div>
   <div class="body">
     <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}" aria-label="Follow ${esc(e.name)}" title="Follow">${favs.has(e.id) ? '★' : '☆'}</button>
-    <h3>${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
+    <h3>${e.top ? CROWN : ''}${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
     <p class="where">${where(e)}${e.confirmed ? '' : ' · <span class="est">date estimated</span>'}</p>
     <div class="badges">${tags(e)}</div>
     <details class="notes"><summary>Details</summary>${facts(e)}${more}
@@ -243,7 +253,7 @@ function syncControls() {
   const t = $('f-type').value;
   for (const b of $('type-tabs').children) b.setAttribute('aria-pressed', String(b.dataset.type === t));
   const n = activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value,
-    novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, fav: $('f-fav').checked, past: $('f-past').checked});
+    novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, top: $('f-top').checked, fav: $('f-fav').checked, past: $('f-past').checked});
   $('active-n').hidden = !n; $('active-n').textContent = n;
 }
 
@@ -254,10 +264,16 @@ function renderNext() {
   const url = /^https:\/\//.test(e.url || '') ? e.url : null;
   $('next').innerHTML = `
     <p class="kicker">Next on-site CTF</p>
-    <h2><a href="#${esc(e.id)}">${esc(e.name)}</a></h2>
+    <h2>${e.top ? CROWN : ''}<a href="#${esc(e.id)}">${esc(e.name)}</a></h2>
     <p class="where">${where(e)}</p>
     <div class="countdown"><div><b>${n}</b><span>day${n === 1 ? '' : 's'} to go</span></div><div><b>${esc(short(parse(e.start)))}</b><span>${parse(e.start).getFullYear()}${e.confirmed ? '' : ' · estimated'}</span></div></div>
     ${url ? `<a class="btn primary block" href="${esc(url)}" rel="noopener">Official site</a>` : ''}`;
+}
+
+function renderStats() {
+  const s = stats(all);
+  $('stats').innerHTML = [[s.total, 'CTFs ahead'], [s.onsite, 'on-site'], [s.online, 'online'], [s.morocco, 'in Morocco']]
+    .map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
 }
 
 // City list of the City filter: on-site cities still to come.
@@ -288,7 +304,7 @@ function fillCities() {
 })();
 
 // Filters live in the address (?type=online&where=ma...), to share a search with your club.
-const URL_FILTERS = {q: 'f-q', type: 'f-type', where: 'f-where', city: 'f-city', year: 'f-year', level: 'f-level', novisa: 'f-novisa', travel: 'f-travel', free: 'f-free', past: 'f-past'};
+const URL_FILTERS = {q: 'f-q', type: 'f-type', where: 'f-where', city: 'f-city', year: 'f-year', level: 'f-level', novisa: 'f-novisa', travel: 'f-travel', free: 'f-free', top: 'f-top', past: 'f-past'};
 // Older French links keep working.
 const URL_OLD = {ou: 'where', ville: 'city', annee: 'year', niveau: 'level', sansvisa: 'novisa', voyage: 'travel', gratuit: 'free', passes: 'past'};
 const FILTER_DEFAULTS = {};
@@ -337,17 +353,17 @@ function eventsLd(list) {
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Data updated ${new Date(d.built_at).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'})}.`;
-  renderNext(); fillCities();
+  renderNext(); renderStats(); fillCities();
   try { const ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.textContent = JSON.stringify(eventsLd(all)); document.head.append(ld); } catch { /* no effect on the page */ }
   readUrlFilters();
   // A #id link to a finished or online CTF still shows it.
   const hash = decodeURIComponent(location.hash.slice(1)), target = all.find(e => e.id === hash);
   if (target) { $('f-type').value = 'all'; if (target._st.key === 'done') $('f-past').checked = true; }
-  if (activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value, novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, past: $('f-past').checked})) { $('filter-more').hidden = false; $('more').setAttribute('aria-expanded', 'true'); }
+  if (activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value, novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, top: $('f-top').checked, past: $('f-past').checked})) { $('filter-more').hidden = false; $('more').setAttribute('aria-expanded', 'true'); }
   render(); renderFavIcs();
   $('fav-ics').addEventListener('click', () => downloadFavIcs().catch(() => {}));
   if (target) document.getElementById(hash)?.scrollIntoView();
-  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-free','f-past','f-fav']) $(id).addEventListener('change', () => { render(); writeUrlFilters(); });
+  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-free','f-top','f-past','f-fav']) $(id).addEventListener('change', () => { render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('type-tabs').addEventListener('click', ev => { const b = ev.target.closest('[data-type]'); if (!b) return; $('f-type').value = b.dataset.type; render(); writeUrlFilters(); });
   $('more').addEventListener('click', () => { const open = $('filter-more').hidden; $('filter-more').hidden = !open; $('more').setAttribute('aria-expanded', String(open)); });

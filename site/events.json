@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T18:14:55+00:00",
+ "built_at": "2026-12-18T18:23:17+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -317,6 +317,7 @@
   },
   {
    "id": "mitre-ectf-2027",
+   "top": true,
    "name": "MITRE eCTF (embedded CTF)",
    "organizer": "MITRE (United States)",
    "url": "https://ectf.mitre.org/",
@@ -352,6 +353,7 @@
   },
   {
    "id": "insomnihack-2027",
+   "top": true,
    "name": "Insomni'hack CTF",
    "organizer": "Insomni'hack",
    "url": "https://insomnihack.ch/contests",
@@ -421,6 +423,7 @@
   },
   {
    "id": "seccon-15",
+   "top": true,
    "name": "SECCON CTF 15 (international final)",
    "organizer": "SECCON (Japan)",
    "url": "https://ctftime.org/event/3106",
@@ -456,6 +459,7 @@
   },
   {
    "id": "dgssi-national-2027",
+   "top": true,
    "name": "MACC, Morocco Academia Cyber Competition (DGSSI)",
    "organizer": "DGSSI with SecDojo",
    "url": "https://macc26.sec-dojo.com/",
@@ -490,6 +494,7 @@
   },
   {
    "id": "picoctf-africa-2027",
+   "top": true,
    "name": "picoCTF-Africa",
    "organizer": "CMU-Africa (Kigali) and picoCTF",
    "url": "https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html",
@@ -525,6 +530,7 @@
   },
   {
    "id": "european-cyber-cup-2027",
+   "top": true,
    "name": "European Cyber Cup (EC2)",
    "organizer": "Forum INCYBER (Lille)",
    "url": "https://european-cybercup.com/",
@@ -903,6 +909,7 @@
   },
   {
    "id": "northsec-2027",
+   "top": true,
    "name": "NorthSec CTF 2027",
    "organizer": "NorthSec",
    "url": "https://nsec.io/competition/",
@@ -1008,6 +1015,7 @@
   },
   {
    "id": "blackhat-mea-2027",
+   "top": true,
    "name": "Black Hat MEA CTF final",
    "organizer": "Black Hat MEA / SAFCSP",
    "url": "https://blackhatmea.com/competition/capture-the-flag",
@@ -1043,6 +1051,7 @@
   },
   {
    "id": "midnightsun-2027",
+   "top": true,
    "name": "Midnight Sun CTF",
    "organizer": "HackingForSoju (Sweden)",
    "url": "https://conf.midnightsunctf.com/",
@@ -1252,6 +1261,7 @@
   },
   {
    "id": "codegate-2027",
+   "top": true,
    "name": "CODEGATE CTF",
    "organizer": "CODEGATE (South Korea)",
    "url": "https://ctftime.org/event/3131",
@@ -1287,6 +1297,7 @@
   },
   {
    "id": "htb-cyber-apocalypse-2027",
+   "top": true,
    "name": "HTB Cyber Apocalypse",
    "organizer": "Hack The Box",
    "url": "https://www.hackthebox.com/events/cyber-apocalypse",
@@ -1426,6 +1437,7 @@
   },
   {
    "id": "kaspersky-sas-ctf-2027",
+   "top": true,
    "name": "Kaspersky{CTF} (final at SAS)",
    "organizer": "Kaspersky (Security Analyst Summit)",
    "url": "https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919",
@@ -1566,6 +1578,7 @@
   },
   {
    "id": "csaw-mena-2027",
+   "top": true,
    "name": "CSAW MENA (final)",
    "organizer": "NYU Abu Dhabi",
    "url": "https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html",
@@ -1670,6 +1683,7 @@
   },
   {
    "id": "defcamp-dctf-2027",
+   "top": true,
    "name": "DefCamp CTF (D-CTF)",
    "organizer": "DefCamp",
    "url": "https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/",
@@ -1773,6 +1787,7 @@
   },
   {
    "id": "htb-uni-2027",
+   "top": true,
    "name": "HTB University CTF",
    "organizer": "Hack The Box",
    "url": "https://www.hackthebox.com/blog/htb-university-ctf-2024-recap",
@@ -1843,6 +1858,7 @@
   },
   {
    "id": "cptc-13",
+   "top": true,
    "name": "CPTC (Collegiate Penetration Testing Competition)",
    "organizer": "RIT (Rochester Institute of Technology)",
    "url": "https://cp.tc/",

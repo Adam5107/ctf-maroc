@@ -74,7 +74,7 @@ test('every foreign country in the data has a region', () => {
 test('filters: Americas region and My CTFs', () => {
   const store = {'ctf-maroc-favoris': JSON.stringify(['b'])};
   const ui = {'f-type': {value: 'all'}, 'f-where': {value: 'americas'}, 'f-city': {value: ''}, 'f-year': {value: ''},
-              'f-level': {value: ''}, 'f-novisa': {checked: false}, 'f-travel': {checked: false}, 'f-free': {checked: false}, 'f-past': {checked: false}, 'f-fav': {checked: false}, 'f-q': {value: ''}};
+              'f-level': {value: ''}, 'f-novisa': {checked: false}, 'f-travel': {checked: false}, 'f-free': {checked: false}, 'f-top': {checked: false}, 'f-past': {checked: false}, 'f-fav': {checked: false}, 'f-q': {value: ''}};
   const body = src.slice(src.indexOf('const MONTHS'), src.indexOf('function tags'));
   const make = new Function('$', 'localStorage', body + ';return (ev) => { all = ev; return filtered().map(e => e.id); };');
   const run = make(id => ui[id], {getItem: k => store[k] ?? null, setItem: () => {}});
@@ -89,7 +89,10 @@ test('filters: Americas region and My CTFs', () => {
   ui['f-travel'].checked = false; ui['f-free'].checked = true;
   ev[0].fees = 'unknown'; ev[1].fees = 'free';
   assert.deepEqual(run(ev), ['b'], 'Free keeps only fees: free');
-  ui['f-free'].checked = false; ui['f-type'].value = 'direct';
+  ui['f-free'].checked = false; ui['f-top'].checked = true;
+  ev[0].top = true; ev[1].top = undefined;
+  assert.deepEqual(run(ev), ['a'], 'Well-known only keeps top CTFs');
+  ui['f-top'].checked = false; ui['f-type'].value = 'direct';
   ev[0].quals_start = '2027-01-01';
   assert.deepEqual(run(ev), ['b'], 'No qualifier keeps on-site CTFs with no selection');
 });
@@ -116,6 +119,7 @@ test('filters go into the address and come back', () => {
     els['f-novisa'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     els['f-travel'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     els['f-free'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
+    els['f-top'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     els['f-past'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     return els;
   };
@@ -221,7 +225,7 @@ test('old French filter links still work', () => {
   const els = {'f-q': {tagName: 'INPUT', type: 'search', value: ''}, 'f-type': {tagName: 'INPUT', type: 'text', value: 'place'},
     'f-where': {tagName: 'INPUT', type: 'text', value: 'all'}, 'f-city': {tagName: 'INPUT', type: 'text', value: ''},
     'f-year': {tagName: 'INPUT', type: 'text', value: ''}, 'f-level': {tagName: 'INPUT', type: 'text', value: ''},
-    'f-novisa': {type: 'checkbox', checked: false}, 'f-travel': {type: 'checkbox', checked: false}, 'f-free': {type: 'checkbox', checked: false}, 'f-past': {type: 'checkbox', checked: false}};
+    'f-novisa': {type: 'checkbox', checked: false}, 'f-travel': {type: 'checkbox', checked: false}, 'f-free': {type: 'checkbox', checked: false}, 'f-top': {type: 'checkbox', checked: false}, 'f-past': {type: 'checkbox', checked: false}};
   const fns = new Function('$', 'location', 'history', s + ';return {readUrlFilters};')(id => els[id], {search: '?ou=ma&sansvisa=1', pathname: '/', hash: ''}, {});
   fns.readUrlFilters();
   assert.equal(els['f-where'].value, 'ma');
@@ -246,4 +250,20 @@ test('cards: few badges, the rest under Details', () => {
   assert.equal((html.match(/class="badge/g) || []).length, 3);
   assert.doesNotMatch(html, /Free|Travel|Estimated/);
   assert.equal((tags({format: 'onsite', country: 'Morocco', _st: {key: 'later', label: 'Upcoming'}}).match(/class="badge/g) || []).length, 1);
+});
+
+test('stats: upcoming total, on-site, online, in Morocco', () => {
+  const fn = new Function("const isMa = e => (e.country || '').toLowerCase() === 'morocco';" + src.slice(src.indexOf('function stats'), src.indexOf('const CROWN')) + ';return stats;');
+  const s = fn()([
+    {format: 'onsite', country: 'Morocco', _st: {key: 'later'}},
+    {format: 'hybrid', country: 'France', _st: {key: 'reg'}},
+    {format: 'online', _st: {key: 'soon'}},
+    {format: 'onsite', country: 'Morocco', _st: {key: 'done'}},
+  ]);
+  assert.deepEqual(s, {total: 3, onsite: 2, online: 1, morocco: 1});
+});
+
+test('red line only when registration closes within 14 days', () => {
+  assert.match(src, /e\._st\.key === 'deadline' \? ' closing'/);
+  assert.match(src, /key: n <= 14 \? 'deadline' : 'reg'/);
 });

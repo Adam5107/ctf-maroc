@@ -4,7 +4,7 @@
   --bg:#f6f7fb; --surface:#fff; --surface-2:#f1f3f9; --border:#e2e6ef; --border-strong:#cfd5e2;
   --text:#0f172a; --muted:#5b6478; --faint:#8a93a7;
   --accent:#4f46e5; --accent-hover:#4338ca; --accent-soft:#eef0ff; --accent-ink:#3730a3; --on-accent:#fff;
-  --teal:#0f766e; --teal-soft:#e6f6f4; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1;
+  --teal:#0f766e; --teal-soft:#e6f6f4; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1; --red:#dc2626; --red-soft:#fdecec; --gold:#ca8a04;
   --sky:#0369a1; --sky-soft:#e8f3fb;
   --shadow:0 1px 2px rgba(15,23,42,.05),0 4px 16px rgba(15,23,42,.05);
   --shadow-lg:0 2px 4px rgba(15,23,42,.05),0 16px 40px rgba(15,23,42,.08);
@@ -16,7 +16,7 @@
   --bg:#0b0f19; --surface:#121826; --surface-2:#182033; --border:#232d43; --border-strong:#33405c;
   --text:#e7eaf3; --muted:#9aa4ba; --faint:#6c7690;
   --accent:#818cf8; --accent-hover:#a5b4fc; --accent-soft:rgba(129,140,248,.13); --accent-ink:#c7d2fe; --on-accent:#0b0f19;
-  --teal:#5eead4; --teal-soft:rgba(45,212,191,.12); --green:#6ee7b7; --green-soft:rgba(52,211,153,.12); --amber:#fcd34d; --amber-soft:rgba(251,191,36,.12);
+  --teal:#5eead4; --teal-soft:rgba(45,212,191,.12); --green:#6ee7b7; --green-soft:rgba(52,211,153,.12); --amber:#fcd34d; --amber-soft:rgba(251,191,36,.12); --red:#f87171; --red-soft:rgba(248,113,113,.14); --gold:#facc15;
   --sky:#7dd3fc; --sky-soft:rgba(56,189,248,.12);
   --shadow:0 1px 2px rgba(0,0,0,.3); --shadow-lg:0 12px 40px rgba(0,0,0,.35);
   color-scheme:dark;
@@ -25,7 +25,7 @@
   --bg:#0b0f19; --surface:#121826; --surface-2:#182033; --border:#232d43; --border-strong:#33405c;
   --text:#e7eaf3; --muted:#9aa4ba; --faint:#6c7690;
   --accent:#818cf8; --accent-hover:#a5b4fc; --accent-soft:rgba(129,140,248,.13); --accent-ink:#c7d2fe; --on-accent:#0b0f19;
-  --teal:#5eead4; --teal-soft:rgba(45,212,191,.12); --green:#6ee7b7; --green-soft:rgba(52,211,153,.12); --amber:#fcd34d; --amber-soft:rgba(251,191,36,.12);
+  --teal:#5eead4; --teal-soft:rgba(45,212,191,.12); --green:#6ee7b7; --green-soft:rgba(52,211,153,.12); --amber:#fcd34d; --amber-soft:rgba(251,191,36,.12); --red:#f87171; --red-soft:rgba(248,113,113,.14); --gold:#facc15;
   --sky:#7dd3fc; --sky-soft:rgba(56,189,248,.12);
   --shadow:0 1px 2px rgba(0,0,0,.3); --shadow-lg:0 12px 40px rgba(0,0,0,.35);
   color-scheme:dark;
@@ -154,7 +154,7 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 .st-live{background:var(--green-soft);color:var(--green)}
 .st-live::before{content:"";width:7px;height:7px;margin-right:6px;border-radius:50%;background:currentColor;animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.3}}
-.st-deadline{background:var(--amber-soft);color:var(--amber)}
+.st-deadline{background:var(--red-soft);color:var(--red)}
 .st-soon,.st-reg{background:var(--accent-soft);color:var(--accent-ink)}
 .fmt-onsite,.fmt-hybrid{background:var(--teal-soft);color:var(--teal)}
 .visa-none,.good{background:var(--green-soft);color:var(--green)}
@@ -229,3 +229,15 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 .where .est{color:var(--faint)}
 .ev .notes .facts{margin-top:10px}
 .ev .notes .actions{margin-top:10px;padding-top:10px}
+
+/* Registration closing soon: red line on the left. Well-known CTFs: gold crown. */
+.ev.closing{border-left:4px solid var(--red)}
+.crown{width:17px;height:17px;margin-right:6px;vertical-align:-2px;fill:var(--gold);flex:none}
+.next h2 .crown{width:20px;height:20px}
+
+/* Counts under the intro */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 0;max-width:520px}
+.stats div{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-sm);padding:10px 12px}
+.stats b{display:block;font:700 22px/1.1 var(--mono);letter-spacing:-.02em}
+.stats span{color:var(--muted);font-size:12.5px}
+@media (max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}}

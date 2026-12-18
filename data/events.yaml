@@ -43,6 +43,7 @@
   notes: "20 hours on site, teams of up to 4. National competition; registration rules are not published yet. Registration will be announced on the AISEC Discord."
 
 - id: dgssi-national-2027
+  top: true
   name: MACC, Morocco Academia Cyber Competition (DGSSI)
   organizer: DGSSI with SecDojo
   url: https://macc26.sec-dojo.com/
@@ -247,6 +248,7 @@
   notes: "Estimated from 2026: 36-hour online quals in mid-October, on-site final at INSAT in mid-December. In 2026 the international top 10 and the MENA top 10 reached the final after a technical interview, with flights and hotel paid for the international top 2. No visa needed for Moroccans in Tunisia."
 
 - id: blackhat-mea-2027
+  top: true
   name: Black Hat MEA CTF final
   organizer: Black Hat MEA / SAFCSP
   url: https://blackhatmea.com/competition/capture-the-flag
@@ -274,6 +276,7 @@
   notes: "Online quals (Sep 5, 2026). Black Hat MEA moved from Dec 1-3, 2026 to May 31-Jun 2, 2027 (organizers' announcement, reported by Intelligent CIO on Nov 12, 2026); final dates still to be confirmed."
 
 - id: csaw-mena-2027
+  top: true
   name: CSAW MENA (final)
   organizer: NYU Abu Dhabi
   url: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
@@ -299,6 +302,7 @@
 
 # ---------- Online (students) ----------
 - id: htb-uni-2027
+  top: true
   name: HTB University CTF
   organizer: Hack The Box
   url: https://www.hackthebox.com/blog/htb-university-ctf-2024-recap
@@ -324,6 +328,7 @@
   notes: "Every December (2024: Dec 13-15). Sign up with your university email; if your university isn't listed, a professor signs HTB's free form a few weeks before."
 
 - id: mitre-ectf-2027
+  top: true
   name: MITRE eCTF (embedded CTF)
   organizer: MITRE (United States)
   url: https://ectf.mitre.org/
@@ -398,6 +403,7 @@
   notes: "Big online CTF in French, open to everyone at every level, over three weeks; you can join any time during the event. 2026: May 16 to Jun 7, registration from Apr 30, awards at VivaTech in Paris. 2027 dates estimated. Good practice before an on-site CTF."
 
 - id: htb-cyber-apocalypse-2027
+  top: true
   name: HTB Cyber Apocalypse
   organizer: Hack The Box
   url: https://www.hackthebox.com/events/cyber-apocalypse
@@ -423,6 +429,7 @@
   notes: "Free, 5 days, you can play solo. 2026: Jul 24-29, registration opened Jun 12. 2027 date estimated."
 
 - id: kaspersky-sas-ctf-2027
+  top: true
   name: "Kaspersky{CTF} (final at SAS)"
   organizer: Kaspersky (Security Analyst Summit)
   url: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
@@ -477,6 +484,7 @@
   notes: "Undergraduate or engineering-cycle students, no master's students. The Beginner B division is for non-Koreans only. 2026: online quals Apr 25, final Jul 9, registration until Apr 22. No visa for Korea, but a K-ETA travel authorization to request online (passportindex.org, December 2026)."
 
 - id: defcamp-dctf-2027
+  top: true
   name: DefCamp CTF (D-CTF)
   organizer: DefCamp
   url: https://def.camp/competitions/defcamp-capture-the-flag-d-ctf-at-the-hacking-village/
@@ -585,6 +593,7 @@
   notes: "The format changes from year to year: in 2025, online quals Oct 8-22 then a final in Rennes; in 2026, a \"CTF All Stars\" between 14 European cybersecurity school teams (Nov 16-19). France: Schengen visa for Moroccans."
 
 - id: codegate-2027
+  top: true
   name: CODEGATE CTF
   organizer: CODEGATE (South Korea)
   url: https://ctftime.org/event/3131
@@ -612,6 +621,7 @@
   notes: "Estimated from 2026 (online prelims Mar 28, final at COEX in Seoul Jul 23-24). General division: 20 teams in the final, 4 players on site with ID. Solo Junior division for people born in 2008 or later. No visa for Korea, but a K-ETA travel authorization to request online (passportindex.org, December 2026)."
 
 - id: seccon-15
+  top: true
   name: SECCON CTF 15 (international final)
   organizer: SECCON (Japan)
   url: https://ctftime.org/event/3106
@@ -637,6 +647,7 @@
   notes: "The 24-hour online quals are not announced yet (Dec 13-14 in 2025). The top 8 international teams go to the final in Tokyo (Feb 28-Mar 1 in 2026). The SECCON 15 Open Conference is announced for Feb 20-21, 2027 in Tokyo (Asakusabashi). The 2026 final ran during the conference, so dates are estimated. Visa required for Japan (passportindex.org, December 2026)."
 
 - id: picoctf-africa-2027
+  top: true
   name: picoCTF-Africa
   organizer: CMU-Africa (Kigali) and picoCTF
   url: https://africa.engineering.cmu.edu/research/cybersecurity/cylab/picoctf.html
@@ -767,6 +778,7 @@
   notes: "Open to high school students, university students and recent graduates from Turkey and abroad. Online semi-final (Jeopardy CTF), then an on-site final with incident scenarios. Finalists get help with travel and accommodation. Note: the challenges are in Turkish. 2025: applications until May 31, semi-final in August, final in September at TEKNOFEST Istanbul. 2027 dates estimated. No visa for Moroccans up to 90 days (Turkish Ministry of Foreign Affairs, December 2026); a passport valid for at least 6 months is advised."
 
 - id: cptc-13
+  top: true
   name: CPTC (Collegiate Penetration Testing Competition)
   organizer: RIT (Rochester Institute of Technology)
   url: https://cp.tc/
@@ -1000,6 +1012,7 @@
   notes: "Overnight CTF open to the public during leHACK, one of France's biggest security conferences. 2026: conference Jun 26-28, CTF from Saturday 8 pm to Sunday 6 am. Bring an Ethernet cable and your charger. You need a conference ticket. 2027 dates estimated. France: Schengen visa."
 
 - id: northsec-2027
+  top: true
   name: NorthSec CTF 2027
   organizer: NorthSec
   url: https://nsec.io/competition/
@@ -1025,6 +1038,7 @@
   notes: "One of North America's biggest on-site CTFs: 48 hours, 90+ teams of 8, during the NorthSec conference (May 10-16, 2027). If your team has fewer than 8 players, the organizers fill it with others. Student tickets cost much less than regular ones. Canada: visitor visa, apply early (several weeks)."
 
 - id: midnightsun-2027
+  top: true
   name: Midnight Sun CTF
   organizer: HackingForSoju (Sweden)
   url: https://conf.midnightsunctf.com/
@@ -1052,6 +1066,7 @@
   notes: "Estimated from 2026: 24-hour online quals Apr 11-12, on-site final in Stockholm during the Midnight Sun conference (Jun 4-5, 2026, Posthuset). The site confirms a 2027 edition but not its dates yet. Top quals teams go to the final. Open to everyone, not just students: very high level. Schengen visa needed."
 
 - id: european-cyber-cup-2027
+  top: true
   name: European Cyber Cup (EC2)
   organizer: Forum INCYBER (Lille)
   url: https://european-cybercup.com/
@@ -1176,6 +1191,7 @@
   notes: "Talks confirmed for Apr 29-30, 2027 at Université Paul Sabatier; the CTF comes right after, hence the estimated date. On site: an 8-hour sprint, with a separate ranking from the remote CTF (24 h, open to everyone online, a good option if you have no visa). Web, pwn, reverse, forensics, crypto, OSINT. France: Schengen visa."
 
 - id: insomnihack-2027
+  top: true
   name: Insomni'hack CTF
   organizer: Insomni'hack
   url: https://insomnihack.ch/contests

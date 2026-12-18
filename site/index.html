@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=2a634183">
+<link rel="stylesheet" href="style.css?v=ecdae933">
 <script>try{const t=localStorage.getItem('ctf-maroc-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
@@ -45,6 +45,7 @@
     <div class="intro">
       <h1>CTFs you can <span class="hl">attend</span>.</h1>
       <p class="lead">On-site and online CTFs for students in Morocco.</p>
+      <div class="stats" id="stats" aria-live="polite"></div>
     </div>
     <article id="next" class="next card" aria-live="polite"><p class="muted">Loading…</p></article>
   </div>
@@ -90,6 +91,7 @@
         <label class="check"><input type="checkbox" id="f-novisa"> No visa</label>
         <label class="check"><input type="checkbox" id="f-travel"> Travel help</label>
         <label class="check"><input type="checkbox" id="f-free"> Free</label>
+        <label class="check"><input type="checkbox" id="f-top"> Well-known only</label>
         <label class="check"><input type="checkbox" id="f-fav"> My CTFs</label>
         <label class="check"><input type="checkbox" id="f-past"> Show past</label>
         <button type="button" id="reset" class="link-btn">Reset</button>
@@ -114,6 +116,6 @@
 
 <footer class="foot"><div class="wrap"><p>Missing a CTF? <a href="https://github.com/Adam5107/ctf-maroc/issues/new/choose" rel="noopener">Add it on GitHub</a>. Always check the official site before you book.</p><p id="built"></p></div></footer>
 
-<script src="app.js?v=6e624ad7"></script>
+<script src="app.js?v=2438e31e"></script>
 </body>
 </html>
