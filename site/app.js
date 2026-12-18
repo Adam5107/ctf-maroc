@@ -126,7 +126,7 @@ async function downloadFavIcs() {
 
 function filtered() {
   const t = $('f-type').value, w = $('f-where').value, c = $('f-city').value || cityPick,
-        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, tr = $('f-travel').checked, past = $('f-past').checked, fav = $('f-fav').checked,
+        y = $('f-year').value, l = $('f-level').value, nv = $('f-novisa').checked, tr = $('f-travel').checked, free = $('f-free').checked, past = $('f-past').checked, fav = $('f-fav').checked,
         q = norm($('f-q').value.trim());
   return all.filter(e => {
     if (fav && !favs.has(e.id)) return false;
@@ -141,6 +141,7 @@ function filtered() {
     if (l && e.level && e.level !== l) return false;
     if (nv && e.visa !== 'none') return false;
     if (tr && !['yes', 'partial'].includes(e.travel_covered)) return false;
+    if (free && e.fees !== 'gratuit') return false;
     if (!past && e._st.key === 'done') return false;
     return true;
   });
@@ -287,7 +288,7 @@ function renderAlerts() {
 })();
 
 // Les filtres sont gardés dans l'adresse (?type=onsite&ou=maroc...), pour partager une recherche avec ton club.
-const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', voyage: 'f-travel', passes: 'f-past'};
+const URL_FILTERS = {q: 'f-q', type: 'f-type', ou: 'f-where', ville: 'f-city', annee: 'f-year', niveau: 'f-level', sansvisa: 'f-novisa', voyage: 'f-travel', gratuit: 'f-free', passes: 'f-past'};
 const FILTER_DEFAULTS = {};
 function readUrlFilters() {
   const p = new URLSearchParams(location.search);
@@ -338,7 +339,7 @@ fetch('events.json').then(r => r.json()).then(d => {
   render(); renderFavIcs();
   $('fav-ics').addEventListener('click', () => downloadFavIcs().catch(() => {}));
   if (target) document.getElementById(hash)?.scrollIntoView();
-  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
+  for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-free','f-past','f-fav']) $(id).addEventListener('change', () => { if (id === 'f-city') { cityPick = ''; for (const x of $('cities').children) x.setAttribute('aria-pressed', 'false'); } render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('list').addEventListener('click', ev => {
     const b = ev.target.closest('[data-fav]'); if (!b) return;

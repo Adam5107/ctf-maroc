@@ -74,7 +74,7 @@ test('chaque pays étranger des données a une région', () => {
 test('filtres : région Amériques et « Mes CTF »', () => {
   const store = {'ctf-maroc-favoris': JSON.stringify(['b'])};
   const ui = {'f-type': {value: 'all'}, 'f-where': {value: 'americas'}, 'f-city': {value: ''}, 'f-year': {value: ''},
-              'f-level': {value: ''}, 'f-novisa': {checked: false}, 'f-travel': {checked: false}, 'f-past': {checked: false}, 'f-fav': {checked: false}, 'f-q': {value: ''}};
+              'f-level': {value: ''}, 'f-novisa': {checked: false}, 'f-travel': {checked: false}, 'f-free': {checked: false}, 'f-past': {checked: false}, 'f-fav': {checked: false}, 'f-q': {value: ''}};
   const body = src.slice(src.indexOf('const MONTHS'), src.indexOf('function tags'));
   const make = new Function('$', 'localStorage', body + ';return (ev) => { all = ev; return filtered().map(e => e.id); };');
   const run = make(id => ui[id], {getItem: k => store[k] ?? null, setItem: () => {}});
@@ -86,6 +86,9 @@ test('filtres : région Amériques et « Mes CTF »', () => {
   ui['f-fav'].checked = false; ui['f-travel'].checked = true;
   ev[0].travel_covered = 'partial'; ev[1].travel_covered = 'unknown';
   assert.deepEqual(run(ev), ['a'], '« Aide au voyage » garde yes et partial');
+  ui['f-travel'].checked = false; ui['f-free'].checked = true;
+  ev[0].fees = 'inconnu'; ev[1].fees = 'gratuit';
+  assert.deepEqual(run(ev), ['b'], '« Gratuit » garde seulement fees: gratuit');
 });
 
 test('chaque région du filtre « Où » existe dans app.js', () => {
@@ -109,6 +112,7 @@ test('les filtres passent par l\'adresse et reviennent', () => {
     els['f-q'] = {tagName: 'INPUT', type: 'search', value: ''};
     els['f-novisa'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     els['f-travel'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
+    els['f-free'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     els['f-past'] = {tagName: 'INPUT', type: 'checkbox', checked: false};
     return els;
   };
