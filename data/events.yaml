@@ -869,6 +869,33 @@
   visa: required
   notes: "Un des plus grands CTF sur place d'Amérique du Nord : 48 h, plus de 90 équipes de 8, pendant la conférence NorthSec (10 au 16 mai 2027). Si ton équipe n'a pas 8 joueurs, l'organisation la complète avec d'autres. Billet étudiant bien moins cher que le billet normal. Canada : visa de visiteur à demander tôt (plusieurs semaines)."
 
+- id: midnightsun-2027
+  name: Midnight Sun CTF
+  organizer: HackingForSoju (Suède)
+  url: https://conf.midnightsunctf.com/
+  source: https://pwn.college/ctf-archive/midnightsunctf2026/
+  ctftime_keyword: midnight sun
+  format: hybrid
+  city: Stockholm
+  country: Suède
+  venue: À confirmer
+  quals_start: 2027-04-10
+  quals_end: 2027-04-11
+  start: 2027-06-03
+  end: 2027-06-04
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: advanced
+  team: "équipe"
+  fees: gratuit
+  travel_covered: unknown
+  visa: required
+  notes: "Dates estimées d'après 2026 : quals online de 24 h les 11-12 avril, finale sur place à Stockholm pendant la conférence Midnight Sun (4-5 juin 2026, Posthuset). Le site confirme l'édition 2027 mais pas encore ses dates. Les meilleures équipes des quals vont en finale. Ouvert à tous, pas réservé aux étudiants : niveau très élevé. Visa Schengen nécessaire."
+
 - id: breizhctf-2027
   name: BreizhCTF
   organizer: BreizhCTF (Rennes)
