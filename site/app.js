@@ -223,7 +223,7 @@ function where(e) {
 
 function card(e) {
   const s = parse(e.start), f = parse(e.end) || s;
-  const span = f > s ? `– ${f.getMonth() === s.getMonth() ? f.getDate() : short(f)}` : '';
+  const span = f > s ? `to ${f.getMonth() === s.getMonth() ? f.getDate() : short(f)}` : '';
   const url = /^https:\/\//.test(e.url || '') ? e.url : null;
   const sw = schengenWindow(e);
   const more = [
@@ -313,7 +313,7 @@ function fillCities() {
   $('theme').addEventListener('click', () => {
     const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
     document.documentElement.dataset.theme = dark ? 'light' : 'dark';
-    try { localStorage.setItem('flagmap-theme', document.documentElement.dataset.theme); } catch {}
+    try { localStorage.setItem('flagmap-mode', document.documentElement.dataset.theme); } catch {}
   });
 })();
 

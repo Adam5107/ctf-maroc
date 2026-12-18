@@ -1,10 +1,10 @@
-/* FlagMap: night blue, red and orange (palette 03071E to FFBA08), dark by default. */
+/* FlagMap: night blue, red and orange (palette 03071E to FFBA08), light by default. */
 [hidden]{display:none!important}
 :root{
   --bg:#fffaf5; --surface:#fff; --surface-2:#fdf1e7; --border:#f0e0d2; --border-strong:#e2cbb8;
   --text:#03071e; --muted:#5e5a6e; --faint:#8b8597;
-  --accent:#dc2f02; --accent-hover:#9d0208; --accent-soft:#ffeee2; --accent-ink:#9d0208; --on-accent:#fff;
-  --teal:#9d0208; --teal-soft:#fdebe2; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1; --red:#d00000; --red-soft:#fde4e4; --gold:#c27c00;
+  --accent:#dc2f02; --accent-hover:#9d0208; --accent-soft:#ffeee2; --accent-ink:#b54708; --on-accent:#fff;
+  --teal:#b54708; --teal-soft:#fff0e1; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1; --red:#d00000; --red-soft:#fde4e4; --gold:#c27c00;
   --sky:#0369a1; --sky-soft:#e8f3fb;
   --shadow:0 1px 2px rgba(55,6,23,.05),0 4px 16px rgba(55,6,23,.05);
   --shadow-lg:0 2px 4px rgba(55,6,23,.05),0 16px 40px rgba(55,6,23,.08);
@@ -89,21 +89,17 @@ code{font:500 .9em var(--mono);background:var(--surface-2);border:1px solid var(
 @media (min-width:960px){.hero{padding:40px 0 24px}.hero-grid{grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}}
 
 /* Next on-site CTF */
-.next{position:relative;overflow:hidden;isolation:isolate;padding:26px;color:#fff;border:1px solid rgba(250,163,7,.5);background:linear-gradient(150deg,#370617 0%,#6a040f 48%,#9d0208 100%);box-shadow:0 0 0 1px rgba(250,163,7,.18),0 24px 70px rgba(208,0,0,.35)}
-.next::before{content:"";position:absolute;inset:-40% -30% auto auto;width:340px;height:340px;z-index:-1;background:radial-gradient(circle,rgba(244,140,6,.55),transparent 65%);pointer-events:none}
-.next .muted{color:rgba(255,255,255,.75)}
-.kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:5px 12px;border-radius:99px;background:rgba(3,7,30,.45);border:1px solid rgba(255,186,8,.4);color:#ffba08;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:#ffba08;box-shadow:0 0 0 0 rgba(255,186,8,.7);animation:pulse 1.8s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,186,8,0)}100%{box-shadow:0 0 0 0 rgba(255,186,8,0)}}
-@media (prefers-reduced-motion:reduce){.kicker::before{animation:none}}
-.next h2{font-size:clamp(24px,3.4vw,30px);font-weight:800;letter-spacing:-.03em}
-.next h2 a{color:#fff}
-.next .where{margin:8px 0 18px;color:rgba(255,255,255,.82)}
+.next{padding:24px;border:1px solid var(--border);border-top:4px solid var(--accent);background:linear-gradient(180deg,var(--accent-soft),var(--surface) 55%);box-shadow:var(--shadow-lg)}
+.kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;color:var(--accent-ink);font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.next h2{font-size:clamp(23px,3.2vw,28px);font-weight:800;letter-spacing:-.03em}
+.next h2 a{color:var(--text)}
+.next .where{margin:8px 0 18px;color:var(--muted)}
 .countdown{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
-.countdown div{background:rgba(3,7,30,.42);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-sm);padding:14px 16px}
-.countdown b{display:block;font:800 30px/1.1 var(--mono);letter-spacing:-.03em;color:#fff}
-.countdown div:first-child b{font-size:46px;color:#ffba08}
-.countdown span{color:rgba(255,255,255,.72);font-size:13px}
+.countdown div{background:var(--surface-2);border-radius:var(--r-sm);padding:12px 14px}
+.countdown b{display:block;font:700 30px/1.1 var(--mono);letter-spacing:-.03em;color:var(--text)}
+.countdown div:first-child b{font-size:38px;color:var(--accent)}
+.countdown span{color:var(--muted);font-size:13px}
 .next .badges{margin:0 0 16px}
 
 /* Section heads */
@@ -252,7 +248,3 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 .next .flag{width:24px;height:18px;vertical-align:-3px}
 .badge.style{background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--border)}
 
-/* The next CTF card keeps its own look in both themes. */
-.next .btn.primary{background:linear-gradient(90deg,#ffba08,#f48c06);border:0;color:#03071e;font-weight:800;min-height:46px}
-.next .btn.primary:hover{background:linear-gradient(90deg,#ffd05a,#faa307)}
-.next :focus-visible{outline-color:#ffba08}

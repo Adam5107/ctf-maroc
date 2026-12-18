@@ -1,5 +1,5 @@
 // Keeps the calendar readable offline (the last version seen) and updates it as soon as there's a network.
-const CACHE = 'flagmap-v7';
+const CACHE = 'flagmap-v8';
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'events.json', 'favicon.svg', 'icon-192.png'];
 
 self.addEventListener('install', ev => {
