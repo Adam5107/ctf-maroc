@@ -504,6 +504,33 @@
   visa: required
   notes: "Quals online Jeopardy en septembre, ouvertes à tous. Les meilleures équipes jouent la finale Attack & Defence sur place pendant DefCamp, en novembre (19-20 nov. en 2026). Roumanie : visa Schengen pour un Marocain."
 
+- id: midnight-flag-2027
+  name: Midnight Flag CTF (ESNA, Bretagne)
+  organizer: Étudiants de l'ESNA (École supérieure du numérique appliqué), Bruz
+  url: https://ctf.midnightflag.fr/
+  source: https://ctftime.org/event/3105
+  ctftime_keyword: midnight flag
+  format: hybrid
+  city: Bruz (Rennes)
+  country: France
+  venue: Campus de Ker Lann, ESNA
+  quals_start: 2027-03-12
+  quals_end: 2027-03-14
+  start: 2027-06-12
+  end: 2027-06-12
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: null
+  reg_url: null
+  years: [1, 2, 3, 4, 5]
+  eligibility: open
+  level: intermediate
+  team: pas précisé
+  fees: inconnu
+  travel_covered: unknown
+  visa: required
+  notes: "Quals online ouvertes à tous les niveaux (13-15 mars 2026, 756 équipes), puis finale sur place d'une journée à l'ESNA, près de Rennes, en juin. En 2026, 17 à 25 équipes en finale selon les sources, dont une dizaine d'étrangères (Corée, Japon, Jordanie, Viêt Nam). Voyage et logement pas mentionnés. Dates 2027 estimées. France : visa Schengen."
+
 - id: ctf-ac-2027
   name: CTF@AC (Politehnica Timișoara)
   organizer: UPT-CTF, Université Politehnica de Timișoara
