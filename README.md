@@ -86,3 +86,9 @@ La GitHub Action `.github/workflows/update.yml` lance les tests, puis chaque jou
 ## Contribuer
 
 Ajoute ou corrige un CTF dans `data/events.yaml` (les champs sont décrits en haut du fichier), ou ouvre une issue « Ajouter un CTF ». Le détail est dans [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## In English
+
+CTF Maroc is a calendar of Capture The Flag competitions that Moroccan university students (1st to 5th year) can actually join, with on-site events first: national CTFs in Morocco and international ones abroad. For each CTF it shows who can play, the qualifier and final dates, whether a Moroccan needs a visa and when to apply, and whether travel is covered.
+
+How it works: a hand-checked YAML list (`data/events.yaml`, validated by `scripts/validate.py`) is merged every day by a GitHub Action with upcoming events from the CTFtime API. `scripts/build.py` writes a static site (vanilla JS, no framework), two iCalendar feeds with reminders, one `.ics` per event, an RSS feed and a weekly digest that can be posted to Telegram. The site works offline as an installable web app. Python and Node tests run in CI before every deploy to GitHub Pages.
