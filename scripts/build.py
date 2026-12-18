@@ -2,6 +2,7 @@
 
 Usage: python scripts/build.py
 """
+import hashlib
 import json
 import re
 import shutil
@@ -263,7 +264,18 @@ def main() -> None:
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         f"<url><loc>{SITE_URL}</loc><lastmod>{date.today().isoformat()}</lastmod><changefreq>daily</changefreq></url></urlset>\n",
         encoding="utf-8")
+    stamp_assets()
     print(f"{len(events)} events ({len(place)} on-site or hybrid) -> site/events.json, site/calendar.ics, site/calendar-onsite.ics, {n} files in site/ics/")
+
+
+def stamp_assets() -> None:
+    """Adds ?v=<hash> to style.css and app.js in index.html, so a new version is never mixed with a cached old one."""
+    page = SITE / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for name in ("style.css", "app.js"):
+        h = hashlib.sha256((SITE / name).read_bytes()).hexdigest()[:8]
+        html = re.sub(rf'"{re.escape(name)}(\?v=[0-9a-f]+)?"', f'"{name}?v={h}"', html)
+    page.write_text(html, encoding="utf-8")
 
 
 def write_single_ics(events: list[dict], today: date) -> int:
