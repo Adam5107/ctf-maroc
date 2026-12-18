@@ -26,6 +26,19 @@ const REGION = {
 };
 const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
 const isMa = e => (e.country || '').toLowerCase() === 'morocco';
+// Country -> flag file in flags/ (flag-icons, MIT).
+const CC = {morocco:'ma', tunisia:'tn', algeria:'dz', egypt:'eg', 'united arab emirates':'ae', 'saudi arabia':'sa', qatar:'qa', jordan:'jo', senegal:'sn', "côte d'ivoire":'ci', 'ivory coast':'ci', kenya:'ke', nigeria:'ng', ghana:'gh', 'south africa':'za', rwanda:'rw', oman:'om', bahrain:'bh', kuwait:'kw', lebanon:'lb',
+  france:'fr', spain:'es', germany:'de', italy:'it', romania:'ro', netherlands:'nl', belgium:'be', switzerland:'ch', 'united kingdom':'gb', portugal:'pt', poland:'pl', austria:'at', 'czech republic':'cz', czechia:'cz', greece:'gr', sweden:'se', norway:'no', denmark:'dk', finland:'fi', hungary:'hu', bulgaria:'bg', croatia:'hr', luxembourg:'lu', malta:'mt', ireland:'ie', estonia:'ee', latvia:'lv', lithuania:'lt', slovenia:'si', slovakia:'sk', serbia:'rs',
+  'united states':'us', canada:'ca', brazil:'br', mexico:'mx', argentina:'ar', chile:'cl', kazakhstan:'kz', uzbekistan:'uz', 'south korea':'kr', japan:'jp', singapore:'sg', india:'in', indonesia:'id', turkey:'tr', china:'cn', taiwan:'tw', malaysia:'my', vietnam:'vn', australia:'au', 'hong kong':'hk', thailand:'th', philippines:'ph', israel:'il'};
+const GLOBE = '<svg class="flag globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>';
+function flag(e) {
+  if (e.format === 'online') return GLOBE;
+  const c = CC[(e.country || '').toLowerCase()];
+  return c ? `<img class="flag" src="flags/${c}.svg" alt="" width="20" height="15" loading="lazy">` : '';
+}
+// How the CTF is played.
+const STYLE = {jeopardy:'Jeopardy', 'attack-defense':'Attack-Defense', boot2root:'Boxes', koth:'King of the Hill', pentest:'Pentest', hardware:'Hardware'};
+const styleOf = e => (e.style || []).filter(s => STYLE[s]).map(s => STYLE[s]).join(' → ');
 const tba = s => /\b(tba|to be announced)\b/i.test(String(s || ''));
 // Schengen area: apply no earlier than 6 months and no later than 15 days before you leave.
 const SCHENGEN = ['france', 'switzerland', 'romania', 'germany', 'italy', 'spain', 'netherlands', 'belgium', 'portugal', 'poland', 'austria', 'greece', 'sweden', 'norway', 'denmark', 'finland', 'czech republic', 'czechia', 'hungary', 'bulgaria', 'croatia', 'luxembourg', 'malta', 'estonia', 'latvia', 'lithuania', 'slovenia', 'slovakia'];
@@ -151,6 +164,7 @@ const VISA = {none: 'No visa', required: 'Visa needed', unknown: 'Check visa'};
 
 function tags(e) {
   const t = [`<span class="badge st-${e._st.key}">${esc(e._st.label)}</span>`];
+  if (styleOf(e)) t.push(`<span class="badge style">${esc(styleOf(e))}</span>`);
   if (e.format === 'hybrid') t.push('<span class="badge fmt-hybrid">Online quals first</span>');
   if (e.format !== 'online' && !isMa(e)) t.push(`<span class="badge visa-${esc(e.visa || 'unknown')}">${VISA[e.visa] || VISA.unknown}</span>`);
   return t.join('');
@@ -225,7 +239,7 @@ function card(e) {
   <div class="body">
     <button type="button" class="star" data-fav="${esc(e.id)}" aria-pressed="${favs.has(e.id)}" aria-label="Follow ${esc(e.name)}" title="Follow">${favs.has(e.id) ? '★' : '☆'}</button>
     <h3>${e.top ? CROWN : ''}${url ? `<a href="${esc(url)}" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</h3>
-    <p class="where">${where(e)}${e.confirmed ? '' : ' · <span class="est">date estimated</span>'}</p>
+    <p class="where">${flag(e)}${where(e)}${e.confirmed ? '' : ' · <span class="est">date estimated</span>'}</p>
     <div class="badges">${tags(e)}</div>
     <details class="notes"><summary>Details</summary>${facts(e)}${more}
       <div class="actions">${calLinks(e)}<a class="act" href="${esc(share(e))}" target="_blank" rel="noopener">Share</a><a class="act" href="#${esc(e.id)}">Link</a></div>
@@ -265,7 +279,7 @@ function renderNext() {
   $('next').innerHTML = `
     <p class="kicker">Next on-site CTF</p>
     <h2>${e.top ? CROWN : ''}<a href="#${esc(e.id)}">${esc(e.name)}</a></h2>
-    <p class="where">${where(e)}</p>
+    <p class="where">${flag(e)}${where(e)}</p>
     <div class="countdown"><div><b>${n}</b><span>day${n === 1 ? '' : 's'} to go</span></div><div><b>${esc(short(parse(e.start)))}</b><span>${parse(e.start).getFullYear()}${e.confirmed ? '' : ' · estimated'}</span></div></div>
     ${url ? `<a class="btn primary block" href="${esc(url)}" rel="noopener">Official site</a>` : ''}`;
 }

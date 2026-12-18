@@ -267,3 +267,19 @@ test('red line only when registration closes within 14 days', () => {
   assert.match(src, /e\._st\.key === 'deadline' \? ' closing'/);
   assert.match(src, /key: n <= 14 \? 'deadline' : 'reg'/);
 });
+
+test('flag: Moroccan flag in Morocco, globe online, nothing for TBA', () => {
+  const s = src.slice(src.indexOf('const MONTHS'), src.indexOf('let all'));
+  const {flag, styleOf} = new Function(s + ';return {flag, styleOf};')();
+  assert.match(flag({format: 'onsite', country: 'Morocco'}), /flags\/ma\.svg/);
+  assert.match(flag({format: 'hybrid', country: 'France'}), /flags\/fr\.svg/);
+  assert.match(flag({format: 'online', country: 'Online'}), /globe/);
+  assert.equal(flag({format: 'onsite', country: 'TBA'}), '');
+  assert.equal(styleOf({style: ['jeopardy', 'attack-defense']}), 'Jeopardy → Attack-Defense');
+  assert.equal(styleOf({}), '');
+});
+
+test('every flag the site can show has its file', () => {
+  const cc = new Function(src.slice(src.indexOf('const CC'), src.indexOf('const GLOBE')) + ';return CC;')();
+  for (const c of new Set(Object.values(cc))) assert.ok(fs.existsSync(path.join(__dirname, '..', 'site', 'flags', c + '.svg')), c);
+});

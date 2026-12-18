@@ -134,6 +134,9 @@ def ctftime_matches(cur: list[dict], ctf: list[dict], window: int = 120) -> dict
     return out
 
 
+# CTFtime formats -> site styles.
+CTF_STYLE = {"jeopardy": "jeopardy", "attack-defense": "attack-defense"}
+
 # CTFtime restrictions -> site eligibility. None = skip the event.
 RESTRICTIONS = {
     "open": "open",
@@ -175,6 +178,7 @@ def from_ctftime(skip_ids: set[int]) -> list[dict]:
             "level": None, "team": None, "fees": None, "travel_covered": "unknown",
             "visa": ("none" if country.lower() in NO_VISA else "required" if country.lower() in VISA_NEEDED else "unknown") if onsite else "none",
             "notes": c.get("format") or "", "origin": "ctftime",
+            "style": [CTF_STYLE[c["format"].strip().lower()]] if (c.get("format") or "").strip().lower() in CTF_STYLE else None,
         })
     return out
 
