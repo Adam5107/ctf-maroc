@@ -21,6 +21,7 @@ Avant d'ajouter un CTF, regarde s'il est ici. Si sa situation change (par exempl
 | HackOn (URJC, Madrid) | Le CTF est online, seules les conférences sont sur place. | 2026-12-18 |
 | SANS CTF European Championship | Réservé aux joueurs de 45 pays européens, en solo et en ligne. | 2026-12-18 |
 | YU Cryptera CTF (Irbid, Jordanie) | Compétition nationale pour les élèves des écoles de Jordanie. | 2026-12-18 |
+| ZeroDayTM CTF (Timișoara) | Réservé aux équipes de lycée (2026). | 2026-12-18 |
 | AfricaHackon (Nairobi) | Conférence et ateliers, pas de CTF annoncé en 2026. | 2026-12-18 |
 
 ## À surveiller
