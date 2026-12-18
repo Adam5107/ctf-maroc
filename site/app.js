@@ -133,6 +133,8 @@ function filtered() {
     if (q && !norm([e.name, e.organizer, e.city, e.country, e.venue, e.notes].join(' ')).includes(q)) return false;
     if (t === 'place' && e.format === 'online') return false;
     if (t === 'online' && e.format !== 'online') return false;
+    // « Sans quals » : on vient jouer directement sur place, sans passer par une sélection online.
+    if (t === 'direct' && (e.format !== 'onsite' || e.quals_start || e.eligibility === 'qualified')) return false;
     if (w === 'ma' && !isMa(e)) return false;
     if (w === 'abroad' && (isMa(e) || e.format === 'online')) return false;
     if (w in REGION && (e.format === 'online' || region(e) !== w)) return false;

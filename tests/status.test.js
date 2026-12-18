@@ -89,6 +89,9 @@ test('filtres : région Amériques et « Mes CTF »', () => {
   ui['f-travel'].checked = false; ui['f-free'].checked = true;
   ev[0].fees = 'inconnu'; ev[1].fees = 'gratuit';
   assert.deepEqual(run(ev), ['b'], '« Gratuit » garde seulement fees: gratuit');
+  ui['f-free'].checked = false; ui['f-type'].value = 'direct';
+  ev[0].quals_start = '2027-01-01';
+  assert.deepEqual(run(ev), ['b'], '« Sans quals » garde les CTF sur place sans sélection');
 });
 
 test('chaque région du filtre « Où » existe dans app.js', () => {
