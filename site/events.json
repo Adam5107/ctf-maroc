@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T00:02:56+00:00",
+ "built_at": "2026-12-18T00:05:28+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -720,6 +720,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "20 h sur place, équipes de 4 au plus. Compétition nationale ; les conditions d'inscription ne sont pas encore publiées. Inscriptions annoncées sur le Discord AISEC.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "northsec-2027",
+   "name": "NorthSec CTF 2027",
+   "organizer": "NorthSec",
+   "url": "https://nsec.io/competition/",
+   "source": "https://nsec.io/competition/",
+   "format": "onsite",
+   "city": "Montréal",
+   "country": "Canada",
+   "venue": "Marché Bonsecours",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "confirmed": true,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": "https://registrations.nsec.io/northsec/2027/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "open",
+   "level": "advanced",
+   "team": "8",
+   "fees": "billet étudiant 126,47 $ CA (prix affiché en décembre 2026)",
+   "travel_covered": "no",
+   "visa": "required",
+   "notes": "Un des plus grands CTF sur place d'Amérique du Nord : 48 h, plus de 90 équipes de 8, pendant la conférence NorthSec (10 au 16 mai 2027). Si ton équipe n'a pas 8 joueurs, l'organisation la complète avec d'autres. Billet étudiant bien moins cher que le billet normal. Canada : visa de visiteur à demander tôt (plusieurs semaines).",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"

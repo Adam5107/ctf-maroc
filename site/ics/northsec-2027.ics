@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:northsec-2027@ctf-calendar-maroc
+DTSTAMP:20261218T000528Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:NorthSec CTF 2027
+LOCATION:Montréal\, Canada
+DESCRIPTION:Un des plus grands CTF sur place d'Amérique du Nord : 48 h\, p
+ lus de 90 équipes de 8\, pendant la conférence NorthSec (10 au 16 mai 20
+ 27). Si ton équipe n'a pas 8 joueurs\, l'organisation la complète avec d
+ 'autres. Billet étudiant bien moins cher que le billet normal. Canada : v
+ isa de visiteur à demander tôt (plusieurs semaines).\nhttps://nsec.io/co
+ mpetition/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:NorthSec CTF 2027 dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:NorthSec CTF 2027 dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR
