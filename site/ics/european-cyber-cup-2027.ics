@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ctf-calendar-maroc//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:european-cyber-cup-2027@ctf-calendar-maroc
+DTSTAMP:20261218T161104Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:European Cyber Cup (EC2)
+LOCATION:Lille\, France
+DESCRIPTION:Compétition par équipes d'écoles (catégorie étudiants) et 
+ d'entreprises\, pendant le Forum INCYBER à Lille. Le site annonce les 9-1
+ 0 mars 2027. Il ne dit pas si une école hors d'Europe peut inscrire une 
+ équipe\, ni le prix : écrire aux organisateurs via le formulaire d'inscr
+ iption. France : visa Schengen.\nhttps://european-cybercup.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:European Cyber Cup (EC2) dans 14 jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:European Cyber Cup (EC2) dans 3 jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

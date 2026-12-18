@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:10:20+00:00",
+ "built_at": "2026-12-18T16:11:04+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -484,6 +484,40 @@
    "travel_covered": "unknown",
    "visa": "none",
    "notes": "Gratuit et fait pour débuter : classement Afrique dans picoCTF, pour les étudiants de 13 à 25 ans d'un pays africain. Chaque année en mars (2026 : 9-19 mars), avec des formations en ligne avant. Bon premier CTF en 1re année.",
+   "quals_start": null,
+   "quals_end": null,
+   "origin": "liste"
+  },
+  {
+   "id": "european-cyber-cup-2027",
+   "name": "European Cyber Cup (EC2)",
+   "organizer": "Forum INCYBER (Lille)",
+   "url": "https://european-cybercup.com/",
+   "source": "https://european-cybercup.com/",
+   "format": "onsite",
+   "city": "Lille",
+   "country": "France",
+   "venue": "Lille Grand Palais",
+   "start": "2027-03-09",
+   "end": "2027-03-10",
+   "confirmed": true,
+   "checked": "2026-12-18",
+   "reg_deadline": null,
+   "reg_url": "https://european-cybercup.com/inscription/",
+   "years": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "eligibility": "uni_registered",
+   "level": "intermediate",
+   "team": "5 joueurs + 1 coach, inscrits par l'école",
+   "fees": "inconnu",
+   "travel_covered": "unknown",
+   "visa": "required",
+   "notes": "Compétition par équipes d'écoles (catégorie étudiants) et d'entreprises, pendant le Forum INCYBER à Lille. Le site annonce les 9-10 mars 2027. Il ne dit pas si une école hors d'Europe peut inscrire une équipe, ni le prix : écrire aux organisateurs via le formulaire d'inscription. France : visa Schengen.",
    "quals_start": null,
    "quals_end": null,
    "origin": "liste"
