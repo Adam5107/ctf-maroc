@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T18:36:38+00:00",
+ "built_at": "2026-12-18T18:40:47+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -715,6 +715,9 @@
   },
   {
    "id": "citeflag-2027",
+   "style": [
+    "jeopardy"
+   ],
    "name": "CITEFLAG",
    "organizer": "CITEFLAG with CMC TTA (Tangier)",
    "url": "https://ctftime.org/event/3175",

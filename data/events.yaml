@@ -68,6 +68,7 @@
   notes: "DGSSI's national competition for students of public and private universities and engineering schools. The dates above run from the quals to the final. Estimated from 2026: registration Feb 16 to Mar 2, online quals Mar 9 to 15, online final Mar 28 (3 pm), awards at GITEX Africa in Marrakech on Apr 8. In 2026: 1,156 teams from over 100 schools; 1st ENIAD Berkane, 2nd 1337, 3rd UM6P."
 
 - id: citeflag-2027
+  style: [jeopardy]
   name: CITEFLAG
   organizer: CITEFLAG with CMC TTA (Tangier)
   url: https://ctftime.org/event/3175
