@@ -274,3 +274,11 @@ def test_watchlist_lit_le_tableau():
     assert rows[0]["checked"] == "2026-12-17"
     assert build.watchlist("rien") == []
     assert len(build.watchlist()) >= 5
+
+
+def test_ics_dtstamp_stable():
+    e = {"id": "x", "name": "X", "format": "onsite", "city": "Rabat", "country": "Maroc", "start": "2027-03-01",
+         "end": "2027-03-02", "confirmed": True, "checked": "2026-12-18"}
+    a = build.ics([e])
+    assert "DTSTAMP:20261218T000000Z" in a
+    assert a == build.ics([e])
