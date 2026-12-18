@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:48:17+00:00",
+ "built_at": "2026-12-18T16:52:05+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1930,6 +1930,11 @@
   {
    "name": "IEEE Victoris CTF (IEEE Mansoura, Égypte)",
    "what": "Quals online ouvertes au monde entier, puis finale sur place à Mansoura pour le top 20 (équipes de 3), d'après CTFtime. Dates de la prochaine édition (Victoris 5.0) pas trouvées. Égypte : visa requis.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "snakeCTF (MadrHacks, Université d'Udine, Lignano Sabbiadoro)",
+   "what": "Quals online ouvertes à tous (fin août 2025), puis les 15 meilleures équipes en finale sur place en Italie (20-23 nov. 2025), d'après CTFtime. Pas d'édition 2026 trouvée ; on ne sait pas si le voyage est payé. Italie : visa Schengen requis.",
    "checked": "2026-12-18"
   }
  ]
