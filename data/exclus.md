@@ -37,3 +37,4 @@ Pas dans le calendrier pour l'instant, mais ça peut changer. Regarde de nouveau
 | I-PROTECT (IEEE Tunisie, Hammamet) | Formation de 3 jours avec des défis et un CTF (22-24 mars 2026) ; le site ne dit pas si les étrangers peuvent venir. | 2026-12-18 |
 | DaVinciCTF (Pôle Léonard de Vinci, Paris) | CTF sur place d'une journée (18 équipes en 2026) ; pas de règles d'inscription publiées pour les autres écoles. | 2026-12-18 |
 | FDC CTF (CyberTalents, Égypte) | Quals online, finale sur place au FDC Summit (septembre 2026). Annoncé pour les talents « de toute l'Égypte » mais sans condition de nationalité : demander à CyberTalents si une équipe venue du Maroc peut aller en finale. | 2026-12-18 |
+| CAF Hacking Challenge (Cyber Africa Forum, Côte d'Ivoire) | Défi pour étudiants pendant le forum (avril 2024, gagné par le Bénin). Format, lieu et inscription pas publiés. | 2026-12-18 |
