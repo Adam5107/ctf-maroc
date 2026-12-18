@@ -265,3 +265,12 @@ def test_ctftime_keyword_merges_and_hints(tmp_path, monkeypatch):
     import stale
     rows = stale.announced(cur, ctf)
     assert rows == [("annonce CTFtime", "hackday", "« HackDay 2027 - Qualifications » le 2027-01-23 : mets les dates à jour (None)")]
+
+
+def test_watchlist_lit_le_tableau():
+    md = "# Exclus\n\n| CTF | Raison |\n|---|---|\n| X | lycée |\n\n## À surveiller\n\nTexte.\n\n| CTF | Ce qu'il faut vérifier | Vérifié le |\n|---|---|---|\n| Hackfest | Pas de date. | 2026-12-17 |\n| B | C | 2026-12-18 |\n"
+    rows = build.watchlist(md)
+    assert [r["name"] for r in rows] == ["Hackfest", "B"]
+    assert rows[0]["checked"] == "2026-12-17"
+    assert build.watchlist("rien") == []
+    assert len(build.watchlist()) >= 5

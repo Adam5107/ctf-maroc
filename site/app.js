@@ -274,6 +274,12 @@ function deadlines(list) {
     .sort((a, b) => parse(a.reg_deadline) - parse(b.reg_deadline));
 }
 
+function renderWatch(list) {
+  if (!Array.isArray(list) || !list.length) return;
+  $('watch-in').innerHTML = list.map(w => `<li><b>${esc(w.name)}</b> : ${esc(w.what)}${w.checked ? ` <span class="muted">(vérifié le ${esc(fmt(w.checked))})</span>` : ''}</li>`).join('');
+  $('watch').hidden = false;
+}
+
 function renderAlerts() {
   const soon = all.filter(e => e._st.key === 'deadline'), visa = visaSoon(all), quals = qualsSoon(all), regs = deadlines(all);
   if (!soon.length && !visa.length && !quals.length && !regs.length) return;
@@ -338,7 +344,7 @@ function eventsLd(list) {
 fetch('events.json').then(r => r.json()).then(d => {
   all = (d.events || []).filter(e => e.start).map(e => ({...e, _st: status(e)}));
   if (d.built_at) $('built').textContent = `Données mises à jour le ${new Date(d.built_at).toLocaleDateString('fr-FR')}.`;
-  renderNext(); renderCities(); renderAlerts();
+  renderNext(); renderCities(); renderAlerts(); renderWatch(d.watch);
   try { const ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.textContent = JSON.stringify(eventsLd(all)); document.head.append(ld); } catch { /* sans effet sur la page */ }
   readUrlFilters();
   for (const x of $('cities').children) x.setAttribute('aria-pressed', String(!!$('f-city').value && x.dataset.city === $('f-city').value));

@@ -257,3 +257,15 @@ test('liste des dates limites : à venir seulement, la plus proche d\'abord', ()
   const ev = [{id: 'a', reg_deadline: day(30)}, {id: 'b', reg_deadline: day(-2)}, {id: 'c', reg_deadline: day(3)}, {id: 'd'}];
   assert.deepEqual(deadlines(ev).map(e => e.id), ['c', 'a']);
 });
+
+test('liste à surveiller : texte échappé, cachée si vide', () => {
+  const fn = src.slice(src.indexOf('function renderWatch'), src.indexOf('function renderAlerts'));
+  const els = {watch: {hidden: true}, 'watch-in': {innerHTML: ''}};
+  const renderWatch = new Function('$', src.slice(src.indexOf('const esc'), src.indexOf('let all')) + fn + ';return renderWatch;')(id => els[id]);
+  renderWatch([]);
+  assert.equal(els.watch.hidden, true);
+  renderWatch([{name: 'A <b>', what: 'pas de date', checked: '2026-12-18'}]);
+  assert.equal(els.watch.hidden, false);
+  assert.match(els['watch-in'].innerHTML, /A &lt;b&gt;/);
+  assert.match(els['watch-in'].innerHTML, /vérifié le/);
+});

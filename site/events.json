@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:42:50+00:00",
+ "built_at": "2026-12-18T16:47:46+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -1874,6 +1874,63 @@
    "visa": "required",
    "notes": "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis.",
    "origin": "liste"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Hackfest (SUP'COM, Tunis)",
+   "what": "Pas d'édition annoncée depuis 2024 (quals online, puis 12 h sur place). À ajouter si une date sort.",
+   "checked": "2026-12-17"
+  },
+  {
+   "name": "CYTaC, Cyber Young Talents Africa Contest (Abidjan)",
+   "what": "En 2026, tous les finalistes étaient en Côte d'Ivoire. Les organisateurs veulent l'ouvrir à toute l'Afrique francophone en 2027.",
+   "checked": "2026-12-17"
+  },
+  {
+   "name": "VianuCTF (Bucarest)",
+   "what": "Organisé par un lycée, avec une catégorie Seniors (19 ans et plus). Finale le 23 janvier 2027 : vérifier si une équipe étrangère peut venir sur place.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "CyberSphere CTF (Securinets, Hammamet)",
+   "what": "CTF sur place de 12 h en avril 2024 ; aucune édition plus récente trouvée.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "I-PROTECT (IEEE Tunisie, Hammamet)",
+   "what": "Formation de 3 jours avec des défis et un CTF (22-24 mars 2026) ; le site ne dit pas si les étrangers peuvent venir.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "DaVinciCTF (Pôle Léonard de Vinci, Paris)",
+   "what": "CTF sur place d'une journée (18 équipes en 2026) ; pas de règles d'inscription publiées pour les autres écoles.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "FDC CTF (CyberTalents, Égypte)",
+   "what": "Quals online, finale sur place au FDC Summit (septembre 2026). Annoncé pour les talents « de toute l'Égypte » mais sans condition de nationalité : demander à CyberTalents si une équipe venue du Maroc peut aller en finale.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "CAF Hacking Challenge (Cyber Africa Forum, Côte d'Ivoire)",
+   "what": "Défi pour étudiants pendant le forum (avril 2024, gagné par le Bénin). Format, lieu et inscription pas publiés.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "HackerLab (ASIN et Cyber Africa Forum, Cotonou)",
+   "what": "CTF par équipes : quals online (17 août-15 sept. 2026), puis 20 équipes en finale de 48 h sur place à Cotonou (15-17 nov. 2026), prix en argent. Présenté comme un vivier béninois : les articles ne disent pas si une équipe étrangère peut jouer. À demander à l'ASIN avant l'été 2027.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "PwnMe CTF (École 2600, Montigny-le-Bretonneux)",
+   "what": "Quals online puis finale sur place à l'École 2600 en 2025 (d'après CTFtime). Pas de date 2026 ou 2027 trouvée, ni les conditions pour aller en finale : les quals apparaîtront via CTFtime.",
+   "checked": "2026-12-18"
+  },
+  {
+   "name": "IEEE Victoris CTF (IEEE Mansoura, Égypte)",
+   "what": "Quals online ouvertes au monde entier, puis finale sur place à Mansoura pour le top 20 (équipes de 3), d'après CTFtime. Dates de la prochaine édition (Victoris 5.0) pas trouvées. Égypte : visa requis.",
+   "checked": "2026-12-18"
   }
  ]
 }

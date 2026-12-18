@@ -80,6 +80,25 @@ def has_keyword(title: str, kw: str) -> bool:
     return any("".join(words[i:j]) == kw for i in range(len(words)) for j in range(i + 1, len(words) + 1))
 
 
+def watchlist(text: str | None = None) -> list[dict]:
+    """Lit le tableau « À surveiller » de data/exclus.md (CTF sans date ou aux règles floues)."""
+    if text is None:
+        f = DATA / "exclus.md"
+        text = f.read_text(encoding="utf-8") if f.exists() else ""
+    part = text.split("## À surveiller", 1)
+    if len(part) < 2:
+        return []
+    rows = []
+    for line in part[1].splitlines():
+        if line.startswith("## "):
+            break
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if not line.startswith("|") or len(cells) != 3 or cells[0] in ("CTF", "") or set(cells[0]) <= set("-: "):
+            continue
+        rows.append({"name": cells[0], "what": cells[1], "checked": cells[2]})
+    return rows
+
+
 def ctftime_events() -> list[dict]:
     path = DATA / "ctftime.json"
     return json.loads(path.read_text(encoding="utf-8")).get("events", []) if path.exists() else []
@@ -223,7 +242,7 @@ def main() -> None:
                                  "end": as_date(c.get("finish")), "url": c.get("ctftime_url")}
     events = sorted(cur + from_ctftime(skip), key=lambda e: (e["start"] or "9999", e["name"]))
     SITE.mkdir(exist_ok=True)
-    (SITE / "events.json").write_text(json.dumps({"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (SITE / "events.json").write_text(json.dumps({"built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events, "watch": watchlist()}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (SITE / "calendar.ics").write_text(ics(events), encoding="utf-8")
     # Flux réduit aux CTF avec une épreuve sur place (finales des hybrides comprises).
     place = [e for e in events if e["format"] != "online"]
