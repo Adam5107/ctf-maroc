@@ -212,7 +212,8 @@ function renderNext() {
   if (!e) { $('next').innerHTML = '<p>Aucun CTF sur place annoncé.</p>'; return; }
   const n = Math.max(0, days(today, parse(e.start)));
   const url = /^https:\/\//.test(e.url || '') ? e.url : null;
-  const later = up.slice(1, 4).map(x => `${esc(x.name)} (${esc(x.city)})`).join(', ');
+  const ma = isMa(e) ? null : up.find(isMa);
+  const later = up.slice(1, 4).filter(x => x !== ma).map(x => `${esc(x.name)} (${esc(x.city)})`).join(', ');
   $('next').innerHTML = `
     <p class="kicker">Prochain CTF sur place</p>
     <h2>${esc(e.name)}</h2>
@@ -225,7 +226,8 @@ function renderNext() {
       <div><dt>Visa</dt><dd>${isMa(e) || e.visa === 'none' ? 'Pas besoin' : e.visa === 'required' ? 'Requis' : 'À vérifier'}</dd></div>
     </dl>
     ${url ? `<a class="btn" href="${esc(url)}" rel="noopener">Voir le CTF</a>` : ''}
-    ${later ? `<p class="muted" style="margin:14px 0 0;font-size:14px">Ensuite : ${later}</p>` : ''}`;
+    ${ma ? `<p style="margin:14px 0 0;font-size:15px"><b>Au Maroc :</b> <a href="#${esc(ma.id)}">${esc(ma.name)}</a>, ${esc(ma.city)}, ${esc(fmt(ma.quals_start && parse(ma.quals_start) >= today ? ma.quals_start : ma.start))}${ma.quals_start && parse(ma.quals_start) >= today ? ' (quals online)' : ''}${ma.confirmed ? '' : ' (date estimée)'}</p>` : ''}
+    ${later ? `<p class="muted" style="margin:10px 0 0;font-size:14px">Ensuite : ${later}</p>` : ''}`;
 }
 
 function renderCities() {
