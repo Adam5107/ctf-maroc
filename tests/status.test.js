@@ -207,3 +207,13 @@ test('« Mes CTF » en .ics : les VEVENT des fiches fusionnés dans un seul agen
   assert.ok(!/[^\r]\n/.test(out));
   assert.ok(out.endsWith('END:VCALENDAR\r\n'));
 });
+
+test('fenêtre visa Schengen : de 6 mois à 15 jours avant, seulement sur place dans Schengen', () => {
+  const schengenWindow = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return schengenWindow;')();
+  const w = schengenWindow({format: 'onsite', visa: 'required', country: 'France', start: '2027-03-26'});
+  assert.equal(w.text, 'Visa Schengen : dépose la demande entre le 26 septembre 2026 et le 11 mars.');
+  assert.match(schengenWindow({format: 'hybrid', visa: 'required', country: 'Suisse', start: '2027-02-05', quals_start: '2027-01-01'}).text, /si ton équipe se qualifie\.$/);
+  assert.equal(schengenWindow({format: 'onsite', visa: 'required', country: 'Japon', start: '2027-02-20'}), null);
+  assert.equal(schengenWindow({format: 'online', visa: 'required', country: 'France', start: '2027-02-20'}), null);
+  assert.equal(schengenWindow({format: 'hybrid', visa: 'required', country: 'France', start: '2027-02-20', final_tbd: true}), null);
+});

@@ -24,6 +24,14 @@ const REGION = {
 };
 const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';
+// Espace Schengen : la demande de visa se dépose au plus tôt 6 mois et au plus tard 15 jours avant le départ.
+const SCHENGEN = ['france', 'suisse', 'roumanie', 'allemagne', 'italie', 'espagne', 'pays-bas', 'belgique', 'portugal', 'pologne', 'autriche', 'grèce', 'suède', 'norvège', 'danemark', 'finlande', 'république tchèque', 'hongrie', 'bulgarie', 'croatie', 'luxembourg'];
+function schengenWindow(e) {
+  if (e.format === 'online' || e.final_tbd || e.visa !== 'required' || !SCHENGEN.includes((e.country || '').toLowerCase())) return null;
+  const s = parse(e.start), from = new Date(s.getFullYear(), s.getMonth() - 6, s.getDate()), to = new Date(s.getFullYear(), s.getMonth(), s.getDate() - 15);
+  const f = d => `${d.getDate()} ${MONTHS[d.getMonth()]}${d.getFullYear() !== s.getFullYear() ? ' ' + d.getFullYear() : ''}`;
+  return {from, to, text: `Visa Schengen : dépose la demande entre le ${f(from)} et le ${f(to)}${e.quals_start || e.eligibility === 'qualified' ? ', si ton équipe se qualifie' : ''}.`};
+}
 
 // Statut d'un CTF, calculé à l'ouverture de la page :
 //  terminé            fin de la finale passée
@@ -187,6 +195,7 @@ function render() {
       <p class="meta">${where(e)}${e.organizer ? ' · ' + esc(e.organizer) : ''}</p>
       ${e.final_tbd ? `<p class="meta">Date ci-dessus : quals online. Finale sur place à ${esc(e.city)} : date pas encore annoncée.</p>` : ''}
       ${e.quals_start ? `<p class="meta">Quals online : ${esc(fmt(e.quals_start))}${e.quals_end && e.quals_end !== e.quals_start ? ' au ' + esc(fmt(e.quals_end)) : ''}</p>` : ''}
+      ${(w => w && w.to >= today ? `<p class="meta">${esc(w.text)}</p>` : '')(schengenWindow(e))}
       <div class="tags">${tags(e)}</div>
       ${e.notes ? `<p class="note">${esc(e.notes)}</p>` : ''}
       ${e.checked ? `<p class="checked">Infos vérifiées le ${esc(fmt(e.checked))}${/^https:\/\//.test(e.source || '') ? ` · <a href="${esc(e.source)}" rel="noopener">source</a>` : ''}</p>` : ''}
