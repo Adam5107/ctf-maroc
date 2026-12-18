@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=events.schema.json
 # Liste tenue à la main des CTF pour étudiants marocains (1re à 5e année).
 # Priorité : CTF sur place (au Maroc et à l'étranger). Les CTF online viennent après.
 #

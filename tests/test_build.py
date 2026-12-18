@@ -230,3 +230,15 @@ def test_every_ctftime_country_has_a_region_on_the_site():
     region = app[app.index("const REGION"):app.index("const region")].lower()
     for fr in set(build.COUNTRY_FR.values()) - {"Maroc"}:
         assert f"'{fr.lower()}'" in region or f'"{fr.lower()}"' in region, fr
+
+
+def test_events_yaml_matches_editor_schema():
+    """data/events.schema.json (autocomplétion dans l'éditeur) suit validate.py et accepte la liste."""
+    import jsonschema
+    schema = json.loads((ROOT / "data" / "events.schema.json").read_text(encoding="utf-8"))
+    item = schema["items"]
+    assert set(item["required"]) == set(validate.REQUIRED)
+    for k, ok in validate.ENUMS.items():
+        assert set(item["properties"][k]["enum"]) == ok, k
+    events = yaml.safe_load((ROOT / "data" / "events.yaml").read_text(encoding="utf-8"))
+    jsonschema.validate(json.loads(json.dumps(events, default=str)), schema)

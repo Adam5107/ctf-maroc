@@ -12,7 +12,7 @@ Avant tout, regarde `data/exclus.md` : les CTF déjà vérifiés et laissés de 
 
 Pour savoir quoi mettre à jour : `python3 scripts/stale.py` liste les CTF terminés (à passer à l'édition suivante), les dates estimées qui arrivent dans moins de 45 jours et les fiches pas vérifiées depuis 3 mois. La CI l'écrit aussi chaque jour dans le résumé du run.
 
-1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier.
+1. Ajoute un bloc dans `data/events.yaml`. Les champs sont décrits en haut du fichier. Avec VS Code et l'extension YAML de Red Hat, `data/events.schema.json` propose les champs et les valeurs permises pendant que tu écris.
 2. Mets toujours une `source` : la page de l'organisateur, un post officiel ou la fiche CTFtime.
 3. Si les dates viennent de l'édition précédente, mets `confirmed: false`. Le site affiche alors « Date estimée ».
 4. Pour un CTF avec des quals online puis une finale sur place, mets `format: hybrid`, les dates des quals dans `quals_start` / `quals_end`, et celles de la finale dans `start` / `end`. Si la date de la finale n'est pas encore annoncée, mets les quals dans `start` / `end` et ajoute `final_tbd: true`.
