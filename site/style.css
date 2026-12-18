@@ -234,7 +234,10 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 .guide-grid{display:grid;gap:14px}
 @media (min-width:760px){.guide-grid{grid-template-columns:1fr 1fr}}
 .guide .card{padding:20px 22px}
-.guide h3{font-size:17px;font-weight:700;margin-bottom:10px}
+.guide h3{font-size:17px;font-weight:700;margin:0}
+.card-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ico{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+.guide .feature{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),var(--shadow)}
 .guide p,.plain{font-size:14.5px}
 .plain{margin:0 0 10px;padding:0;list-style:none}
 .plain li{padding:6px 0;border-bottom:1px solid var(--border)}
@@ -249,7 +252,8 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 .contribute{padding:44px 0 24px}
 .contribute-card{display:grid;gap:16px;padding:24px;align-items:center}
 .contribute-card h2{font-size:21px;font-weight:800;margin-bottom:8px}
-@media (min-width:760px){.contribute-card{grid-template-columns:1fr auto;gap:32px}}
+.contribute-actions{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:760px){.contribute-card{grid-template-columns:1fr auto;gap:32px}.contribute-actions{flex-direction:column}}
 .watch{margin-top:14px;padding:14px 20px}
 .watch summary{cursor:pointer;font-weight:600}
 .watch ul{margin:10px 0 4px;padding-left:18px;font-size:14px}

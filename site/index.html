@@ -123,15 +123,15 @@
   <div class="wrap">
     <div class="section-head"><h2>Before an on-site CTF</h2><p class="muted">What to sort out once you've picked one.</p></div>
     <div class="guide-grid">
-      <div class="card" id="subscribe">
-        <h3>Follow the calendar</h3>
+      <div class="card feature" id="subscribe">
+        <div class="card-title"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg></span><h3>Follow the calendar</h3></div>
         <p>In Google Calendar, open Other calendars, then “From URL”, and paste this link. Quals, finals and deadlines show up on their own. Apple Calendar also gets reminders before each one.</p>
         <p class="feed-pick"><label><input type="radio" name="feed" value="calendar-onsite.ics" checked> On-site only</label><label><input type="radio" name="feed" value="calendar.ics"> All CTFs</label></p>
         <p class="feed"><input id="feed" readonly aria-label=".ics feed link"><button type="button" id="copy" class="btn small primary">Copy</button></p>
         <p class="muted small">Or read the <a href="digest.txt">weekly digest</a> to paste in your club's WhatsApp group, or follow the <a href="feed.xml">RSS feed</a> for each new CTF. Printing the page prints only the filtered list.</p>
       </div>
       <div class="card">
-        <h3>Visa</h3>
+        <div class="card-title"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></svg></span><h3>Visa</h3></div>
         <ul class="plain">
           <li><b>No visa:</b> Tunisia, Senegal, Côte d'Ivoire, Kenya, Turkey.</li>
           <li><b>Online travel permit:</b> South Korea (K-ETA), Kazakhstan (eTA).</li>
@@ -142,13 +142,13 @@
         <p class="muted small">Ask the organizers for an invitation letter as soon as your team qualifies.</p>
       </div>
       <div class="card">
-        <h3>Team and budget</h3>
+        <div class="card-title"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5 5"/></svg></span><h3>Team and budget</h3></div>
         <p>Most finals are played in teams of 4: cover web, pwn, crypto and forensics between you. Some CTFs pay travel for top teams (look for “Travel paid” on the card), and your school or club may help too.</p>
         <p>No team yet? Join your school's cyber club, or browse <a href="https://ctftime.org/stats/MA" rel="noopener">Moroccan teams on CTFtime</a> and message the ones recruiting.</p>
         <p>25 or younger and playing a lot? <a href="https://africaricc.org" rel="noopener">Team Africa (AFRICC)</a> goes to the International Cybersecurity Challenge each year and picks players on their CTF results. Moroccans have made the team.</p>
       </div>
       <div class="card">
-        <h3>Practice between CTFs</h3>
+        <div class="card-title"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Practice between CTFs</h3></div>
         <p>Free and online: <a href="https://play.picoctf.org/practice" rel="noopener">picoGym</a> to start, <a href="https://www.root-me.org/" rel="noopener">Root-Me</a>, <a href="https://cryptohack.org/" rel="noopener">CryptoHack</a> for crypto and <a href="https://pwn.college/" rel="noopener">pwn.college</a> for pwn.</p>
         <p>Replay last year's challenges of the CTF you're aiming for: many publish their write-ups.</p>
       </div>
@@ -164,7 +164,10 @@
         <p>Add it to <code>data/events.yaml</code> with a pull request, or open an <a href="https://github.com/Adam5107/ctf-maroc/issues/new/choose" rel="noopener">“Add a CTF” issue</a>. Wrong or changed date? Open a “Fix a CTF” issue with the source. “Estimated” dates come from the previous edition.</p>
         <p class="muted small">Missing a CTF? Check the <a href="https://github.com/Adam5107/ctf-maroc/blob/main/data/excluded.md" rel="noopener">CTFs we checked and left out</a> first (high school only, one country only, or invite only), with the reason.</p>
       </div>
-      <a class="btn primary" href="https://github.com/Adam5107/ctf-maroc" rel="noopener">View on GitHub</a>
+      <div class="contribute-actions">
+        <a class="btn primary" href="https://github.com/Adam5107/ctf-maroc/issues/new/choose" rel="noopener">Add a CTF</a>
+        <a class="btn" href="https://github.com/Adam5107/ctf-maroc" rel="noopener">View on GitHub</a>
+      </div>
     </div>
     <details id="watch" class="watch card" hidden><summary>Watchlist: CTFs with no date yet or unclear rules</summary><ul id="watch-in"></ul></details>
   </div>
