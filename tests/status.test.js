@@ -217,3 +217,16 @@ test('fenêtre visa Schengen : de 6 mois à 15 jours avant, seulement sur place 
   assert.equal(schengenWindow({format: 'online', visa: 'required', country: 'France', start: '2027-02-20'}), null);
   assert.equal(schengenWindow({format: 'hybrid', visa: 'required', country: 'France', start: '2027-02-20', final_tbd: true}), null);
 });
+
+test('résumé chiffré : sur place à venir, Maroc, étranger sans visa', () => {
+  const summaryLine = new Function(src.slice(src.indexOf('const MONTHS'), src.indexOf('let all')) + ';return summaryLine;')();
+  const st = key => ({key});
+  assert.equal(summaryLine([
+    {format: 'onsite', country: 'Maroc', _st: st('later')},
+    {format: 'hybrid', country: 'Tunisie', visa: 'none', _st: st('soon')},
+    {format: 'onsite', country: 'France', visa: 'required', _st: st('later')},
+    {format: 'onsite', country: 'Maroc', _st: st('done')},
+    {format: 'online', country: 'Online', _st: st('later')},
+  ]), "3 CTF sur place à venir : 1 au Maroc, 2 à l'étranger (dont 1 sans visa).");
+  assert.equal(summaryLine([]), '');
+});

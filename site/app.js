@@ -80,6 +80,14 @@ function mergeIcs(texts) {
     ...ev.map(v => v.replace(/\n/g, '\r\n')), 'END:VCALENDAR', ''].join('\r\n');
 }
 
+// Petit résumé chiffré sous le titre : CTF sur place à venir, au Maroc, sans visa.
+function summaryLine(list) {
+  const up = list.filter(e => e.format !== 'online' && e._st.key !== 'done');
+  if (!up.length) return '';
+  const ma = up.filter(isMa).length, free = up.filter(e => !isMa(e) && e.visa === 'none').length;
+  return `${up.length} CTF sur place à venir : ${ma} au Maroc, ${up.length - ma} à l'étranger${free ? ` (dont ${free} sans visa)` : ''}.`;
+}
+
 let all = [], cityPick = '';
 
 // « Mes CTF » : les CTF suivis, gardés dans ce navigateur seulement.
@@ -231,6 +239,7 @@ function renderNext() {
 }
 
 function renderCities() {
+  $('summary').textContent = summaryLine(all);
   const counts = {};
   for (const e of all) if (e.format !== 'online' && e._st.key !== 'done' && e.city && e.city !== 'À confirmer') counts[e.city] = (counts[e.city] || 0) + 1;
   const cities = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'fr'));
