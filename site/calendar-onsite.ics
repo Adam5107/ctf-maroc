@@ -67,18 +67,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insomnihack-2027@ctf-calendar-maroc
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Insomni'hack CTF (estimated date)
 LOCATION:Lausanne\, Switzerland
 DESCRIPTION:One of the world's biggest on-site CTFs\, free but with registr
  ation (about 700 spots)\, with a separate ranking for school and universit
- y teams. It runs on Friday evening\, the last day of the conference (Feb 1
- -5\, 2027)\, until 5 am. An online teaser runs about 2 months before\; top
-  teaser teams get their hotel paid. One article says the 2027 CTF may no l
- onger be competitive: check the site. Switzerland: Schengen visa.\nhttps:/
- /insomnihack.ch/contests
+ y teams. The conference is Feb 4-5\, 2027 (official call for papers)\; the
+  CTF usually runs on the last evening until 5 am\, so Feb 5 into Feb 6. An
+  online teaser runs about 2 months before\; top teaser teams get their hot
+ el paid. One article says the 2027 CTF may no longer be competitive: check
+  the site. Switzerland: Schengen visa.\nhttps://insomnihack.ch/contests
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D

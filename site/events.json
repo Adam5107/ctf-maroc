@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T19:33:25+00:00",
+ "built_at": "2026-12-18T20:10:38+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -393,7 +393,7 @@
    "name": "Insomni'hack CTF",
    "organizer": "Insomni'hack",
    "url": "https://insomnihack.ch/contests",
-   "source": "https://www.helpnetsecurity.com/event/insomnihack-2027/",
+   "source": "https://cfp.insomnihack.ch/insomnihack-2027/cfp",
    "ctftime_keyword": "insomnihack",
    "format": "onsite",
    "city": "Lausanne",
@@ -402,7 +402,7 @@
    "start": "2027-02-05",
    "end": "2027-02-06",
    "confirmed": false,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "reg_deadline": null,
    "reg_url": "https://insomnihack.ch/contests",
    "years": [
@@ -418,7 +418,7 @@
    "fees": "free",
    "travel_covered": "unknown",
    "visa": "required",
-   "notes": "One of the world's biggest on-site CTFs, free but with registration (about 700 spots), with a separate ranking for school and university teams. It runs on Friday evening, the last day of the conference (Feb 1-5, 2027), until 5 am. An online teaser runs about 2 months before; top teaser teams get their hotel paid. One article says the 2027 CTF may no longer be competitive: check the site. Switzerland: Schengen visa.",
+   "notes": "One of the world's biggest on-site CTFs, free but with registration (about 700 spots), with a separate ranking for school and university teams. The conference is Feb 4-5, 2027 (official call for papers); the CTF usually runs on the last evening until 5 am, so Feb 5 into Feb 6. An online teaser runs about 2 months before; top teaser teams get their hotel paid. One article says the 2027 CTF may no longer be competitive: check the site. Switzerland: Schengen visa.",
    "quals_start": null,
    "quals_end": null,
    "origin": "list"
