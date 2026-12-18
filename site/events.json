@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T16:25:09+00:00",
+ "built_at": "2026-12-18T16:26:00+00:00",
  "events": [
   {
    "id": "ctftime-3475",
@@ -997,7 +997,7 @@
    "start": "2027-05-31",
    "end": "2027-06-02",
    "confirmed": false,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "reg_deadline": null,
    "reg_url": "https://blackhatmea.com/competition/capture-the-flag",
    "years": [
@@ -1013,7 +1013,7 @@
    "fees": "gratuit",
    "travel_covered": "unknown",
    "visa": "required",
-   "notes": "Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-2 juin 2027, dates de la finale à confirmer.",
+   "notes": "Quals online (5 sept. 2026). Black Hat MEA reporté du 1-3 déc. 2026 au 31 mai-2 juin 2027 (annonce des organisateurs, relayée par Intelligent CIO le 12 nov. 2026), dates de la finale à confirmer.",
    "origin": "liste"
   },
   {

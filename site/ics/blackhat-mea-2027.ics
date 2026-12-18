@@ -4,14 +4,15 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:blackhat-mea-2027@ctf-calendar-maroc
-DTSTAMP:20261218T162509Z
+DTSTAMP:20261218T162600Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270603
 SUMMARY:Finale : Black Hat MEA CTF — finale (date estimée)
 LOCATION:Riyad\, Arabie saoudite
-DESCRIPTION:Quals online (5 sept. 2026). Black Hat MEA déplacé au 31 mai-
- 2 juin 2027\, dates de la finale à confirmer.\nhttps://blackhatmea.com/co
- mpetition/capture-the-flag
+DESCRIPTION:Quals online (5 sept. 2026). Black Hat MEA reporté du 1-3 déc
+ . 2026 au 31 mai-2 juin 2027 (annonce des organisateurs\, relayée par Int
+ elligent CIO le 12 nov. 2026)\, dates de la finale à confirmer.\nhttps://
+ blackhatmea.com/competition/capture-the-flag
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -27,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:blackhat-mea-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T162509Z
+DTSTAMP:20261218T162600Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Quals online : Black Hat MEA CTF — finale (date estimée)
