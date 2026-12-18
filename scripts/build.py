@@ -35,7 +35,7 @@ COUNTRY_FR = {"morocco": "Maroc", "tunisia": "Tunisie", "algeria": "Algérie", "
               "usa": "États-Unis", "united states": "États-Unis", "india": "Inde",
               "south korea": "Corée du Sud", "korea": "Corée du Sud", "japan": "Japon",
               "singapore": "Singapour", "indonesia": "Indonésie", "turkey": "Turquie",
-              "senegal": "Sénégal", "ivory coast": "Côte d'Ivoire", "kenya": "Kenya", "kazakhstan": "Kazakhstan",
+              "senegal": "Sénégal", "ivory coast": "Côte d'Ivoire", "kenya": "Kenya", "kazakhstan": "Kazakhstan", "uzbekistan": "Ouzbékistan",
               "canada": "Canada", "poland": "Pologne", "portugal": "Portugal", "austria": "Autriche",
               "czech republic": "République tchèque", "czechia": "République tchèque", "greece": "Grèce",
               "sweden": "Suède", "norway": "Norvège", "denmark": "Danemark", "finland": "Finlande",

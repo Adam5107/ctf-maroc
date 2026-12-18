@@ -790,6 +790,32 @@
   visa: required
   notes: "Quals online de 24 h ouvertes à tous, mais seul le top 10 des équipes académiques (étudiants) est invité à la finale sur place à l'EPFL, logement payé ; le voyage n'est pas mentionné. Édition 2026-27 : quals du 27 au 28 nov. 2026 (déjà passées), finale vers début mai 2027 (1er mai en 2026). Dates ci-dessus estimées pour l'édition suivante. Suisse : visa Schengen requis."
 
+- id: cau-ctf-2027
+  name: CAU CTF (Central Asian University)
+  organizer: Central Asian University (Tachkent)
+  url: https://aihealth.centralasian.uz/?p=305
+  source: https://aihealth.centralasian.uz/?p=305
+  format: hybrid
+  city: Tachkent
+  country: Ouzbékistan
+  venue: Central Asian University
+  quals_start: 2027-02-11
+  quals_end: 2027-02-20
+  start: 2027-03-25
+  end: 2027-03-25
+  confirmed: false
+  checked: 2026-12-18
+  reg_deadline: 2027-02-10
+  reg_url: null
+  years: [1, 2, 3]
+  eligibility: students_any
+  level: intermediate
+  team: "3 à 5 étudiants de licence"
+  fees: gratuit
+  travel_covered: "no"
+  visa: required
+  notes: "CTF sur place d'une journée, ouvert aux étudiants de licence (undergraduate) de toutes les universités du monde. 2026 : candidatures jusqu'au 10 février, quals online si besoin du 11 au 20 février, équipes retenues le 27 février, finale le 26 mars. Repas et accès internet offerts, voyage non mentionné. Prix : 5 000, 3 000 et 2 000 dollars. Dates 2027 estimées. Ouzbékistan : e-visa pour un Marocain (site du ministère des Affaires étrangères ouzbek)."
+
 - id: aitu-ctf-2027
   name: AITU CTF (finale à Astana)
   organizer: Astana IT University

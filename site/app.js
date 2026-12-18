@@ -20,7 +20,7 @@ const REGION = {
   mena: ['tunisie', 'algérie', 'égypte', 'émirats arabes unis', 'arabie saoudite', 'qatar', 'jordanie', 'sénégal', "côte d'ivoire", 'rwanda', 'kenya', 'nigeria', 'ghana', 'afrique du sud'],
   europe: ['france', 'espagne', 'allemagne', 'italie', 'roumanie', 'pays-bas', 'belgique', 'suisse', 'royaume-uni', 'portugal', 'pologne', 'autriche', 'république tchèque', 'grèce', 'suède', 'norvège', 'danemark', 'finlande', 'hongrie', 'bulgarie', 'croatie', 'luxembourg'],
   americas: ['états-unis', 'canada', 'brésil', 'mexique'],
-  asia: ['kazakhstan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan', 'malaisie', 'viêt nam', 'australie'],
+  asia: ['kazakhstan', 'ouzbékistan', 'corée du sud', 'japon', 'singapour', 'inde', 'indonésie', 'turquie', 'chine', 'taïwan', 'malaisie', 'viêt nam', 'australie'],
 };
 const region = e => Object.keys(REGION).find(r => REGION[r].includes((e.country || '').toLowerCase())) || '';
 const isMa = e => (e.country || '').toLowerCase() === 'maroc';
