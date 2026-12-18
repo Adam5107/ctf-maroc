@@ -500,7 +500,7 @@
   name: SECCON CTF 15 (finale internationale)
   organizer: SECCON (Japon)
   url: https://ctftime.org/event/3106
-  source: https://www.seccon.jp/14/seccon_ctf/quals_en.html
+  source: https://www.seccon.jp/15/seccon_conference/open_conference_en.html
   format: hybrid
   city: Tokyo
   country: Japon
@@ -508,7 +508,7 @@
   start: 2027-02-20
   end: 2027-02-21
   confirmed: false
-  checked: 2026-12-17
+  checked: 2026-12-18
   reg_deadline: null
   reg_url: null
   years: [1, 2, 3, 4, 5]
@@ -518,7 +518,7 @@
   fees: gratuit
   travel_covered: unknown
   visa: required
-  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée le 20 février 2027 à Tokyo, et la finale a lieu en même temps : dates estimées. Visa requis pour le Japon (d'après passportindex.org, décembre 2026)."
+  notes: "Les quals online de 24 h ne sont pas encore annoncées (13-14 déc. en 2025). Les 8 meilleures équipes internationales vont en finale à Tokyo (28 fév.-1er mars en 2026). La SECCON 15 Open Conference est annoncée les 20 et 21 février 2027 à Tokyo (Asakusabashi). La finale a eu lieu pendant la conférence en 2026 : dates estimées. Visa requis pour le Japon (d'après passportindex.org, décembre 2026)."
 
 - id: picoctf-africa-2027
   name: picoCTF-Africa
