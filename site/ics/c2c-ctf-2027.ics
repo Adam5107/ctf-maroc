@@ -4,19 +4,20 @@ PRODID:-//ctf-calendar-maroc//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:c2c-ctf-2027@ctf-calendar-maroc
-DTSTAMP:20261218T163805Z
+DTSTAMP:20261218T163932Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270814
 SUMMARY:Finale : C2C CTF (Country-to-Country\, INCS-CoE) (date estimée)
 LOCATION:À confirmer
-DESCRIPTION:Quals online en solo pour les étudiants de 18 ans ou plus\, in
- scrits avec l'email de l'université. Les finalistes sont mélangés en é
- quipes internationales de 5. Logement et repas offerts en finale\, voyage 
- à ta charge. 2026 : inscription jusqu'au 13 février\, quals 14-15 févri
- er\, finale à Bali 10-14 août. Le pays hôte change chaque année \; dat
- es 2027 estimées. Si la finale reste à Bali : e-visa ou visa à l'arriv
- ée pour l'Indonésie (d'après passportindex.org\, décembre 2026).\nhttp
- s://c2c-ctf2026.ui.ac.id/
+DESCRIPTION:Pas encore d'annonce pour 2027 sur incs-coe.org (18 déc. 2026)
+ . Quals online en solo pour les étudiants de 18 ans ou plus\, inscrits av
+ ec l'email de l'université. Les finalistes sont mélangés en équipes in
+ ternationales de 5. Logement et repas offerts en finale\, voyage à ta cha
+ rge. 2026 : inscription jusqu'au 13 février\, quals 14-15 février\, fina
+ le à Bali 10-14 août. Le pays hôte change chaque année \; dates 2027 e
+ stimées. Si la finale reste à Bali : e-visa ou visa à l'arrivée pour l
+ 'Indonésie (d'après passportindex.org\, décembre 2026).\nhttps://c2c-ct
+ f2026.ui.ac.id/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -32,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c-ctf-2027-quals@ctf-calendar-maroc
-DTSTAMP:20261218T163805Z
+DTSTAMP:20261218T163932Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:Quals online : C2C CTF (Country-to-Country\, INCS-CoE) (date estim
@@ -54,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c-ctf-2027-deadline@ctf-calendar-maroc
-DTSTAMP:20261218T163805Z
+DTSTAMP:20261218T163932Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Date limite d'inscription : C2C CTF (Country-to-Country\, INCS-CoE)
