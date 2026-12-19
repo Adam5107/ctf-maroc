@@ -163,7 +163,8 @@ const TRAVEL = {yes: 'Travel paid', partial: 'Travel help', no: 'You pay travel'
 const VISA = {none: 'No visa', required: 'Visa needed', unknown: 'Check visa'};
 
 function tags(e) {
-  const t = [`<span class="badge st-${e._st.key}">${esc(e._st.label)}</span>`];
+  // "Upcoming" is the normal case, so it gets no badge: only news (on now, registration, soon) does.
+  const t = e._st.key === 'later' ? [] : [`<span class="badge st-${e._st.key}">${esc(e._st.label)}</span>`];
   if (styleOf(e)) t.push(`<span class="badge style">${esc(styleOf(e))}</span>`);
   if (e.format === 'hybrid') t.push('<span class="badge fmt-hybrid">Online quals first</span>');
   if (e.format !== 'online' && !isMa(e)) t.push(`<span class="badge visa-${esc(e.visa || 'unknown')}">${VISA[e.visa] || VISA.unknown}</span>`);

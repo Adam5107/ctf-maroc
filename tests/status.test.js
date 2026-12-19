@@ -247,9 +247,10 @@ test('cards: few badges, the rest under Details', () => {
   const body = src.slice(src.indexOf('const MONTHS'), src.indexOf('function filtered'));
   const tags = new Function('localStorage', src.slice(src.indexOf('const esc'), src.indexOf('const MONTHS')) + body + src.slice(src.indexOf('const TRAVEL'), src.indexOf('function facts')) + ';return tags;')({getItem: () => null});
   const html = tags({format: 'hybrid', country: 'France', visa: 'required', fees: 'free', travel_covered: 'yes', confirmed: false, _st: {key: 'later', label: 'Upcoming'}});
-  assert.equal((html.match(/class="badge/g) || []).length, 3);
+  assert.equal((html.match(/class="badge/g) || []).length, 2);
   assert.doesNotMatch(html, /Free|Travel|Estimated/);
-  assert.equal((tags({format: 'onsite', country: 'Morocco', _st: {key: 'later', label: 'Upcoming'}}).match(/class="badge/g) || []).length, 1);
+  assert.equal((tags({format: 'onsite', country: 'Morocco', _st: {key: 'later', label: 'Upcoming'}}).match(/class="badge/g) || []).length, 0);
+  assert.match(tags({format: 'onsite', country: 'Morocco', _st: {key: 'soon', label: 'Soon'}}), /Soon/);
 });
 
 test('stats: upcoming total, on-site, online, in Morocco', () => {
