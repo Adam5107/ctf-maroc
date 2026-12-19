@@ -141,6 +141,10 @@ function filtered() {
     if (q && !norm([e.name, e.organizer, e.city, e.country, e.venue, e.notes].join(' ')).includes(q)) return false;
     if (t === 'place' && e.format === 'online') return false;
     if (t === 'online' && e.format !== 'online') return false;
+    if (t === 'ma' && (e.format === 'online' || !isMa(e))) return false;
+    // Travel paid: the organizers cover travel (fully or partly) to the on-site round.
+    if (t === 'travel' && (e.format === 'online' || !['yes', 'partial'].includes(e.travel_covered))) return false;
+    if (t === 'hybrid' && e.format !== 'hybrid') return false;
     // "No qualifier": you play on-site directly, with no online selection first.
     if (t === 'direct' && (e.format !== 'onsite' || e.quals_start || e.eligibility === 'qualified')) return false;
     if (w === 'ma' && !isMa(e)) return false;

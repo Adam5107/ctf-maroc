@@ -4,7 +4,7 @@
   --bg:#fffaf5; --surface:#fff; --surface-2:#fdf1e7; --border:#f0e0d2; --border-strong:#e2cbb8;
   --text:#03071e; --muted:#5e5a6e; --faint:#8b8597;
   --accent:#dc2f02; --accent-hover:#9d0208; --accent-soft:#ffeee2; --accent-ink:#b54708; --on-accent:#fff;
-  --teal:#b54708; --teal-soft:#fff0e1; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1; --red:#d00000; --red-soft:#fde4e4; --gold:#c27c00;
+  --teal:#b54708; --teal-soft:#fff0e1; --green:#047857; --green-soft:#e7f7ef; --amber:#b45309; --amber-soft:#fdf3e1; --red:#d00000; --red-soft:#fde4e4; --gold:#e8a200;
   --sky:#0369a1; --sky-soft:#e8f3fb;
   --shadow:0 1px 2px rgba(55,6,23,.05),0 4px 16px rgba(55,6,23,.05);
   --shadow-lg:0 2px 4px rgba(55,6,23,.05),0 16px 40px rgba(55,6,23,.08);
@@ -121,7 +121,6 @@ input[type=search],select,.feed input{width:100%;min-height:40px;padding:0 12px;
 input[type=search]{padding-left:38px}
 input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 #more[aria-expanded=true]{border-color:var(--accent);color:var(--accent)}
-@media (min-width:860px){.seg{width:auto}}
 .filter-more{margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
 .selects{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (min-width:860px){.selects{grid-template-columns:repeat(4,1fr)}}
@@ -232,8 +231,10 @@ input[type=search]:focus,select:focus,.feed input:focus{outline:none;border-colo
 
 /* Registration closing soon: red line on the left. Well-known CTFs: gold crown. */
 .ev.closing{border-left:4px solid var(--red)}
-.crown{width:17px;height:17px;margin-right:6px;vertical-align:-2px;fill:var(--gold);flex:none}
-.next h2 .crown{width:20px;height:20px}
+.crown{width:20px;height:20px;margin-right:7px;vertical-align:-3px;fill:var(--gold);stroke:#9a6200;stroke-width:1.2;stroke-linejoin:round;flex:none}
+.ev.top{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),var(--shadow)}
+.ev.top.closing{border-left-color:var(--red)}
+.next h2 .crown{width:24px;height:24px}
 
 /* Counts under the intro */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 0;max-width:520px}

@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=f7fe3d7f">
+<link rel="stylesheet" href="style.css?v=789a1843">
 <script>try{const t=localStorage.getItem('flagmap-mode');document.documentElement.dataset.theme=t||'light'}catch{document.documentElement.dataset.theme='light'}</script>
 </head>
 <body>
@@ -58,9 +58,12 @@
       <div class="seg" id="type-tabs" role="group" aria-label="Type of CTF">
         <button type="button" data-type="place" aria-pressed="true">On-site</button>
         <button type="button" data-type="online" aria-pressed="false">Online</button>
+        <button type="button" data-type="ma" aria-pressed="false">In Morocco</button>
+        <button type="button" data-type="travel" aria-pressed="false">Travel paid</button>
+        <button type="button" data-type="hybrid" aria-pressed="false">Online quals → on-site final</button>
         <button type="button" data-type="all" aria-pressed="false">All</button>
       </div>
-      <select id="f-type" class="sr" aria-hidden="true" tabindex="-1"><option value="place">On-site</option><option value="direct">On-site, no qualifier</option><option value="online">Online</option><option value="all">All</option></select>
+      <select id="f-type" class="sr" aria-hidden="true" tabindex="-1"><option value="place">On-site</option><option value="direct">On-site, no qualifier</option><option value="online">Online</option><option value="ma">On-site in Morocco</option><option value="travel">Travel paid</option><option value="hybrid">Online quals, on-site final</option><option value="all">All</option></select>
       <label class="search"><span class="sr">Search</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input type="search" id="f-q" placeholder="Search" autocomplete="off">
@@ -113,6 +116,6 @@
 
 <footer class="foot"><div class="wrap"><p>Missing a CTF? <a href="https://github.com/Adam5107/FlagMap/issues/new/choose" rel="noopener">Add it on GitHub</a>. Always check the official site before you book.</p><p id="built"></p></div></footer>
 
-<script src="app.js?v=d29f9c4e"></script>
+<script src="app.js?v=366d93e0"></script>
 </body>
 </html>
