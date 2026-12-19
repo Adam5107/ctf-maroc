@@ -280,7 +280,7 @@ function renderNext() {
     <p class="kicker">Next on-site CTF</p>
     <h2>${e.top ? CROWN : ''}<a href="#${esc(e.id)}">${esc(e.name)}</a></h2>
     <p class="where">${flag(e)}${where(e)}</p>
-    <div class="countdown"><div><b>${n}</b><span>day${n === 1 ? '' : 's'} to go</span></div><div><b>${esc(short(parse(e.start)))}</b><span>${parse(e.start).getFullYear()}${e.confirmed ? '' : ' · estimated'}</span></div></div>
+    <div class="countdown"><div>${n ? `<b>${n}</b><span>day${n === 1 ? '' : 's'} to go</span>` : (parse(e.start) < today ? '<b>Now</b><span>on now</span>' : '<b>Today</b><span>starts today</span>')}</div><div><b>${esc(short(parse(e.start)))}</b><span>${parse(e.start).getFullYear()}${e.confirmed ? '' : ' · estimated'}</span></div></div>
     ${url ? `<a class="btn primary block" href="${esc(url)}" rel="noopener">Official site</a>` : ''}`;
 }
 
