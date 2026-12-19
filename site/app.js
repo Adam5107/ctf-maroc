@@ -373,7 +373,8 @@ fetch('events.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
   if (activeFilters({where: $('f-where').value, city: $('f-city').value, year: $('f-year').value, level: $('f-level').value, novisa: $('f-novisa').checked, travel: $('f-travel').checked, free: $('f-free').checked, top: $('f-top').checked, past: $('f-past').checked})) { $('filter-more').hidden = false; $('more').setAttribute('aria-expanded', 'true'); }
   render(); renderFavIcs();
   $('fav-ics').addEventListener('click', () => downloadFavIcs().catch(() => {}));
-  if (target) document.getElementById(hash)?.scrollIntoView();
+  // Jump again once the cards are in, so #calendar or #subscribe lands in the right place.
+  if (hash) document.getElementById(hash)?.scrollIntoView();
   for (const id of ['f-type','f-where','f-city','f-year','f-level','f-novisa','f-travel','f-free','f-top','f-past','f-fav']) $(id).addEventListener('change', () => { render(); writeUrlFilters(); });
   $('f-q').addEventListener('input', () => { render(); writeUrlFilters(); });
   $('type-tabs').addEventListener('click', ev => { const b = ev.target.closest('[data-type]'); if (!b) return; $('f-type').value = b.dataset.type; render(); writeUrlFilters(); });

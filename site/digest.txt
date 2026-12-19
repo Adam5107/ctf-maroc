@@ -1,11 +1,10 @@
-CTFs this week, Dec 18, 2026
+CTFs this week, Dec 19, 2026
 
 Apply for your visa now:
 - Insomni'hack CTF · Lausanne, Switzerland · Feb 5 (estimated date)
 - SECCON CTF 15 (international final) · Tokyo, Japan · Feb 20, if your team qualifies (estimated date)
 
 On-site, next 2 months:
-- Dec 18 · Root the Night: OffSec Dubai Chapter CTF 2026 · On-site · Dubai, United Arab Emirates · seen on CTFtime, check it
 - Dec 19 · Securinets CTF Finals 2026 · Final · Tunis, Tunisia · travel help
 - Jan 29 · HackDay (ESIEE Paris) · Online quals · final in Paris, France
 - Feb 5 · Insomni'hack CTF · On-site · Lausanne, Switzerland (estimated date)
