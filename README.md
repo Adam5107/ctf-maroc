@@ -17,4 +17,4 @@ Helping Moroccan students find on-site and online CTFs.
 
 Open an [“Add a CTF” issue](https://github.com/Adam5107/FlagMap/issues/new/choose), or see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Developer notes: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+Developer notes: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). Guide for an AI maintainer: [AGENTS.md](AGENTS.md).
