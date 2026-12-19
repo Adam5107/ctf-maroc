@@ -1,6 +1,6 @@
 # FlagMap
 
-Cybersecurity CTFs that university students in Morocco can actually join, on-site first.
+Helping Moroccan students find on-site and online CTFs.
 
 **Live site: https://adam5107.github.io/FlagMap/**
 
