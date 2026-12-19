@@ -1,30 +1,21 @@
-"""PNG app icons (phone home screen), drawn like favicon.svg.
+"""PNG app icons (phone home screen), the same logo as favicon.svg.
 Usage: python3 scripts/icons.py  (needs Pillow: pip install pillow)"""
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image
+
+from logo import ORANGE, logo
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-BG, FG = "#e85d04", "#ffffff"
 
 
 def icon(size: int, maskable: bool) -> Image.Image:
-    s = size / 64
-    img = Image.new("RGB", (size, size), BG)
-    d = ImageDraw.Draw(img)
-    if not maskable:  # rounded corners like the favicon; the maskable icon stays square (the phone crops it)
-        img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-        d = ImageDraw.Draw(img)
-        d.rounded_rectangle([0, 0, size - 1, size - 1], radius=14 * s, fill=BG)
-    k = 0.8 if maskable else 1.0  # safe zone of a maskable icon: the drawing shrunk to the center
-    off = size * (1 - k) / 2
-    p = lambda x, y: (off + x * s * k, off + y * s * k)
-    w = 5 * s * k
-    d.line([p(22, 14), p(22, 50)], fill=FG, width=round(w))
-    d.ellipse([p(22, 14)[0] - w / 2, p(22, 14)[1] - w / 2, p(22, 14)[0] + w / 2, p(22, 14)[1] + w / 2], fill=FG)
-    d.ellipse([p(22, 50)[0] - w / 2, p(22, 50)[1] - w / 2, p(22, 50)[0] + w / 2, p(22, 50)[1] + w / 2], fill=FG)
-    d.polygon([p(24, 16), p(46, 16), p(40, 25), p(46, 34), p(24, 34)], fill=FG)
-    return img
+    if not maskable:
+        return logo(size)
+    # Maskable: full orange square (the phone crops it), drawing kept in the safe zone.
+    img = Image.new("RGBA", (size, size), ORANGE)
+    img.alpha_composite(logo(size, tile=False, scale=0.8))
+    return img.convert("RGB")
 
 
 def main():

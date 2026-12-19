@@ -3,6 +3,8 @@ Usage: python3 scripts/og_image.py  (needs Pillow: pip install pillow)"""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
+from logo import logo
+
 FONTS = Path("/usr/share/fonts/opentype/inter")
 OUT = Path(__file__).resolve().parent.parent / "site" / "og.png"
 BG, CARD, INK, ACCENT, MUTED, TEAL = "#03071e", "#0b0f2a", "#f4f1ea", "#f48c06", "#a7a9c3", "#ffba08"
@@ -18,10 +20,7 @@ def font(name, size):
 def main():
     img = Image.new("RGB", (1200, 630), BG)
     d = ImageDraw.Draw(img)
-    # Logo: rounded square with a flag, as in favicon.svg.
-    d.rounded_rectangle([80, 80, 160, 160], radius=18, fill="#e85d04")
-    d.line([(107, 100), (107, 140)], fill="white", width=7)
-    d.polygon([(110, 102), (138, 102), (131, 112), (138, 122), (110, 122)], fill="white")
+    img.paste(mark := logo(80), (80, 80), mark)  # same logo as favicon.svg
     d.text((184, 92), "FlagMap", font=font("Inter-Bold.otf", 46), fill=INK)
     d.text((80, 220), "Find CTFs you can", font=font("InterDisplay-Black.otf", 84), fill=INK)
     d.text((80, 318), "actually attend.", font=font("InterDisplay-Black.otf", 84), fill=ACCENT)

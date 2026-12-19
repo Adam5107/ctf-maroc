@@ -71,9 +71,6 @@ code{font:500 .9em var(--mono);background:var(--surface-2);border:1px solid var(
 .brand:hover{text-decoration:none}
 .brand b{font-weight:800}
 .logo{width:30px;height:30px}
-.logo rect{fill:var(--accent)}
-.logo path{fill:none;stroke:var(--on-accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.logo path+path{fill:var(--on-accent)}
 .top nav{display:flex;gap:4px;margin-left:auto}
 .top nav a{color:var(--muted);font-weight:500;font-size:14.5px;padding:8px 12px;border-radius:8px}
 .top nav a:hover{color:var(--text);background:var(--surface-2);text-decoration:none}
