@@ -7,6 +7,7 @@ Paste this file as your instructions if you keep FlagMap up to date.
 - A free calendar that helps **university students in Morocco** (year 1 to 5) find cybersecurity CTFs they can actually join.
 - **On-site CTFs come first**, in Morocco and abroad. Online CTFs come second.
 - Live site: https://adam5107.github.io/FlagMap/ · Repo: https://github.com/Adam5107/FlagMap
+- The repo may be **private** (only the site is public). If so, you need access as a collaborator, or work from a copy Adam gives you.
 - Owner: Adam (GitHub `Adam5107`). The site is in English. Keep it simple, with little text.
 
 ## Where things live

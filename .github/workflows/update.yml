@@ -75,8 +75,8 @@ jobs:
           path: site
   deploy:
     needs: build
-    # No deploy for a PR, nor while the repo is private (free Pages needs a public repo).
-    if: ${{ github.event_name != 'pull_request' && !github.event.repository.private }}
+    # No deploy for a PR. A private repo deploys too (Pages from a private repo needs GitHub Pro, e.g. the Student Pack).
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
