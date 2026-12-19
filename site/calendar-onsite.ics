@@ -979,8 +979,9 @@ DESCRIPTION:24-hour online quals for university or company teams (sign up w
  ty Analyst Summit. 2026: quals Aug 29-30\, final in Bali Oct 20-23\, won o
  n the MEA side by the Moroccan team VoidSec. 2027 dates estimated. If the 
  final stays in Bali: e-visa or visa on arrival for Indonesia (passportinde
- x.org\, December 2026).\nhttps://lematin.ma/hi-tech/cybersecurite-une-equi
- pe-marocaine-qualifiee-pour-la-finale-a-bali/365919
+ x.org\, December 2026).\nhttps://www.kaspersky.com/about/press-releases/ka
+ spersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-k
+ asperskyctf-2026
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -1000,8 +1001,9 @@ DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 SUMMARY:Online quals: Kaspersky{CTF} (final at SAS) (estimated date)
 LOCATION:Online
-DESCRIPTION:https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-q
- ualifiee-pour-la-finale-a-bali/365919
+DESCRIPTION:https://www.kaspersky.com/about/press-releases/kaspersky-reveal
+ s-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-20
+ 26
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D

@@ -442,8 +442,8 @@
   top: true
   name: "Kaspersky{CTF} (final at SAS)"
   organizer: Kaspersky (Security Analyst Summit)
-  url: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
-  source: https://www.kaspersky.com/about/press-releases/kaspersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-2026
+  url: https://www.kaspersky.com/about/press-releases/kaspersky-reveals-winners-of-sas-ctf-qualifiers-and-opens-registration-for-kasperskyctf-2026
+  source: https://lematin.ma/hi-tech/cybersecurite-une-equipe-marocaine-qualifiee-pour-la-finale-a-bali/365919
   ctftime_keyword: kaspersky
   format: hybrid
   city: TBA
