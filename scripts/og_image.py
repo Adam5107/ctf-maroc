@@ -22,8 +22,8 @@ def main():
     d = ImageDraw.Draw(img)
     img.paste(mark := logo(80), (80, 80), mark)  # same logo as favicon.svg
     d.text((184, 92), "FlagMap", font=font("Inter-Bold.otf", 46), fill=INK)
-    d.text((80, 220), "Find CTFs you can", font=font("InterDisplay-Black.otf", 84), fill=INK)
-    d.text((80, 318), "actually attend.", font=font("InterDisplay-Black.otf", 84), fill=ACCENT)
+    d.text((80, 220), "Helping Moroccan students", font=font("InterDisplay-Black.otf", 76), fill=INK)
+    d.text((80, 318), "find on-site & online CTFs.", font=font("InterDisplay-Black.otf", 76), fill=ACCENT)
     d.text((84, 450), "On-site in Morocco and abroad, plus online · for university students", font=font("Inter-Medium.otf", 30), fill=MUTED)
     x = 84
     for label in ("Qualifiers", "Deadlines", "Visa notes", "Calendar feed"):
